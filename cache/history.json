@@ -8869,7 +8869,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Storm Warning",
+  "content_hash": "361ce1ef529a839c1f10c498f23987e4fbb98cf5811ff49e38dde5ae8d93c51a",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.003.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.003.1",
@@ -8974,7 +8978,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "dfe19f74e733e44101f439b47812decc39ddc8d610ad5bb47bbeabbda92ceb95",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.2": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.2",
@@ -9025,7 +9033,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "6bf9dd8c3f89ce8d85c4722574f856d67b4304f19cc42971cdab0924ca2ddfd7",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.56d4724dde633afd51a4ab9cac425edde82acdcc.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.56d4724dde633afd51a4ab9cac425edde82acdcc.001.1",
@@ -9098,7 +9110,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Wind Advisory",
+  "content_hash": "b94a7346ceec1553230e784bac1b278b69cbf31cc5e53a143c974b1128088b39",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.005.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.005.1",
@@ -9182,7 +9198,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "bc2ff48828ed8ceb291448821ca3c394c81a2ef76306ae635666b496c0f10a74",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.001.2": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.001.2",
@@ -9235,7 +9255,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "c36fd370db4748084b3539d8eb84737cd3f2df7b0a95f0ddbc76cd3679b6b104",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.002.1",
@@ -9291,7 +9315,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Storm Warning",
+  "content_hash": "703031d29bc3dfc393ad3d8d4f616776c6af9a973dfee3b17cd0e4af30de250d",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91a2f2dbe8b1c9262f8abe0c3db7365da917a4b5.001.1",
@@ -9369,7 +9397,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Storm Warning",
+  "content_hash": "00a7d82979a25371f7f71b1f63bc953162379235615a0f874f89945aca7512c0",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.003.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.003.1",
