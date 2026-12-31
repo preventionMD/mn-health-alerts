@@ -1,0 +1,2976 @@
+{
+ "counties": {
+  "27001": "Aitkin County",
+  "27003": "Anoka County",
+  "27005": "Becker County",
+  "27007": "Beltrami County",
+  "27009": "Benton County",
+  "27011": "Big Stone County",
+  "27013": "Blue Earth County",
+  "27015": "Brown County",
+  "27017": "Carlton County",
+  "27019": "Carver County",
+  "27021": "Cass County",
+  "27023": "Chippewa County",
+  "27025": "Chisago County",
+  "27027": "Clay County",
+  "27029": "Clearwater County",
+  "27031": "Cook County",
+  "27033": "Cottonwood County",
+  "27035": "Crow Wing County",
+  "27037": "Dakota County",
+  "27039": "Dodge County",
+  "27041": "Douglas County",
+  "27043": "Faribault County",
+  "27045": "Fillmore County",
+  "27047": "Freeborn County",
+  "27049": "Goodhue County",
+  "27051": "Grant County",
+  "27053": "Hennepin County",
+  "27055": "Houston County",
+  "27057": "Hubbard County",
+  "27059": "Isanti County",
+  "27061": "Itasca County",
+  "27063": "Jackson County",
+  "27065": "Kanabec County",
+  "27067": "Kandiyohi County",
+  "27069": "Kittson County",
+  "27071": "Koochiching County",
+  "27073": "Lac qui Parle County",
+  "27075": "Lake County",
+  "27077": "Lake of the Woods County",
+  "27079": "Le Sueur County",
+  "27081": "Lincoln County",
+  "27083": "Lyon County",
+  "27085": "McLeod County",
+  "27087": "Mahnomen County",
+  "27089": "Marshall County",
+  "27091": "Martin County",
+  "27093": "Meeker County",
+  "27095": "Mille Lacs County",
+  "27097": "Morrison County",
+  "27099": "Mower County",
+  "27101": "Murray County",
+  "27103": "Nicollet County",
+  "27105": "Nobles County",
+  "27107": "Norman County",
+  "27109": "Olmsted County",
+  "27111": "Otter Tail County",
+  "27113": "Pennington County",
+  "27115": "Pine County",
+  "27117": "Pipestone County",
+  "27119": "Polk County",
+  "27121": "Pope County",
+  "27123": "Ramsey County",
+  "27125": "Red Lake County",
+  "27127": "Redwood County",
+  "27129": "Renville County",
+  "27131": "Rice County",
+  "27133": "Rock County",
+  "27135": "Roseau County",
+  "27137": "St. Louis County",
+  "27139": "Scott County",
+  "27141": "Sherburne County",
+  "27143": "Sibley County",
+  "27145": "Stearns County",
+  "27147": "Steele County",
+  "27149": "Stevens County",
+  "27151": "Swift County",
+  "27153": "Todd County",
+  "27155": "Traverse County",
+  "27157": "Wabasha County",
+  "27159": "Wadena County",
+  "27161": "Waseca County",
+  "27163": "Washington County",
+  "27165": "Watonwan County",
+  "27167": "Wilkin County",
+  "27169": "Winona County",
+  "27171": "Wright County",
+  "27173": "Yellow Medicine County"
+ },
+ "cities": {
+  "aitkin": [
+   "27001"
+  ],
+  "hill city": [
+   "27001"
+  ],
+  "mcgrath": [
+   "27001"
+  ],
+  "mcgregor": [
+   "27001"
+  ],
+  "palisade": [
+   "27001"
+  ],
+  "tamarack": [
+   "27001"
+  ],
+  "andover": [
+   "27003"
+  ],
+  "anoka": [
+   "27003"
+  ],
+  "bethel": [
+   "27003"
+  ],
+  "blaine": [
+   "27003",
+   "27123"
+  ],
+  "centerville": [
+   "27003"
+  ],
+  "circle pines": [
+   "27003"
+  ],
+  "columbia heights": [
+   "27003"
+  ],
+  "columbus": [
+   "27003"
+  ],
+  "coon rapids": [
+   "27003"
+  ],
+  "east bethel": [
+   "27003"
+  ],
+  "fridley": [
+   "27003"
+  ],
+  "ham lake": [
+   "27003"
+  ],
+  "hilltop": [
+   "27003"
+  ],
+  "lexington": [
+   "27003"
+  ],
+  "lino lakes": [
+   "27003"
+  ],
+  "martin lake": [
+   "27003"
+  ],
+  "nowthen": [
+   "27003"
+  ],
+  "oak grove": [
+   "27003"
+  ],
+  "ramsey": [
+   "27003"
+  ],
+  "st. francis": [
+   "27003",
+   "27059"
+  ],
+  "spring lake park": [
+   "27003",
+   "27123"
+  ],
+  "audubon": [
+   "27005"
+  ],
+  "callaway": [
+   "27005"
+  ],
+  "detroit lakes": [
+   "27005"
+  ],
+  "elbow lake": [
+   "27005",
+   "27029",
+   "27051"
+  ],
+  "frazee": [
+   "27005"
+  ],
+  "lake park": [
+   "27005"
+  ],
+  "ogema": [
+   "27005"
+  ],
+  "osage": [
+   "27005"
+  ],
+  "pine point": [
+   "27005"
+  ],
+  "white earth": [
+   "27005"
+  ],
+  "wolf lake": [
+   "27005"
+  ],
+  "bemidji": [
+   "27007"
+  ],
+  "blackduck": [
+   "27007"
+  ],
+  "funkley": [
+   "27007"
+  ],
+  "kelliher": [
+   "27007"
+  ],
+  "little rock": [
+   "27007"
+  ],
+  "ponemah": [
+   "27007"
+  ],
+  "redby": [
+   "27007"
+  ],
+  "red lake": [
+   "27007"
+  ],
+  "solway": [
+   "27007"
+  ],
+  "tenstrike": [
+   "27007"
+  ],
+  "turtle river": [
+   "27007"
+  ],
+  "wilton": [
+   "27007"
+  ],
+  "foley": [
+   "27009"
+  ],
+  "gilman": [
+   "27009"
+  ],
+  "rice": [
+   "27009"
+  ],
+  "ronneby": [
+   "27009"
+  ],
+  "royalton": [
+   "27009",
+   "27097"
+  ],
+  "st. cloud": [
+   "27009",
+   "27141",
+   "27145"
+  ],
+  "sartell": [
+   "27009",
+   "27145"
+  ],
+  "sauk rapids": [
+   "27009"
+  ],
+  "barry": [
+   "27011"
+  ],
+  "beardsley": [
+   "27011"
+  ],
+  "clinton": [
+   "27011"
+  ],
+  "correll": [
+   "27011"
+  ],
+  "graceville": [
+   "27011"
+  ],
+  "johnson": [
+   "27011"
+  ],
+  "odessa": [
+   "27011"
+  ],
+  "ortonville": [
+   "27011"
+  ],
+  "amboy": [
+   "27013"
+  ],
+  "eagle lake": [
+   "27013"
+  ],
+  "garden city": [
+   "27013"
+  ],
+  "good thunder": [
+   "27013"
+  ],
+  "lake crystal": [
+   "27013"
+  ],
+  "madison lake": [
+   "27013"
+  ],
+  "mankato": [
+   "27013",
+   "27079",
+   "27103"
+  ],
+  "mapleton": [
+   "27013"
+  ],
+  "minnesota lake": [
+   "27013",
+   "27043"
+  ],
+  "north mankato": [
+   "27013",
+   "27103"
+  ],
+  "pemberton": [
+   "27013"
+  ],
+  "st. clair": [
+   "27013"
+  ],
+  "skyline": [
+   "27013"
+  ],
+  "vernon center": [
+   "27013"
+  ],
+  "cobden": [
+   "27015"
+  ],
+  "comfrey": [
+   "27015",
+   "27033"
+  ],
+  "essig": [
+   "27015"
+  ],
+  "evan": [
+   "27015"
+  ],
+  "hanska": [
+   "27015"
+  ],
+  "new ulm": [
+   "27015"
+  ],
+  "searles": [
+   "27015"
+  ],
+  "sleepy eye": [
+   "27015"
+  ],
+  "springfield": [
+   "27015"
+  ],
+  "barnum": [
+   "27017"
+  ],
+  "big lake": [
+   "27017",
+   "27141"
+  ],
+  "carlton": [
+   "27017"
+  ],
+  "cloquet": [
+   "27017"
+  ],
+  "cromwell": [
+   "27017"
+  ],
+  "esko": [
+   "27017"
+  ],
+  "kettle river": [
+   "27017"
+  ],
+  "mahtowa": [
+   "27017"
+  ],
+  "moose lake": [
+   "27017"
+  ],
+  "scanlon": [
+   "27017"
+  ],
+  "wrenshall": [
+   "27017"
+  ],
+  "wright": [
+   "27017"
+  ],
+  "carver": [
+   "27019"
+  ],
+  "chanhassen": [
+   "27019",
+   "27053"
+  ],
+  "chaska": [
+   "27019"
+  ],
+  "cologne": [
+   "27019"
+  ],
+  "crown college": [
+   "27019"
+  ],
+  "hamburg": [
+   "27019"
+  ],
+  "mayer": [
+   "27019"
+  ],
+  "new germany": [
+   "27019"
+  ],
+  "norwood young america": [
+   "27019"
+  ],
+  "shorewood": [
+   "27019",
+   "27053"
+  ],
+  "victoria": [
+   "27019"
+  ],
+  "waconia": [
+   "27019"
+  ],
+  "watertown": [
+   "27019"
+  ],
+  "backus": [
+   "27021"
+  ],
+  "bena": [
+   "27021"
+  ],
+  "boy river": [
+   "27021"
+  ],
+  "cass lake": [
+   "27021"
+  ],
+  "chickamaw beach": [
+   "27021"
+  ],
+  "east gull lake": [
+   "27021"
+  ],
+  "federal dam": [
+   "27021"
+  ],
+  "hackensack": [
+   "27021"
+  ],
+  "lake shore": [
+   "27021"
+  ],
+  "longville": [
+   "27021"
+  ],
+  "motley": [
+   "27021",
+   "27097"
+  ],
+  "pillager": [
+   "27021"
+  ],
+  "pine river": [
+   "27021"
+  ],
+  "remer": [
+   "27021"
+  ],
+  "walker": [
+   "27021"
+  ],
+  "whipholt": [
+   "27021"
+  ],
+  "clara city": [
+   "27023"
+  ],
+  "granite falls": [
+   "27023",
+   "27173"
+  ],
+  "maynard": [
+   "27023"
+  ],
+  "milan": [
+   "27023"
+  ],
+  "montevideo": [
+   "27023"
+  ],
+  "raymond": [
+   "27023",
+   "27067"
+  ],
+  "watson": [
+   "27023"
+  ],
+  "center city": [
+   "27025"
+  ],
+  "chisago city": [
+   "27025"
+  ],
+  "harris": [
+   "27025"
+  ],
+  "lindstrom": [
+   "27025"
+  ],
+  "north branch": [
+   "27025"
+  ],
+  "rush city": [
+   "27025"
+  ],
+  "shafer": [
+   "27025"
+  ],
+  "stacy": [
+   "27025"
+  ],
+  "taylors falls": [
+   "27025"
+  ],
+  "wyoming": [
+   "27025"
+  ],
+  "baker": [
+   "27027"
+  ],
+  "barnesville": [
+   "27027"
+  ],
+  "comstock": [
+   "27027"
+  ],
+  "dilworth": [
+   "27027"
+  ],
+  "felton": [
+   "27027"
+  ],
+  "georgetown": [
+   "27027"
+  ],
+  "glyndon": [
+   "27027"
+  ],
+  "hawley": [
+   "27027"
+  ],
+  "hitterdal": [
+   "27027"
+  ],
+  "moorhead": [
+   "27027"
+  ],
+  "sabin": [
+   "27027"
+  ],
+  "ulen": [
+   "27027"
+  ],
+  "bagley": [
+   "27029"
+  ],
+  "clearbrook": [
+   "27029"
+  ],
+  "ebro": [
+   "27029"
+  ],
+  "gonvick": [
+   "27029"
+  ],
+  "leonard": [
+   "27029"
+  ],
+  "rice lake": [
+   "27029",
+   "27137"
+  ],
+  "roy lake": [
+   "27029",
+   "27087"
+  ],
+  "shevlin": [
+   "27029"
+  ],
+  "south end": [
+   "27029"
+  ],
+  "grand marais": [
+   "27031"
+  ],
+  "lutsen": [
+   "27031"
+  ],
+  "bingham lake": [
+   "27033"
+  ],
+  "jeffers": [
+   "27033"
+  ],
+  "mountain lake": [
+   "27033"
+  ],
+  "storden": [
+   "27033"
+  ],
+  "westbrook": [
+   "27033"
+  ],
+  "windom": [
+   "27033"
+  ],
+  "baxter": [
+   "27035"
+  ],
+  "brainerd": [
+   "27035"
+  ],
+  "breezy point": [
+   "27035"
+  ],
+  "crosby": [
+   "27035"
+  ],
+  "crosslake": [
+   "27035"
+  ],
+  "cuyuna": [
+   "27035"
+  ],
+  "deerwood": [
+   "27035"
+  ],
+  "emily": [
+   "27035"
+  ],
+  "fifty lakes": [
+   "27035"
+  ],
+  "fort ripley": [
+   "27035"
+  ],
+  "garrison": [
+   "27035"
+  ],
+  "ironton": [
+   "27035"
+  ],
+  "jenkins": [
+   "27035"
+  ],
+  "manhattan beach": [
+   "27035"
+  ],
+  "merrifield": [
+   "27035"
+  ],
+  "nisswa": [
+   "27035"
+  ],
+  "pequot lakes": [
+   "27035"
+  ],
+  "riverton": [
+   "27035"
+  ],
+  "trommald": [
+   "27035"
+  ],
+  "apple valley": [
+   "27037"
+  ],
+  "burnsville": [
+   "27037"
+  ],
+  "coates": [
+   "27037"
+  ],
+  "eagan": [
+   "27037"
+  ],
+  "farmington": [
+   "27037"
+  ],
+  "hampton": [
+   "27037"
+  ],
+  "hastings": [
+   "27037",
+   "27163"
+  ],
+  "inver grove heights": [
+   "27037"
+  ],
+  "lakeville": [
+   "27037"
+  ],
+  "lilydale": [
+   "27037"
+  ],
+  "mendota": [
+   "27037"
+  ],
+  "mendota heights": [
+   "27037"
+  ],
+  "miesville": [
+   "27037"
+  ],
+  "new trier": [
+   "27037"
+  ],
+  "northfield": [
+   "27037",
+   "27131"
+  ],
+  "randolph": [
+   "27037"
+  ],
+  "rosemount": [
+   "27037"
+  ],
+  "south st. paul": [
+   "27037"
+  ],
+  "sunfish lake": [
+   "27037"
+  ],
+  "vermillion": [
+   "27037"
+  ],
+  "west st. paul": [
+   "27037"
+  ],
+  "blooming prairie": [
+   "27039",
+   "27147"
+  ],
+  "claremont": [
+   "27039"
+  ],
+  "dodge center": [
+   "27039"
+  ],
+  "hayfield": [
+   "27039"
+  ],
+  "kasson": [
+   "27039"
+  ],
+  "mantorville": [
+   "27039"
+  ],
+  "west concord": [
+   "27039"
+  ],
+  "alexandria": [
+   "27041"
+  ],
+  "brandon": [
+   "27041"
+  ],
+  "carlos": [
+   "27041"
+  ],
+  "evansville": [
+   "27041"
+  ],
+  "forada": [
+   "27041"
+  ],
+  "garfield": [
+   "27041"
+  ],
+  "kensington": [
+   "27041"
+  ],
+  "millerville": [
+   "27041"
+  ],
+  "miltona": [
+   "27041"
+  ],
+  "nelson": [
+   "27041"
+  ],
+  "osakis": [
+   "27041",
+   "27153"
+  ],
+  "blue earth": [
+   "27043"
+  ],
+  "bricelyn": [
+   "27043"
+  ],
+  "delavan": [
+   "27043"
+  ],
+  "easton": [
+   "27043"
+  ],
+  "elmore": [
+   "27043"
+  ],
+  "frost": [
+   "27043"
+  ],
+  "kiester": [
+   "27043"
+  ],
+  "walters": [
+   "27043"
+  ],
+  "wells": [
+   "27043"
+  ],
+  "winnebago": [
+   "27043"
+  ],
+  "canton": [
+   "27045"
+  ],
+  "chatfield": [
+   "27045",
+   "27109"
+  ],
+  "fountain": [
+   "27045"
+  ],
+  "harmony": [
+   "27045"
+  ],
+  "lanesboro": [
+   "27045"
+  ],
+  "mabel": [
+   "27045"
+  ],
+  "ostrander": [
+   "27045"
+  ],
+  "peterson": [
+   "27045"
+  ],
+  "preston": [
+   "27045"
+  ],
+  "rushford": [
+   "27045"
+  ],
+  "rushford village": [
+   "27045"
+  ],
+  "spring valley": [
+   "27045"
+  ],
+  "whalan": [
+   "27045"
+  ],
+  "wykoff": [
+   "27045"
+  ],
+  "albert lea": [
+   "27047"
+  ],
+  "alden": [
+   "27047"
+  ],
+  "clarks grove": [
+   "27047"
+  ],
+  "conger": [
+   "27047"
+  ],
+  "emmons": [
+   "27047"
+  ],
+  "freeborn": [
+   "27047"
+  ],
+  "geneva": [
+   "27047"
+  ],
+  "glenville": [
+   "27047"
+  ],
+  "hartland": [
+   "27047"
+  ],
+  "hayward": [
+   "27047"
+  ],
+  "hollandale": [
+   "27047"
+  ],
+  "manchester": [
+   "27047"
+  ],
+  "myrtle": [
+   "27047"
+  ],
+  "twin lakes": [
+   "27047",
+   "27087"
+  ],
+  "bellechester": [
+   "27049",
+   "27157"
+  ],
+  "cannon falls": [
+   "27049"
+  ],
+  "dennison": [
+   "27049",
+   "27131"
+  ],
+  "frontenac": [
+   "27049"
+  ],
+  "goodhue": [
+   "27049"
+  ],
+  "kenyon": [
+   "27049"
+  ],
+  "lake city": [
+   "27049",
+   "27157"
+  ],
+  "pine island": [
+   "27049",
+   "27109"
+  ],
+  "red wing": [
+   "27049"
+  ],
+  "wanamingo": [
+   "27049"
+  ],
+  "zumbrota": [
+   "27049"
+  ],
+  "ashby": [
+   "27051"
+  ],
+  "barrett": [
+   "27051"
+  ],
+  "herman": [
+   "27051"
+  ],
+  "hoffman": [
+   "27051"
+  ],
+  "norcross": [
+   "27051"
+  ],
+  "wendell": [
+   "27051"
+  ],
+  "bloomington": [
+   "27053"
+  ],
+  "brooklyn center": [
+   "27053"
+  ],
+  "brooklyn park": [
+   "27053"
+  ],
+  "champlin": [
+   "27053"
+  ],
+  "corcoran": [
+   "27053"
+  ],
+  "crystal": [
+   "27053"
+  ],
+  "dayton": [
+   "27053",
+   "27171"
+  ],
+  "deephaven": [
+   "27053"
+  ],
+  "eden prairie": [
+   "27053"
+  ],
+  "edina": [
+   "27053"
+  ],
+  "excelsior": [
+   "27053"
+  ],
+  "golden valley": [
+   "27053"
+  ],
+  "greenfield": [
+   "27053"
+  ],
+  "greenwood": [
+   "27053"
+  ],
+  "hanover": [
+   "27053",
+   "27171"
+  ],
+  "hopkins": [
+   "27053"
+  ],
+  "independence": [
+   "27053"
+  ],
+  "long lake": [
+   "27053"
+  ],
+  "loretto": [
+   "27053"
+  ],
+  "maple grove": [
+   "27053"
+  ],
+  "maple plain": [
+   "27053"
+  ],
+  "medicine lake": [
+   "27053"
+  ],
+  "medina": [
+   "27053"
+  ],
+  "minneapolis": [
+   "27053"
+  ],
+  "minnetonka": [
+   "27053"
+  ],
+  "minnetonka beach": [
+   "27053"
+  ],
+  "minnetrista": [
+   "27053"
+  ],
+  "mound": [
+   "27053"
+  ],
+  "new hope": [
+   "27053"
+  ],
+  "orono": [
+   "27053"
+  ],
+  "osseo": [
+   "27053"
+  ],
+  "plymouth": [
+   "27053"
+  ],
+  "richfield": [
+   "27053"
+  ],
+  "robbinsdale": [
+   "27053"
+  ],
+  "rockford": [
+   "27053",
+   "27171"
+  ],
+  "rogers": [
+   "27053"
+  ],
+  "st. anthony": [
+   "27053",
+   "27123",
+   "27145"
+  ],
+  "st. bonifacius": [
+   "27053"
+  ],
+  "st. louis park": [
+   "27053"
+  ],
+  "spring park": [
+   "27053"
+  ],
+  "tonka bay": [
+   "27053"
+  ],
+  "wayzata": [
+   "27053"
+  ],
+  "woodland": [
+   "27053"
+  ],
+  "brownsville": [
+   "27055"
+  ],
+  "caledonia": [
+   "27055"
+  ],
+  "eitzen": [
+   "27055"
+  ],
+  "hokah": [
+   "27055"
+  ],
+  "houston": [
+   "27055"
+  ],
+  "la crescent": [
+   "27055",
+   "27169"
+  ],
+  "spring grove": [
+   "27055"
+  ],
+  "akeley": [
+   "27057"
+  ],
+  "hubbard": [
+   "27057"
+  ],
+  "lake george": [
+   "27057"
+  ],
+  "laporte": [
+   "27057"
+  ],
+  "nevis": [
+   "27057"
+  ],
+  "park rapids": [
+   "27057"
+  ],
+  "braham": [
+   "27059",
+   "27065"
+  ],
+  "cambridge": [
+   "27059"
+  ],
+  "isanti": [
+   "27059"
+  ],
+  "stanchfield": [
+   "27059"
+  ],
+  "ball club": [
+   "27061"
+  ],
+  "bigfork": [
+   "27061"
+  ],
+  "bovey": [
+   "27061"
+  ],
+  "calumet": [
+   "27061"
+  ],
+  "cohasset": [
+   "27061"
+  ],
+  "coleraine": [
+   "27061"
+  ],
+  "deer river": [
+   "27061"
+  ],
+  "effie": [
+   "27061"
+  ],
+  "goodland": [
+   "27061"
+  ],
+  "grand rapids": [
+   "27061"
+  ],
+  "inger": [
+   "27061"
+  ],
+  "keewatin": [
+   "27061"
+  ],
+  "la prairie": [
+   "27061"
+  ],
+  "marble": [
+   "27061"
+  ],
+  "nashwauk": [
+   "27061"
+  ],
+  "squaw lake": [
+   "27061"
+  ],
+  "taconite": [
+   "27061"
+  ],
+  "warba": [
+   "27061"
+  ],
+  "zemple": [
+   "27061"
+  ],
+  "alpha": [
+   "27063"
+  ],
+  "fish lake": [
+   "27063"
+  ],
+  "heron lake": [
+   "27063"
+  ],
+  "jackson": [
+   "27063"
+  ],
+  "lakefield": [
+   "27063"
+  ],
+  "okabena": [
+   "27063"
+  ],
+  "wilder": [
+   "27063"
+  ],
+  "grasston": [
+   "27065"
+  ],
+  "mora": [
+   "27065"
+  ],
+  "ogilvie": [
+   "27065"
+  ],
+  "quamba": [
+   "27065"
+  ],
+  "atwater": [
+   "27067"
+  ],
+  "blomkest": [
+   "27067"
+  ],
+  "kandiyohi": [
+   "27067"
+  ],
+  "lake lillian": [
+   "27067"
+  ],
+  "new london": [
+   "27067"
+  ],
+  "pennock": [
+   "27067"
+  ],
+  "prinsburg": [
+   "27067"
+  ],
+  "regal": [
+   "27067"
+  ],
+  "spicer": [
+   "27067"
+  ],
+  "sunburg": [
+   "27067"
+  ],
+  "willmar": [
+   "27067"
+  ],
+  "donaldson": [
+   "27069"
+  ],
+  "hallock": [
+   "27069"
+  ],
+  "halma": [
+   "27069"
+  ],
+  "humboldt": [
+   "27069"
+  ],
+  "karlstad": [
+   "27069"
+  ],
+  "kennedy": [
+   "27069"
+  ],
+  "lake bronson": [
+   "27069"
+  ],
+  "lancaster": [
+   "27069"
+  ],
+  "st. vincent": [
+   "27069"
+  ],
+  "big falls": [
+   "27071"
+  ],
+  "international falls": [
+   "27071"
+  ],
+  "littlefork": [
+   "27071"
+  ],
+  "mizpah": [
+   "27071"
+  ],
+  "nett lake": [
+   "27071",
+   "27137"
+  ],
+  "northome": [
+   "27071"
+  ],
+  "ranier": [
+   "27071"
+  ],
+  "bellingham": [
+   "27073"
+  ],
+  "boyd": [
+   "27073"
+  ],
+  "dawson": [
+   "27073"
+  ],
+  "louisburg": [
+   "27073"
+  ],
+  "madison": [
+   "27073"
+  ],
+  "marietta": [
+   "27073"
+  ],
+  "nassau": [
+   "27073"
+  ],
+  "beaver bay": [
+   "27075"
+  ],
+  "finland": [
+   "27075"
+  ],
+  "knife river": [
+   "27075"
+  ],
+  "silver bay": [
+   "27075"
+  ],
+  "two harbors": [
+   "27075"
+  ],
+  "angle inlet": [
+   "27077"
+  ],
+  "baudette": [
+   "27077"
+  ],
+  "roosevelt": [
+   "27077",
+   "27135"
+  ],
+  "williams": [
+   "27077"
+  ],
+  "cleveland": [
+   "27079"
+  ],
+  "elysian": [
+   "27079",
+   "27161"
+  ],
+  "heidelberg": [
+   "27079"
+  ],
+  "kasota": [
+   "27079"
+  ],
+  "kilkenny": [
+   "27079"
+  ],
+  "le center": [
+   "27079"
+  ],
+  "le sueur": [
+   "27079",
+   "27143"
+  ],
+  "montgomery": [
+   "27079"
+  ],
+  "new prague": [
+   "27079",
+   "27139"
+  ],
+  "waterville": [
+   "27079"
+  ],
+  "arco": [
+   "27081"
+  ],
+  "hendricks": [
+   "27081"
+  ],
+  "ivanhoe": [
+   "27081"
+  ],
+  "lake benton": [
+   "27081"
+  ],
+  "tyler": [
+   "27081"
+  ],
+  "balaton": [
+   "27083"
+  ],
+  "cottonwood": [
+   "27083"
+  ],
+  "florence": [
+   "27083"
+  ],
+  "garvin": [
+   "27083"
+  ],
+  "ghent": [
+   "27083"
+  ],
+  "lynd": [
+   "27083"
+  ],
+  "marshall": [
+   "27083"
+  ],
+  "minneota": [
+   "27083"
+  ],
+  "russell": [
+   "27083"
+  ],
+  "taunton": [
+   "27083"
+  ],
+  "tracy": [
+   "27083"
+  ],
+  "biscay": [
+   "27085"
+  ],
+  "brownton": [
+   "27085"
+  ],
+  "glencoe": [
+   "27085"
+  ],
+  "hutchinson": [
+   "27085"
+  ],
+  "lester prairie": [
+   "27085"
+  ],
+  "plato": [
+   "27085"
+  ],
+  "silver lake": [
+   "27085"
+  ],
+  "stewart": [
+   "27085"
+  ],
+  "winsted": [
+   "27085"
+  ],
+  "beaulieu": [
+   "27087"
+  ],
+  "bejou": [
+   "27087"
+  ],
+  "mahnomen": [
+   "27087",
+   "27137"
+  ],
+  "midway": [
+   "27087"
+  ],
+  "naytahwaush": [
+   "27087"
+  ],
+  "pine bend": [
+   "27087"
+  ],
+  "riverland": [
+   "27087"
+  ],
+  "the ranch": [
+   "27087"
+  ],
+  "waubun": [
+   "27087"
+  ],
+  "west roy lake": [
+   "27087"
+  ],
+  "alvarado": [
+   "27089"
+  ],
+  "argyle": [
+   "27089"
+  ],
+  "grygla": [
+   "27089"
+  ],
+  "holt": [
+   "27089"
+  ],
+  "middle river": [
+   "27089"
+  ],
+  "newfolden": [
+   "27089"
+  ],
+  "oslo": [
+   "27089"
+  ],
+  "stephen": [
+   "27089"
+  ],
+  "strandquist": [
+   "27089"
+  ],
+  "viking": [
+   "27089"
+  ],
+  "warren": [
+   "27089"
+  ],
+  "ceylon": [
+   "27091"
+  ],
+  "dunnell": [
+   "27091"
+  ],
+  "fairmont": [
+   "27091"
+  ],
+  "granada": [
+   "27091"
+  ],
+  "northrop": [
+   "27091"
+  ],
+  "ormsby": [
+   "27091",
+   "27165"
+  ],
+  "sherburn": [
+   "27091"
+  ],
+  "trimont": [
+   "27091"
+  ],
+  "truman": [
+   "27091"
+  ],
+  "welcome": [
+   "27091"
+  ],
+  "cedar mills": [
+   "27093"
+  ],
+  "cosmos": [
+   "27093"
+  ],
+  "darwin": [
+   "27093"
+  ],
+  "dassel": [
+   "27093"
+  ],
+  "eden valley": [
+   "27093",
+   "27145"
+  ],
+  "grove city": [
+   "27093"
+  ],
+  "kingston": [
+   "27093"
+  ],
+  "litchfield": [
+   "27093"
+  ],
+  "watkins": [
+   "27093"
+  ],
+  "bock": [
+   "27095"
+  ],
+  "foreston": [
+   "27095"
+  ],
+  "isle": [
+   "27095"
+  ],
+  "milaca": [
+   "27095"
+  ],
+  "onamia": [
+   "27095"
+  ],
+  "pease": [
+   "27095"
+  ],
+  "princeton": [
+   "27095",
+   "27141"
+  ],
+  "vineland": [
+   "27095"
+  ],
+  "wahkon": [
+   "27095"
+  ],
+  "bowlus": [
+   "27097"
+  ],
+  "buckman": [
+   "27097"
+  ],
+  "elmdale": [
+   "27097"
+  ],
+  "flensburg": [
+   "27097"
+  ],
+  "genola": [
+   "27097"
+  ],
+  "harding": [
+   "27097"
+  ],
+  "hillman": [
+   "27097"
+  ],
+  "lastrup": [
+   "27097"
+  ],
+  "little falls": [
+   "27097"
+  ],
+  "pierz": [
+   "27097"
+  ],
+  "randall": [
+   "27097"
+  ],
+  "sobieski": [
+   "27097"
+  ],
+  "swanville": [
+   "27097",
+   "27153"
+  ],
+  "upsala": [
+   "27097"
+  ],
+  "adams": [
+   "27099"
+  ],
+  "austin": [
+   "27099"
+  ],
+  "brownsdale": [
+   "27099"
+  ],
+  "dexter": [
+   "27099"
+  ],
+  "elkton": [
+   "27099"
+  ],
+  "grand meadow": [
+   "27099"
+  ],
+  "lansing": [
+   "27099"
+  ],
+  "le roy": [
+   "27099"
+  ],
+  "lyle": [
+   "27099"
+  ],
+  "mapleview": [
+   "27099"
+  ],
+  "racine": [
+   "27099"
+  ],
+  "rose creek": [
+   "27099"
+  ],
+  "sargeant": [
+   "27099"
+  ],
+  "taopi": [
+   "27099"
+  ],
+  "waltham": [
+   "27099"
+  ],
+  "avoca": [
+   "27101"
+  ],
+  "chandler": [
+   "27101"
+  ],
+  "currie": [
+   "27101"
+  ],
+  "dovray": [
+   "27101"
+  ],
+  "fulda": [
+   "27101"
+  ],
+  "hadley": [
+   "27101"
+  ],
+  "iona": [
+   "27101"
+  ],
+  "lake wilson": [
+   "27101"
+  ],
+  "slayton": [
+   "27101"
+  ],
+  "the lakes": [
+   "27101"
+  ],
+  "courtland": [
+   "27103"
+  ],
+  "lafayette": [
+   "27103"
+  ],
+  "nicollet": [
+   "27103"
+  ],
+  "st. peter": [
+   "27103"
+  ],
+  "adrian": [
+   "27105"
+  ],
+  "bigelow": [
+   "27105"
+  ],
+  "brewster": [
+   "27105"
+  ],
+  "dundee": [
+   "27105"
+  ],
+  "ellsworth": [
+   "27105"
+  ],
+  "kinbrae": [
+   "27105"
+  ],
+  "leota": [
+   "27105"
+  ],
+  "lismore": [
+   "27105"
+  ],
+  "round lake": [
+   "27105"
+  ],
+  "rushmore": [
+   "27105"
+  ],
+  "wilmont": [
+   "27105"
+  ],
+  "worthington": [
+   "27105"
+  ],
+  "ada": [
+   "27107"
+  ],
+  "borup": [
+   "27107"
+  ],
+  "gary": [
+   "27107"
+  ],
+  "halstad": [
+   "27107"
+  ],
+  "hendrum": [
+   "27107"
+  ],
+  "perley": [
+   "27107"
+  ],
+  "shelly": [
+   "27107"
+  ],
+  "twin valley": [
+   "27107"
+  ],
+  "byron": [
+   "27109"
+  ],
+  "dover": [
+   "27109"
+  ],
+  "eyota": [
+   "27109"
+  ],
+  "high forest": [
+   "27109"
+  ],
+  "marion": [
+   "27109"
+  ],
+  "oronoco": [
+   "27109"
+  ],
+  "rochester": [
+   "27109"
+  ],
+  "stewartville": [
+   "27109"
+  ],
+  "battle lake": [
+   "27111"
+  ],
+  "bluffton": [
+   "27111"
+  ],
+  "clitherall": [
+   "27111"
+  ],
+  "dalton": [
+   "27111"
+  ],
+  "deer creek": [
+   "27111"
+  ],
+  "dent": [
+   "27111"
+  ],
+  "elizabeth": [
+   "27111"
+  ],
+  "erhard": [
+   "27111"
+  ],
+  "fergus falls": [
+   "27111"
+  ],
+  "henning": [
+   "27111"
+  ],
+  "new york mills": [
+   "27111"
+  ],
+  "ottertail": [
+   "27111"
+  ],
+  "parkers prairie": [
+   "27111"
+  ],
+  "pelican rapids": [
+   "27111"
+  ],
+  "perham": [
+   "27111"
+  ],
+  "richville": [
+   "27111"
+  ],
+  "rothsay": [
+   "27111",
+   "27167"
+  ],
+  "underwood": [
+   "27111"
+  ],
+  "urbank": [
+   "27111"
+  ],
+  "vergas": [
+   "27111"
+  ],
+  "vining": [
+   "27111"
+  ],
+  "wadena": [
+   "27111",
+   "27159"
+  ],
+  "goodridge": [
+   "27113"
+  ],
+  "st. hilaire": [
+   "27113"
+  ],
+  "thief river falls": [
+   "27113"
+  ],
+  "askov": [
+   "27115"
+  ],
+  "brook park": [
+   "27115"
+  ],
+  "bruno": [
+   "27115"
+  ],
+  "denham": [
+   "27115"
+  ],
+  "finlayson": [
+   "27115"
+  ],
+  "henriette": [
+   "27115"
+  ],
+  "hinckley": [
+   "27115"
+  ],
+  "kerrick": [
+   "27115"
+  ],
+  "pine city": [
+   "27115"
+  ],
+  "rock creek": [
+   "27115"
+  ],
+  "rutledge": [
+   "27115"
+  ],
+  "sandstone": [
+   "27115"
+  ],
+  "sturgeon lake": [
+   "27115"
+  ],
+  "willow river": [
+   "27115"
+  ],
+  "edgerton": [
+   "27117"
+  ],
+  "hatfield": [
+   "27117"
+  ],
+  "holland": [
+   "27117"
+  ],
+  "ihlen": [
+   "27117"
+  ],
+  "jasper": [
+   "27117",
+   "27133"
+  ],
+  "pipestone": [
+   "27117"
+  ],
+  "ruthton": [
+   "27117"
+  ],
+  "trosky": [
+   "27117"
+  ],
+  "woodstock": [
+   "27117"
+  ],
+  "beltrami": [
+   "27119"
+  ],
+  "climax": [
+   "27119"
+  ],
+  "crookston": [
+   "27119"
+  ],
+  "east grand forks": [
+   "27119"
+  ],
+  "erskine": [
+   "27119"
+  ],
+  "fertile": [
+   "27119"
+  ],
+  "fisher": [
+   "27119"
+  ],
+  "fosston": [
+   "27119"
+  ],
+  "gully": [
+   "27119"
+  ],
+  "lengby": [
+   "27119"
+  ],
+  "mcintosh": [
+   "27119"
+  ],
+  "mentor": [
+   "27119"
+  ],
+  "nielsville": [
+   "27119"
+  ],
+  "trail": [
+   "27119"
+  ],
+  "winger": [
+   "27119"
+  ],
+  "brooten": [
+   "27121",
+   "27145"
+  ],
+  "cyrus": [
+   "27121"
+  ],
+  "farwell": [
+   "27121"
+  ],
+  "glenwood": [
+   "27121"
+  ],
+  "long beach": [
+   "27121"
+  ],
+  "lowry": [
+   "27121"
+  ],
+  "sedan": [
+   "27121"
+  ],
+  "starbuck": [
+   "27121"
+  ],
+  "villard": [
+   "27121"
+  ],
+  "westport": [
+   "27121"
+  ],
+  "arden hills": [
+   "27123"
+  ],
+  "falcon heights": [
+   "27123"
+  ],
+  "gem lake": [
+   "27123"
+  ],
+  "lauderdale": [
+   "27123"
+  ],
+  "little canada": [
+   "27123"
+  ],
+  "maplewood": [
+   "27123"
+  ],
+  "mounds view": [
+   "27123"
+  ],
+  "new brighton": [
+   "27123"
+  ],
+  "north oaks": [
+   "27123"
+  ],
+  "north st. paul": [
+   "27123"
+  ],
+  "roseville": [
+   "27123"
+  ],
+  "st. paul": [
+   "27123"
+  ],
+  "shoreview": [
+   "27123"
+  ],
+  "vadnais heights": [
+   "27123"
+  ],
+  "white bear lake": [
+   "27123",
+   "27163"
+  ],
+  "brooks": [
+   "27125"
+  ],
+  "oklee": [
+   "27125"
+  ],
+  "plummer": [
+   "27125"
+  ],
+  "red lake falls": [
+   "27125"
+  ],
+  "belview": [
+   "27127"
+  ],
+  "clements": [
+   "27127"
+  ],
+  "delhi": [
+   "27127"
+  ],
+  "lamberton": [
+   "27127"
+  ],
+  "lucan": [
+   "27127"
+  ],
+  "milroy": [
+   "27127"
+  ],
+  "morgan": [
+   "27127"
+  ],
+  "redwood falls": [
+   "27127"
+  ],
+  "revere": [
+   "27127"
+  ],
+  "sanborn": [
+   "27127"
+  ],
+  "seaforth": [
+   "27127"
+  ],
+  "vesta": [
+   "27127"
+  ],
+  "wabasso": [
+   "27127"
+  ],
+  "walnut grove": [
+   "27127"
+  ],
+  "wanda": [
+   "27127"
+  ],
+  "bird island": [
+   "27129"
+  ],
+  "buffalo lake": [
+   "27129"
+  ],
+  "danube": [
+   "27129"
+  ],
+  "fairfax": [
+   "27129"
+  ],
+  "franklin": [
+   "27129"
+  ],
+  "hector": [
+   "27129"
+  ],
+  "morton": [
+   "27129"
+  ],
+  "olivia": [
+   "27129"
+  ],
+  "renville": [
+   "27129"
+  ],
+  "sacred heart": [
+   "27129"
+  ],
+  "dundas": [
+   "27131"
+  ],
+  "faribault": [
+   "27131"
+  ],
+  "lonsdale": [
+   "27131"
+  ],
+  "morristown": [
+   "27131"
+  ],
+  "nerstrand": [
+   "27131"
+  ],
+  "warsaw": [
+   "27131"
+  ],
+  "beaver creek": [
+   "27133"
+  ],
+  "hardwick": [
+   "27133"
+  ],
+  "hills": [
+   "27133"
+  ],
+  "kenneth": [
+   "27133"
+  ],
+  "luverne": [
+   "27133"
+  ],
+  "magnolia": [
+   "27133"
+  ],
+  "steen": [
+   "27133"
+  ],
+  "badger": [
+   "27135"
+  ],
+  "greenbush": [
+   "27135"
+  ],
+  "roseau": [
+   "27135"
+  ],
+  "strathcona": [
+   "27135"
+  ],
+  "warroad": [
+   "27135"
+  ],
+  "aurora": [
+   "27137"
+  ],
+  "babbitt": [
+   "27137"
+  ],
+  "biwabik": [
+   "27137"
+  ],
+  "brookston": [
+   "27137"
+  ],
+  "buhl": [
+   "27137"
+  ],
+  "chisholm": [
+   "27137"
+  ],
+  "cook": [
+   "27137"
+  ],
+  "duluth": [
+   "27137"
+  ],
+  "ely": [
+   "27137"
+  ],
+  "eveleth": [
+   "27137"
+  ],
+  "floodwood": [
+   "27137"
+  ],
+  "gilbert": [
+   "27137"
+  ],
+  "hermantown": [
+   "27137"
+  ],
+  "hibbing": [
+   "27137"
+  ],
+  "hoyt lakes": [
+   "27137"
+  ],
+  "iron junction": [
+   "27137"
+  ],
+  "kinney": [
+   "27137"
+  ],
+  "leonidas": [
+   "27137"
+  ],
+  "mckinley": [
+   "27137"
+  ],
+  "meadowlands": [
+   "27137"
+  ],
+  "mountain iron": [
+   "27137"
+  ],
+  "orr": [
+   "27137"
+  ],
+  "proctor": [
+   "27137"
+  ],
+  "soudan": [
+   "27137"
+  ],
+  "tower": [
+   "27137"
+  ],
+  "virginia": [
+   "27137"
+  ],
+  "winton": [
+   "27137"
+  ],
+  "belle plaine": [
+   "27139"
+  ],
+  "elko new market": [
+   "27139"
+  ],
+  "jordan": [
+   "27139"
+  ],
+  "prior lake": [
+   "27139"
+  ],
+  "savage": [
+   "27139"
+  ],
+  "shakopee": [
+   "27139"
+  ],
+  "becker": [
+   "27141"
+  ],
+  "clear lake": [
+   "27141"
+  ],
+  "elk river": [
+   "27141"
+  ],
+  "zimmerman": [
+   "27141"
+  ],
+  "arlington": [
+   "27143"
+  ],
+  "gaylord": [
+   "27143"
+  ],
+  "gibbon": [
+   "27143"
+  ],
+  "green isle": [
+   "27143"
+  ],
+  "henderson": [
+   "27143"
+  ],
+  "new auburn": [
+   "27143"
+  ],
+  "winthrop": [
+   "27143"
+  ],
+  "albany": [
+   "27145"
+  ],
+  "avon": [
+   "27145"
+  ],
+  "belgrade": [
+   "27145"
+  ],
+  "clearwater": [
+   "27145",
+   "27171"
+  ],
+  "cold spring": [
+   "27145"
+  ],
+  "elrosa": [
+   "27145"
+  ],
+  "fairhaven": [
+   "27145"
+  ],
+  "freeport": [
+   "27145"
+  ],
+  "greenwald": [
+   "27145"
+  ],
+  "holdingford": [
+   "27145"
+  ],
+  "kimball": [
+   "27145"
+  ],
+  "lake henry": [
+   "27145"
+  ],
+  "meire grove": [
+   "27145"
+  ],
+  "melrose": [
+   "27145"
+  ],
+  "new munich": [
+   "27145"
+  ],
+  "paynesville": [
+   "27145"
+  ],
+  "richmond": [
+   "27145"
+  ],
+  "rockville": [
+   "27145"
+  ],
+  "roscoe": [
+   "27145"
+  ],
+  "st. augusta": [
+   "27145"
+  ],
+  "st. john's university": [
+   "27145"
+  ],
+  "st. joseph": [
+   "27145"
+  ],
+  "st. martin": [
+   "27145"
+  ],
+  "st. rosa": [
+   "27145"
+  ],
+  "st. stephen": [
+   "27145"
+  ],
+  "sauk centre": [
+   "27145"
+  ],
+  "spring hill": [
+   "27145"
+  ],
+  "waite park": [
+   "27145"
+  ],
+  "ellendale": [
+   "27147"
+  ],
+  "medford": [
+   "27147"
+  ],
+  "owatonna": [
+   "27147"
+  ],
+  "alberta": [
+   "27149"
+  ],
+  "chokio": [
+   "27149"
+  ],
+  "donnelly": [
+   "27149"
+  ],
+  "hancock": [
+   "27149"
+  ],
+  "morris": [
+   "27149"
+  ],
+  "appleton": [
+   "27151"
+  ],
+  "benson": [
+   "27151"
+  ],
+  "clontarf": [
+   "27151"
+  ],
+  "danvers": [
+   "27151"
+  ],
+  "de graff": [
+   "27151"
+  ],
+  "holloway": [
+   "27151"
+  ],
+  "kerkhoven": [
+   "27151"
+  ],
+  "murdock": [
+   "27151"
+  ],
+  "bertha": [
+   "27153"
+  ],
+  "browerville": [
+   "27153"
+  ],
+  "burtrum": [
+   "27153"
+  ],
+  "clarissa": [
+   "27153"
+  ],
+  "eagle bend": [
+   "27153"
+  ],
+  "grey eagle": [
+   "27153"
+  ],
+  "hewitt": [
+   "27153"
+  ],
+  "long prairie": [
+   "27153"
+  ],
+  "staples": [
+   "27153",
+   "27159"
+  ],
+  "west union": [
+   "27153"
+  ],
+  "browns valley": [
+   "27155"
+  ],
+  "dumont": [
+   "27155"
+  ],
+  "tintah": [
+   "27155"
+  ],
+  "wheaton": [
+   "27155"
+  ],
+  "elgin": [
+   "27157"
+  ],
+  "hammond": [
+   "27157"
+  ],
+  "kellogg": [
+   "27157"
+  ],
+  "mazeppa": [
+   "27157"
+  ],
+  "millville": [
+   "27157"
+  ],
+  "minneiska": [
+   "27157",
+   "27169"
+  ],
+  "plainview": [
+   "27157"
+  ],
+  "wabasha": [
+   "27157"
+  ],
+  "zumbro falls": [
+   "27157"
+  ],
+  "aldrich": [
+   "27159"
+  ],
+  "menahga": [
+   "27159"
+  ],
+  "nimrod": [
+   "27159"
+  ],
+  "sebeka": [
+   "27159"
+  ],
+  "verndale": [
+   "27159"
+  ],
+  "janesville": [
+   "27161"
+  ],
+  "new richland": [
+   "27161"
+  ],
+  "waldorf": [
+   "27161"
+  ],
+  "waseca": [
+   "27161"
+  ],
+  "afton": [
+   "27163"
+  ],
+  "bayport": [
+   "27163"
+  ],
+  "birchwood village": [
+   "27163"
+  ],
+  "cottage grove": [
+   "27163"
+  ],
+  "dellwood": [
+   "27163"
+  ],
+  "forest lake": [
+   "27163"
+  ],
+  "grant": [
+   "27163"
+  ],
+  "hugo": [
+   "27163"
+  ],
+  "lake elmo": [
+   "27163"
+  ],
+  "lakeland": [
+   "27163"
+  ],
+  "lakeland shores": [
+   "27163"
+  ],
+  "lake st. croix beach": [
+   "27163"
+  ],
+  "landfall": [
+   "27163"
+  ],
+  "mahtomedi": [
+   "27163"
+  ],
+  "marine on st. croix": [
+   "27163"
+  ],
+  "newport": [
+   "27163"
+  ],
+  "oakdale": [
+   "27163"
+  ],
+  "oak park heights": [
+   "27163"
+  ],
+  "pine springs": [
+   "27163"
+  ],
+  "st. marys point": [
+   "27163"
+  ],
+  "st. paul park": [
+   "27163"
+  ],
+  "scandia": [
+   "27163"
+  ],
+  "stillwater": [
+   "27163"
+  ],
+  "willernie": [
+   "27163"
+  ],
+  "woodbury": [
+   "27163"
+  ],
+  "butterfield": [
+   "27165"
+  ],
+  "darfur": [
+   "27165"
+  ],
+  "la salle": [
+   "27165"
+  ],
+  "lewisville": [
+   "27165"
+  ],
+  "madelia": [
+   "27165"
+  ],
+  "odin": [
+   "27165"
+  ],
+  "st. james": [
+   "27165"
+  ],
+  "breckenridge": [
+   "27167"
+  ],
+  "campbell": [
+   "27167"
+  ],
+  "doran": [
+   "27167"
+  ],
+  "foxhome": [
+   "27167"
+  ],
+  "kent": [
+   "27167"
+  ],
+  "nashua": [
+   "27167"
+  ],
+  "wolverton": [
+   "27167"
+  ],
+  "altura": [
+   "27169"
+  ],
+  "dakota": [
+   "27169"
+  ],
+  "dresbach": [
+   "27169"
+  ],
+  "elba": [
+   "27169"
+  ],
+  "goodview": [
+   "27169"
+  ],
+  "homer": [
+   "27169"
+  ],
+  "lewiston": [
+   "27169"
+  ],
+  "minnesota city": [
+   "27169"
+  ],
+  "pickwick": [
+   "27169"
+  ],
+  "rollingstone": [
+   "27169"
+  ],
+  "st. charles": [
+   "27169"
+  ],
+  "stockton": [
+   "27169"
+  ],
+  "utica": [
+   "27169"
+  ],
+  "winona": [
+   "27169"
+  ],
+  "albertville": [
+   "27171"
+  ],
+  "annandale": [
+   "27171"
+  ],
+  "buffalo": [
+   "27171"
+  ],
+  "cokato": [
+   "27171"
+  ],
+  "delano": [
+   "27171"
+  ],
+  "howard lake": [
+   "27171"
+  ],
+  "maple lake": [
+   "27171"
+  ],
+  "monticello": [
+   "27171"
+  ],
+  "montrose": [
+   "27171"
+  ],
+  "otsego": [
+   "27171"
+  ],
+  "st. michael": [
+   "27171"
+  ],
+  "silver creek": [
+   "27171"
+  ],
+  "south haven": [
+   "27171"
+  ],
+  "waverly": [
+   "27171"
+  ],
+  "canby": [
+   "27173"
+  ],
+  "clarkfield": [
+   "27173"
+  ],
+  "echo": [
+   "27173"
+  ],
+  "hanley falls": [
+   "27173"
+  ],
+  "hazel run": [
+   "27173"
+  ],
+  "porter": [
+   "27173"
+  ],
+  "st. leo": [
+   "27173"
+  ],
+  "wood lake": [
+   "27173"
+  ]
+ },
+ "zones": {
+  "MNZ001": "West Polk",
+  "MNZ002": "Norman",
+  "MNZ003": "Clay",
+  "MNZ004": "Kittson",
+  "MNZ005": "Roseau",
+  "MNZ006": "Lake Of The Woods",
+  "MNZ007": "West Marshall",
+  "MNZ008": "East Marshall",
+  "MNZ009": "North Beltrami",
+  "MNZ010": "Koochiching",
+  "MNZ011": "North St. Louis",
+  "MNZ012": "Northern Cook/Northern Lake",
+  "MNZ013": "Pennington",
+  "MNZ014": "Red Lake",
+  "MNZ015": "East Polk",
+  "MNZ016": "North Clearwater",
+  "MNZ017": "South Beltrami",
+  "MNZ018": "North Itasca",
+  "MNZ019": "Central St. Louis",
+  "MNZ020": "Southern Lake/North Shore",
+  "MNZ021": "Southern Cook/North Shore",
+  "MNZ022": "Mahnomen",
+  "MNZ023": "South Clearwater",
+  "MNZ024": "Hubbard",
+  "MNZ025": "North Cass",
+  "MNZ026": "South Itasca",
+  "MNZ027": "West Becker",
+  "MNZ028": "East Becker",
+  "MNZ029": "Wilkin",
+  "MNZ030": "West Otter Tail",
+  "MNZ031": "East Otter Tail",
+  "MNZ032": "Wadena",
+  "MNZ033": "South Cass",
+  "MNZ034": "Crow Wing",
+  "MNZ035": "Northern Aitkin",
+  "MNZ036": "South Aitkin",
+  "MNZ037": "Carlton/South St. Louis",
+  "MNZ038": "Pine",
+  "MNZ039": "Traverse",
+  "MNZ040": "Grant",
+  "MNZ041": "Douglas",
+  "MNZ042": "Todd",
+  "MNZ043": "Morrison",
+  "MNZ044": "Mille Lacs",
+  "MNZ045": "Kanabec",
+  "MNZ046": "Big Stone",
+  "MNZ047": "Stevens",
+  "MNZ048": "Pope",
+  "MNZ049": "Stearns",
+  "MNZ050": "Benton",
+  "MNZ051": "Sherburne",
+  "MNZ052": "Isanti",
+  "MNZ053": "Chisago",
+  "MNZ054": "Lac Qui Parle",
+  "MNZ055": "Swift",
+  "MNZ056": "Chippewa",
+  "MNZ057": "Kandiyohi",
+  "MNZ058": "Meeker",
+  "MNZ059": "Wright",
+  "MNZ060": "Hennepin",
+  "MNZ061": "Anoka",
+  "MNZ062": "Ramsey",
+  "MNZ063": "Washington",
+  "MNZ064": "Yellow Medicine",
+  "MNZ065": "Renville",
+  "MNZ066": "McLeod",
+  "MNZ067": "Sibley",
+  "MNZ068": "Carver",
+  "MNZ069": "Scott",
+  "MNZ070": "Dakota",
+  "MNZ071": "Lincoln",
+  "MNZ072": "Lyon",
+  "MNZ073": "Redwood",
+  "MNZ074": "Brown",
+  "MNZ075": "Nicollet",
+  "MNZ076": "Le Sueur",
+  "MNZ077": "Rice",
+  "MNZ078": "Goodhue",
+  "MNZ079": "Wabasha",
+  "MNZ080": "Murray",
+  "MNZ081": "Cottonwood",
+  "MNZ082": "Watonwan",
+  "MNZ083": "Blue Earth",
+  "MNZ084": "Waseca",
+  "MNZ085": "Steele",
+  "MNZ086": "Dodge",
+  "MNZ087": "Olmsted",
+  "MNZ088": "Winona",
+  "MNZ089": "Nobles",
+  "MNZ090": "Jackson",
+  "MNZ091": "Martin",
+  "MNZ092": "Faribault",
+  "MNZ093": "Freeborn",
+  "MNZ094": "Mower",
+  "MNZ095": "Fillmore",
+  "MNZ096": "Houston",
+  "MNZ097": "Pipestone",
+  "MNZ098": "Rock"
+ },
+ "sources": [
+  "https://api.weather.gov/zones?area=MN&type=county",
+  "https://api.weather.gov/zones?area=MN&type=forecast",
+  "https://www2.census.gov/geo/docs/reference/codes2020/place_by_cou/st27_mn_place_by_county2020.txt"
+ ]
+}

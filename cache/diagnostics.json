@@ -1,0 +1,53 @@
+[
+ {
+  "time": "2026-12-31T07:15:23.144935+00:00",
+  "stage": "mdh_detail_test",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/measles120926.html",
+  "result": "HTTP 200, actual body extracted",
+  "bytes": 72164
+ },
+ {
+  "time": "2026-12-31T07:15:23.144967+00:00",
+  "stage": "alternate_test",
+  "url": "https://www.health.mn.gov/news/pressrel/2026/measles120926.html",
+  "result": "failure",
+  "http_status": 403,
+  "error": "HTTP 403 Forbidden; no bypass"
+ },
+ {
+  "time": "2026-12-31T07:15:23.144971+00:00",
+  "stage": "alternate_test",
+  "url": "https://www2cdn.web.health.state.mn.us/news/pressrel/2026/measles120926.html",
+  "result": "failure",
+  "error": "read timeout"
+ },
+ {
+  "time": "2026-12-31T07:15:30.683218+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/products/5b3c9965-73a1-4883-a72a-fd29b220f0c4",
+  "result": "failure",
+  "error_type": "ValueError",
+  "error": "Incomplete model output",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:11:00+00:00",
+  "stage": "nws_history_test",
+  "url": "https://api.weather.gov/alerts?area=MN&limit=500",
+  "result": "HTTP 200; 108 records"
+ },
+ {
+  "time": "2026-12-31T07:08:00+00:00",
+  "stage": "nws_active_test",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "HTTP 200; 0 active records"
+ },
+ {
+  "time": "2026-12-31T07:17:00+00:00",
+  "stage": "official_backup_test",
+  "url": "https://www.web.health.state.mn.us/news/pressrel/2026/measles120926.html",
+  "result": "failure",
+  "error_type": "TimeoutError",
+  "error": "read timeout"
+ }
+]
