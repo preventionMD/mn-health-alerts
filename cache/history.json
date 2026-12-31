@@ -928,7 +928,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2026-12-31T07:33:37.151113+00:00",
+  "detail_checked": "2026-12-31T09:20:05.793262+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
   "body_en": [
    "Minnesota Governor Tim Walz proclaimed August as Breastfeeding Awareness Month in Minnesota",
@@ -1210,8 +1210,8 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2026-12-31T07:33:46.905913+00:00",
-  "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "detail_checked": "2026-12-31T09:21:57.056972+00:00",
+  "detail_source": "https://www.web.health.state.mn.us/news/pressrel/2026/opioids060126.html",
   "body_en": [
    "The Minnesota Department of Health, in partnership with Hennepin Healthcare, is helping Minnesotans manage their pain without opioids. NOPAIN MN is a comprehensive, searchable public resource that maps the locations of non-opioid pain management providers across the state.",
    "Minnesota is currently the only state in the country with a resource map of this kind. The online tool maps out a network of more than 17,000 providers offering treatments that do not involve opioids. The map includes a wide range of evidence-based care, including physical therapy, psychotherapy, chiropractic care, acupuncture, yoga, massage therapy and more.",
@@ -8160,7 +8160,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "65dee4155484f55527523536192ff0f0de8939123b4076bd1ba86887d1d37deb",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.007.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.90413fbdd78787f9f95e6de31c4a1a1baa3d6f40.007.1",
@@ -8319,7 +8323,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "97291bf4d3786ac180191751986458f2c483f3901d1d020be8d54750cf57fe8b",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.001.1",
@@ -8406,7 +8414,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Storm Warning",
+  "content_hash": "642ba0c1b42abbf62c995466fbe36277976af1119ffa3fd267f0450573a0ebda",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.007.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.007.1",
@@ -8472,7 +8484,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "5933e0a8edb8a7d0ef9f042344476d5ac7fc60dbc8333710ca230587961e3b63",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.002.2": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.002.2",
@@ -8534,7 +8550,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "a7f3c27dcd19251ebf4a75dd514c70f64ba9e09cea2d45bb3dc7c3a1abe66e1c",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.006.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.006.1",
@@ -8600,7 +8620,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "f24a3bdda8a866599277905e30a7599c776f099f59449b065fb61407117c63ca",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.001.2": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.001.2",
@@ -8674,7 +8698,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "eac1c755fb82f78fbb047fdbaf2d9ef73917262c40f5c3aede2b42d779beee27",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daabb9d09ad139b27e6c243489bdeea2153d585d.002.1",
@@ -8749,7 +8777,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Winter Storm Warning",
+  "content_hash": "0260864d3665dba7536d4d293cc82ad01d80de8ff8ebf26931d4431a634834e0",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2e77bf1077cc85496a8c0df20420825616be8a9.001.1",
