@@ -49,5 +49,128 @@
   "result": "failure",
   "error_type": "TimeoutError",
   "error": "read timeout"
+ },
+ {
+  "time": "2026-12-31T07:31:57.009626+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T07:32:35.828125+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T07:32:36.079889+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2026-12-31T07:33:21.309465+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
+  "result": "failure",
+  "error_type": "TimeoutError",
+  "error": "The read operation timed out",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:37.151052+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
+  "result": "success_retry"
+ },
+ {
+  "time": "2026-12-31T07:33:37.151740+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:46.905846+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T07:33:46.906423+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.046312+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.518eaf8c44b6618d012771fb3f2a13d7dd40f0ba.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.048442+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f5f356d0cd41468cea23134dcc0731473cebf5.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.049349+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b3ef8463aa5fb332ef630a8af6887f71d902f3f.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.051412+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.370daf8efb193437aa8c066126ba572338f72e29.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.053458+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4c08c1847b03732ee8cd54012413c7925ccbe17.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.055891+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af740a84f85c73c41fc0a3bce8c06550b0b4ca1e.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T07:33:47.056746+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
  }
 ]

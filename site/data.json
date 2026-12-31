@@ -1,10 +1,11 @@
 {
  "schema": 4,
- "updated": "2026-12-31T07:15:31.582470+00:00",
+ "updated": "2026-12-31T07:33:49.799577+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T07:08:00+00:00",
+   "last_success": "2026-12-31T07:31:57.009708+00:00",
+   "last_attempt": "2026-12-31T07:31:57.009717+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
@@ -13,7 +14,7 @@
    "last_success": "2026-12-31T06:41:25.289470+00:00",
    "count": 22,
    "url": "https://www.health.state.mn.us/news/pressrel/index.html",
-   "detail_ok": 13,
+   "detail_ok": 14,
    "translated": 13,
    "filtered": 8,
    "queued": 3
@@ -1173,20 +1174,36 @@
    "expires": null,
    "url": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
    "kind": "news",
-   "detail_status": "failed",
+   "detail_status": "ok",
    "event_type": "一般部门公告",
-   "title_zh": "明尼苏达州卫生部启动州首个消除病毒性肝炎计划",
-   "translation_status": "title_only",
-   "model": "argos-en-zh-1.9-ct2-v3.0",
    "relevance": "keep",
    "relevance_reason": "涉及居民健康风险／防护",
    "geography": {
-    "scope": "unknown",
+    "scope": "statewide",
     "counties": [],
     "cities": [],
     "statewide_guidance": false,
     "partial": false
-   }
+   },
+   "detail_checked": "2026-12-31T07:32:35.828198+00:00",
+   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
+   "body_en": [
+    "Plan aims to prevent, diagnose and treat viral hepatitis in Minnesota",
+    "The Minnesota Department of Health (MDH) published its first-ever Viral Hepatitis Elimination Plan, outlining more than 100 actions aimed at preventing, diagnosing, treating and responding to viral hepatitis A, B and C.",
+    "“Elimination,” as defined by the World Health Organization, does not mean zero cases of hepatitis but rather a 90% decrease in new infections and a 65% decrease in deaths. This plan aims to reach these milestones by 2030.",
+    "Viral hepatitis continues to be a notable public health issue in Minnesota. Hepatitis A causes short-term illness, but it can lead to hospitalization or even death. Hepatitis B and hepatitis C can cause lifelong disease, leading to long-term outcomes like liver cancer, liver failure and death.",
+    "“Preventing and treating viral hepatitis is essential to protecting the long-term health of Minnesotans across the state,” said Jessica Hancock-Allen, director of the infectious disease division at MDH. “We’re grateful to the partners who contributed to the development of the elimination plan, which represents our state’s commitment to prevent, diagnose, treat and respond to viral hepatitis.”",
+    "MDH developed the elimination plan as part of a partner coalition representing 21 agencies across Minnesota, including health care providers, community-based organizations, harm reduction service providers and the Department of Corrections. Partners met monthly for almost a year to create the plan for eliminating viral hepatitis in Minnesota. The outcome of this coalition work is an elimination plan that MDH is confident will move Minnesota toward hepatitis elimination.",
+    "The plan highlights Minnesota’s existing strengths, including high rates of disease reporting, continuing education opportunities for health care providers, opt-out testing in state correctional settings, rapid hepatitis C screening in community-based organizations who serve high-risk populations and robust perinatal hepatitis B screening and surveillance.",
+    "The plan also identifies measures to prevent new viral hepatitis infections and improve access and adherence to treatment among people currently living with viral hepatitis. Coalition members emphasized that resources supporting individual and community-level health would reduce the rate of new infections and increase treatment uptake.",
+    "Challenges noted in the plan include connecting patients to care following an initial diagnosis, expanding hepatitis B and C treatment within primary care settings, improving access to and affordability of curative hepatitis C medications, and increasing public awareness of the necessity of treatment for improved long-term health outcomes.",
+    "MDH has already begun coordinating with partners to implement activities outlined in the plan. The plan will be updated annually to show progress toward its stated goals.",
+    "For more information, including prevention and Minnesota statistics, visit Hepatitis .",
+    "-MDH- For more information, contact: Amy Barrett MDH Communications 651-201-4993 Amy.Barrett@state.mn.us"
+   ],
+   "body_title_en": "Minnesota Department of Health launches state’s first Viral Hepatitis Elimination Plan",
+   "content_hash": "cf8f6ae46192e43bdb8e02a6bf78809584af02eb57e57cfc5dd56f8c6232103a",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc558d1e810af4b0c7ac4620ac66de684c90165d.001.1",
@@ -2219,7 +2236,28 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "713970882a58caf45448257110690e9b21ab6edf6f8e7a6f1f5b1ed155f3b3bc",
+   "title_zh": "浓雾咨询",
+   "body_zh": [
+    "腾讯雾咨询被取消,不再有效."
+   ],
+   "summary": [
+    {
+     "en": "The Dense Fog Advisory has been cancelled and is no longer in effect.",
+     "zh": "腾讯雾咨询被取消,不再有效."
+    }
+   ],
+   "evidence": {
+    "area": [],
+    "population": [],
+    "action": [],
+    "uncertainty": []
+   },
+   "translation_status": "machine",
+   "model": "argos-en-zh-1.9-ct2-v3.0"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.518eaf8c44b6618d012771fb3f2a13d7dd40f0ba.002.1",
@@ -2390,7 +2428,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f5f356d0cd41468cea23134dcc0731473cebf5.002.1",
@@ -2447,7 +2489,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "a814dba61fb7aa9f5b77e2eb7c3d961822babdadb00aac4aeece00dd5d2a476e",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b3ef8463aa5fb332ef630a8af6887f71d902f3f.002.1",
@@ -2602,7 +2648,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.370daf8efb193437aa8c066126ba572338f72e29.002.1",
@@ -2733,7 +2783,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4c08c1847b03732ee8cd54012413c7925ccbe17.002.1",
@@ -2838,7 +2892,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "86f54bd39ed14b0cc955ab6ca6737c15984683072573388009792ae149220594",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af740a84f85c73c41fc0a3bce8c06550b0b4ca1e.001.1",
@@ -2888,7 +2946,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "7d388cc87f2746cf0b524774651cb97bcda16d6ecddab48ddb65ba5859471c4e",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.001.1",
@@ -2949,7 +3011,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "39c74a11f5f2211b5fb8c71df7ce75e1613835be79f38bc26501f0d0126f9e4f",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.002.1",

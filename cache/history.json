@@ -917,11 +917,8 @@
   "expires": null,
   "url": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
   "kind": "news",
-  "detail_status": "failed",
+  "detail_status": "ok",
   "event_type": "一般部门公告",
-  "title_zh": "更多明尼苏达家庭在世界母亲理事会的参与和支持下开始母乳喂养",
-  "translation_status": "title_only",
-  "model": "argos-en-zh-1.9-ct2-v3.0",
   "relevance": "review",
   "relevance_reason": "未确认与居民健康风险直接相关，暂不公开",
   "geography": {
@@ -930,7 +927,33 @@
    "cities": [],
    "statewide_guidance": false,
    "partial": false
-  }
+  },
+  "detail_checked": "2026-12-31T07:33:37.151113+00:00",
+  "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
+  "body_en": [
+   "Minnesota Governor Tim Walz proclaimed August as Breastfeeding Awareness Month in Minnesota",
+   "The Minnesota Department of Health (MDH) Special Supplemental Nutrition Program for Women, Infants and Children (WIC) is helping more parents initiate breastfeeding, which yields good health for parents and babies, as well as long-term cost savings.",
+   "With nearly 40% of infants born in Minnesota receiving WIC benefits, the program’s breastfeeding education efforts provide a real opportunity to help more families get the healthy benefits of breastfeeding. In 2025, 84.5% of parents who participated in WIC before the birth of their child ever breastfed or initiated breastfeeding. Initiation rates for WIC parents have steadily been rising from 40% in 1990, to 62% in 2001 and 81% in 2020. Nationally, the WIC breastfeeding initiation rate is 70%, according to a 2022 U.S. Department of Agriculture report , making Minnesota one of the top states in the country.",
+   "“WIC is a strong support program that’s helping parents breastfeed, which benefits both babies and parents,” said Minnesota WIC Director Kate Franken. “We know how important it is for pregnant parents to receive nutrition and breastfeeding education before their baby arrives. That’s why we encourage eligible families to apply for WIC as soon as they find out they’re pregnant. WIC’s breastfeeding support continues long after baby arrives to ensure breastfeeding as long as possible.”",
+   "WIC provides breastfeeding education during pregnancy and individualized support throughout the breastfeeding journey. Breastfeeding includes any infant being fed human milk - whether directly from the breast or chest or milk expressed via a pump.",
+   "In Minnesota, the overall breastfeeding initiation (ever breastfed) rate for newborns is 91.9%, significantly higher than the U.S. national average of 83.2%. Rates vary by region, demographics and hospital practices. You can review comprehensive tracking data on MDH’s Breastfeeding Among Infants Born in Minnesota webpage.",
+   "Research shows that breastfeeding promotes good health and benefits babies and parents.",
+   "Healthy for babies:",
+   "Human milk is the best source of nutrition for most babies. It is easy to digest and changes over time to meet baby’s nutritional needs.",
+   "Breastfed babies are healthier and have fewer infections and illnesses.",
+   "Breastfeeding helps your baby’s eyes and brain develop.",
+   "Good for parents:",
+   "Breastfeeding has health benefits like lowering the risk of ovarian cancer, breast cancer and osteoporosis.",
+   "Breastfeeding is great for parent-baby bonding.",
+   "Parents can breastfeed anytime and anywhere.",
+   "Breastfeeding can also lead to long-term cost savings. Because many families face barriers to breastfeeding, the U.S. spends tens of billions of dollars every year on extra medical care, lost productivity and preventable deaths. The newest research shows the real cost is likely over $100 billion annually, according to the study, The economic cost consequences of suboptimal infant and young child feeding practices: a scoping review .",
+   "The Walz-Flanagan administration has supported breastfeeding mothers by expanding the Women’s Economic Security Act. Changes passed in 2021 and 2023 required access to lactation spaces and paid break time for expressing milk at work.",
+   "August is National Breastfeeding Month , and Minnesota Gov. Walz has also proclaimed August as Breastfeeding Awareness Month in Minnesota (PDF) . “This is a great time to remind eligible families to take advantage of the lactation and education support WIC provides for pregnant and breastfeeding parents,” said Franken.",
+   "Learn more about WIC breastfeeding support: WIC Breastfeeding and You . You can also find help from a WIC peer breastfeeding counselor using Map of WIC Peer Programs ."
+  ],
+  "body_title_en": "More Minnesota Families initiating breastfeeding with WIC participation and support",
+  "content_hash": "74ae89033ade52193a3c419e892d30971ae77d0ad45790ddd1448989592fed2a",
+  "translation_status": "failed"
  },
  "https://www.health.state.mn.us/news/pressrel/2026/hearing072126.html": {
   "id": "https://www.health.state.mn.us/news/pressrel/2026/hearing072126.html",
@@ -1176,20 +1199,31 @@
   "expires": null,
   "url": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
   "kind": "news",
-  "detail_status": "failed",
+  "detail_status": "ok",
   "event_type": "一般部门公告",
-  "title_zh": "扩大的绘图工具包括17,000种治疗无类阿片疼痛的选项",
-  "translation_status": "title_only",
-  "model": "argos-en-zh-1.9-ct2-v3.0",
   "relevance": "review",
   "relevance_reason": "未确认与居民健康风险直接相关，暂不公开",
   "geography": {
-   "scope": "unknown",
+   "scope": "statewide",
    "counties": [],
    "cities": [],
    "statewide_guidance": false,
    "partial": false
-  }
+  },
+  "detail_checked": "2026-12-31T07:33:46.905913+00:00",
+  "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "body_en": [
+   "The Minnesota Department of Health, in partnership with Hennepin Healthcare, is helping Minnesotans manage their pain without opioids. NOPAIN MN is a comprehensive, searchable public resource that maps the locations of non-opioid pain management providers across the state.",
+   "Minnesota is currently the only state in the country with a resource map of this kind. The online tool maps out a network of more than 17,000 providers offering treatments that do not involve opioids. The map includes a wide range of evidence-based care, including physical therapy, psychotherapy, chiropractic care, acupuncture, yoga, massage therapy and more.",
+   "“Chronic pain can severely impact people’s wellbeing and quality of life. People want effective ways to manage their pain that do not rely on opioids. This tool can be that first step to finding safe effective pain treatment alternatives right in their communities,” said Minnesota Commissioner of Health Dr. Brooke Cunningham.",
+   "Nationally, 24% of adults had chronic pain in 2023, and 8.5% of adults had chronic pain that frequently limited life or work activities in the past 3 months, according to the most recent CDC data . The NOPAIN MN map highlights services that have been demonstrated to reduce chronic pain and improve quality of life. As alternatives to using opioid prescriptions for pain management, these often-underused options can provide effective treatment without the risk of substance misuse.",
+   "“A lot of people are surprised to find the number of providers who can help with pain present within neighborhoods throughout the state,” said Integrative Health Program Manager Catherine Justice with Hennepin Healthcare Integrative Medicine. “NOPAIN MN helps connect people with a whole range of evidence-based pain care options so that they can find the strategy that works best for them. It’s a shining example of how Minnesotans excel at caring for each other.”",
+   "The tool presents an opportunity for providers to strengthen Minnesota’s network for whole-person, patient-centered pain care. Local providers can create a free provider profile at nopainmn.org to join the community and support patients.",
+   "Expanding access to alternative pain management is a crucial piece of Minnesota’s multi-pronged approach to the opioid crisis. By pairing prevention tools like NOPAIN MN with efforts, such as widespread naloxone distribution and increased access to treatment, the state is successfully saving lives. According to state health data, opioid-related overdose deaths in Minnesota dropped by about one-third, falling from 1,001 in 2023 to 678 in 2024."
+  ],
+  "body_title_en": "Expanded mapping tool includes 17,000 options for treating pain without opioids",
+  "content_hash": "d9114bcd9e1fecee5df821c896050df9a49581c83c9f1c8f0e0d36226d2e7051",
+  "translation_status": "failed"
  },
  "https://www.health.state.mn.us/news/pressrel/2026/salmonella052226.html": {
   "id": "https://www.health.state.mn.us/news/pressrel/2026/salmonella052226.html",
@@ -1567,20 +1601,36 @@
   "expires": null,
   "url": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
   "kind": "news",
-  "detail_status": "failed",
+  "detail_status": "ok",
   "event_type": "一般部门公告",
-  "title_zh": "明尼苏达州卫生部启动州首个消除病毒性肝炎计划",
-  "translation_status": "title_only",
-  "model": "argos-en-zh-1.9-ct2-v3.0",
   "relevance": "keep",
   "relevance_reason": "涉及居民健康风险／防护",
   "geography": {
-   "scope": "unknown",
+   "scope": "statewide",
    "counties": [],
    "cities": [],
    "statewide_guidance": false,
    "partial": false
-  }
+  },
+  "detail_checked": "2026-12-31T07:32:35.828198+00:00",
+  "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
+  "body_en": [
+   "Plan aims to prevent, diagnose and treat viral hepatitis in Minnesota",
+   "The Minnesota Department of Health (MDH) published its first-ever Viral Hepatitis Elimination Plan, outlining more than 100 actions aimed at preventing, diagnosing, treating and responding to viral hepatitis A, B and C.",
+   "“Elimination,” as defined by the World Health Organization, does not mean zero cases of hepatitis but rather a 90% decrease in new infections and a 65% decrease in deaths. This plan aims to reach these milestones by 2030.",
+   "Viral hepatitis continues to be a notable public health issue in Minnesota. Hepatitis A causes short-term illness, but it can lead to hospitalization or even death. Hepatitis B and hepatitis C can cause lifelong disease, leading to long-term outcomes like liver cancer, liver failure and death.",
+   "“Preventing and treating viral hepatitis is essential to protecting the long-term health of Minnesotans across the state,” said Jessica Hancock-Allen, director of the infectious disease division at MDH. “We’re grateful to the partners who contributed to the development of the elimination plan, which represents our state’s commitment to prevent, diagnose, treat and respond to viral hepatitis.”",
+   "MDH developed the elimination plan as part of a partner coalition representing 21 agencies across Minnesota, including health care providers, community-based organizations, harm reduction service providers and the Department of Corrections. Partners met monthly for almost a year to create the plan for eliminating viral hepatitis in Minnesota. The outcome of this coalition work is an elimination plan that MDH is confident will move Minnesota toward hepatitis elimination.",
+   "The plan highlights Minnesota’s existing strengths, including high rates of disease reporting, continuing education opportunities for health care providers, opt-out testing in state correctional settings, rapid hepatitis C screening in community-based organizations who serve high-risk populations and robust perinatal hepatitis B screening and surveillance.",
+   "The plan also identifies measures to prevent new viral hepatitis infections and improve access and adherence to treatment among people currently living with viral hepatitis. Coalition members emphasized that resources supporting individual and community-level health would reduce the rate of new infections and increase treatment uptake.",
+   "Challenges noted in the plan include connecting patients to care following an initial diagnosis, expanding hepatitis B and C treatment within primary care settings, improving access to and affordability of curative hepatitis C medications, and increasing public awareness of the necessity of treatment for improved long-term health outcomes.",
+   "MDH has already begun coordinating with partners to implement activities outlined in the plan. The plan will be updated annually to show progress toward its stated goals.",
+   "For more information, including prevention and Minnesota statistics, visit Hepatitis .",
+   "-MDH- For more information, contact: Amy Barrett MDH Communications 651-201-4993 Amy.Barrett@state.mn.us"
+  ],
+  "body_title_en": "Minnesota Department of Health launches state’s first Viral Hepatitis Elimination Plan",
+  "content_hash": "cf8f6ae46192e43bdb8e02a6bf78809584af02eb57e57cfc5dd56f8c6232103a",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc558d1e810af4b0c7ac4620ac66de684c90165d.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc558d1e810af4b0c7ac4620ac66de684c90165d.001.1",
@@ -2733,7 +2783,28 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "713970882a58caf45448257110690e9b21ab6edf6f8e7a6f1f5b1ed155f3b3bc",
+  "title_zh": "浓雾咨询",
+  "body_zh": [
+   "腾讯雾咨询被取消,不再有效."
+  ],
+  "summary": [
+   {
+    "en": "The Dense Fog Advisory has been cancelled and is no longer in effect.",
+    "zh": "腾讯雾咨询被取消,不再有效."
+   }
+  ],
+  "evidence": {
+   "area": [],
+   "population": [],
+   "action": [],
+   "uncertainty": []
+  },
+  "translation_status": "machine",
+  "model": "argos-en-zh-1.9-ct2-v3.0"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.518eaf8c44b6618d012771fb3f2a13d7dd40f0ba.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.518eaf8c44b6618d012771fb3f2a13d7dd40f0ba.002.1",
@@ -2904,7 +2975,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f5f356d0cd41468cea23134dcc0731473cebf5.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f5f356d0cd41468cea23134dcc0731473cebf5.002.1",
@@ -2961,7 +3036,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "a814dba61fb7aa9f5b77e2eb7c3d961822babdadb00aac4aeece00dd5d2a476e",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0776d39bfceb1feb9b79dc1a84ba49fda8dc659.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0776d39bfceb1feb9b79dc1a84ba49fda8dc659.001.1",
@@ -3171,7 +3250,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.370daf8efb193437aa8c066126ba572338f72e29.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.370daf8efb193437aa8c066126ba572338f72e29.002.1",
@@ -3302,7 +3385,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "497bbe7d77394a3d89b5e6462589c3c9c436169ce4eefb0a2ccfd75a82cf046f",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7e9b67a5e29e4997fc30f5895df212761f19cf7.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7e9b67a5e29e4997fc30f5895df212761f19cf7.001.1",
@@ -3533,7 +3620,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "86f54bd39ed14b0cc955ab6ca6737c15984683072573388009792ae149220594",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af740a84f85c73c41fc0a3bce8c06550b0b4ca1e.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af740a84f85c73c41fc0a3bce8c06550b0b4ca1e.001.1",
@@ -3583,7 +3674,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "7d388cc87f2746cf0b524774651cb97bcda16d6ecddab48ddb65ba5859471c4e",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.001.1",
@@ -3644,7 +3739,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "39c74a11f5f2211b5fb8c71df7ce75e1613835be79f38bc26501f0d0126f9e4f",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09a7f4950655c9e65ca63b91e60411cd2f29a874.002.1",
