@@ -1312,5 +1312,68 @@
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:44.206717+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:44.568169+00:00",
+  "stage": "mdh_index",
+  "url": "https://www.health.state.mn.us/news/pressrel/index.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:47.650258+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:49.247528+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2026-12-31T19:19:49.623051+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:49.623617+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T19:19:49.940154+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T19:19:49.940971+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T19:19:53.589696+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
  }
 ]

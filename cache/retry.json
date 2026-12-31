@@ -19,5 +19,26 @@
   "next_attempt": "2026-12-31T19:32:36.079832+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": 403
+ },
+ "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html": {
+  "attempts": 1,
+  "stage": "translation",
+  "next_attempt": "2027-01-01T07:19:49.247500+00:00",
+  "last_error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html": {
+  "attempts": 1,
+  "stage": "translation",
+  "next_attempt": "2026-12-31T19:49:49.623603+00:00",
+  "last_error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html": {
+  "attempts": 1,
+  "stage": "translation",
+  "next_attempt": "2026-12-31T19:49:49.940957+00:00",
+  "last_error": "HTTP Error 403: Forbidden",
+  "http_status": null
  }
 }
