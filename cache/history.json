@@ -9983,7 +9983,7 @@
   "vtec": [],
   "message_type": "Alert",
   "refs": [],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "Areas of light freezing mist and drizzle are occurring this\nmorning within portions of eastern North Dakota into northwest and\nwest-central Minnesota. This may lead to potentially slick travel\nconditions on untreated surfaces. Morning commuters should be\nprepared for changing travel conditions, slow down, not use cruise\ncontrol, and leave extra distance between vehicles. Fog is also\noccurring, and commuters should keep headlights on."
   ],
@@ -10060,7 +10060,7 @@
   "vtec": [],
   "message_type": "Alert",
   "refs": [],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "Areas of fog, very light freezing mist and drizzle are occurring\nthis morning within portions of north central and northeast South\nDakota, as well as west central Minnesota. This may lead to\npotentially slick travel conditions on untreated surfaces, with\nsurface temperatures below freezing. Morning commuters should be\nprepared for changing travel conditions, slow down, avoid using\ncruise control, and leave extra distance between vehicles."
   ],
@@ -10120,7 +10120,7 @@
   "vtec": [],
   "message_type": "Alert",
   "refs": [],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "Areas of light freezing mist and drizzle are occurring this\nmorning within portions of west-central Minnesota. This may lead\nto potentially slick travel conditions on untreated surfaces.\nMorning commuters should be prepared for changing travel\nconditions, slow down, not use cruise control, and leave extra\ndistance between vehicles. Fog is also occurring and commuters\nshould keep headlights on."
   ],
