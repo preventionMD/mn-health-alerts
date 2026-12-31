@@ -1432,5 +1432,119 @@
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:50.367542+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:51.053272+00:00",
+  "stage": "nws_history",
+  "url": "https://api.weather.gov/alerts?area=MN&limit=500",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:51.309693+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ARX",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:51.937638+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/3eb63818-a911-4e0c-8ee8-97b94ff30a44",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:52.113791+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/MPX",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:52.556699+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/2c30c436-b095-4faf-862d-a581c38d080e",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:52.812550+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/DLH",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:53.177750+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/c57d4416-8e80-489a-866a-710fa2c70fe2",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:53.449451+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FGF",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:53.795780+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/5b937f99-5803-43b2-b92a-ae7dee0d8c1b",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:54.019199+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FSD",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:54.222809+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ABR",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:54.556389+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/041f9c1c-ae71-4daa-b623-f54f486b9043",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:54.892926+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:55.149877+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2026-12-31T21:11:55.458035+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T21:11:55.458721+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T21:11:59.051390+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
  }
 ]
