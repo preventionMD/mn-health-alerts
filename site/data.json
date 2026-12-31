@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "version": "5.0",
- "updated": "2026-12-31T22:09:23.053068+00:00",
+ "updated": "2026-12-31T22:17:38.667655+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T22:09:19.503999+00:00",
-   "last_attempt": "2026-12-31T22:09:19.504003+00:00",
+   "last_success": "2026-12-31T22:17:35.708843+00:00",
+   "last_attempt": "2026-12-31T22:17:35.708847+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
