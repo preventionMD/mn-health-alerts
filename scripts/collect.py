@@ -2,6 +2,8 @@
 import json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from enrich import Enricher, extract_mdh
+from weather_text import enrich_hwo
+import air_quality
 from datetime import datetime, timezone, timedelta
 from urllib.error import HTTPError, URLError
 from policy import decorate, relevance, GEO
@@ -39,7 +41,7 @@ def weather(raw,history=False):
         if not fid: continue
         link=p.get("web")
         if not isinstance(link,str) or not link.startswith("https://"): link=fid if fid.startswith("https://api.weather.gov/") else NWS
-        rows.append({"id":fid,"source":"NWS","category":"天气","title":TITLES.get(event,"天气通知（请核对英文名称）"),"original":event,"area":p.get("areaDesc"),"sent":p.get("sent"),"expires":p.get("expires"),"severity":p.get("severity"),"urgency":p.get("urgency"),"description":p.get("description") or "", "instruction":p.get("instruction") or "", "url":link,"kind":"weather","ugcs":p.get("geocode",{}).get("UGC",[]),"same":p.get("geocode",{}).get("SAME",[]),"vtec":p.get("parameters",{}).get("VTEC",[]),"message_type":p.get("messageType"),"refs":p.get("references",[]),"weather_state":("cancelled" if p.get("messageType")=="Cancel" else "historical" if history else "active")})
+        rows.append({"id":fid,"source":"NWS","category":"空气质量" if event=="Air Quality Alert" else "天气","title":TITLES.get(event,"天气通知（请核对英文名称）"),"original":event,"area":p.get("areaDesc"),"sent":p.get("sent"),"expires":p.get("expires"),"severity":p.get("severity"),"urgency":p.get("urgency"),"description":p.get("description") or "", "instruction":p.get("instruction") or "", "url":link,"kind":"weather","ugcs":p.get("geocode",{}).get("UGC",[]),"same":p.get("geocode",{}).get("SAME",[]),"vtec":p.get("parameters",{}).get("VTEC",[]),"message_type":p.get("messageType"),"refs":p.get("references",[]),"weather_state":("cancelled" if p.get("messageType")=="Cancel" else "historical" if history else "active")})
     return rows
 class Links(HTMLParser):
     def __init__(self): super().__init__(convert_charrefs=True); self.href=None; self.words=[]; self.links=[]; self.context=""
@@ -168,22 +170,34 @@ def outlook(doc,office):
     text=doc.get("productText","")
     if not text or not doc.get("issuanceTime"):raise ValueError("Missing outlook body")
     # Keep only product segments whose UGC header lists Minnesota zones.
-    segments=[]; codes=set()
+    segments=[]; codes=set(); areas=[]; full=[]
     for seg in text.split("$$"):
         m=re.search(r"(?m)^(?:[A-Z]{2}[ZC]\d{3}[^\n]*\n)+",seg)
         # Some zone code lines wrap; only explicit MNZ codes and expansions before '-' are used.
         header=seg.split(".DAY ONE")[0]
         if not re.search(r"\bMNZ\d{3}",header):continue
-        for hit in re.finditer(r"MNZ((?:\d{3}(?:>\d{3})?-?)+)",header):
-            for pair in re.findall(r"(\d{3})(?:>(\d{3}))?",hit.group(1)):
-                for i in range(int(pair[0]),int(pair[1] or pair[0])+1):codes.add(f"MNZ{i:03}")
+        # NWS UGC tokens: the terminal six-digit DDHHMM purge time is not a zone.
+        prefix=None
+        for line in header.splitlines():
+            line=line.strip()
+            if not re.match(r"^(?:[A-Z]{2}[ZC]\d{3}|\d{3}(?:>|-)|\d{6}-)",line):continue
+            for token in line.split("-"):
+                match=re.fullmatch(r"(?:(?P<prefix>[A-Z]{2}[ZC]))?(?P<lo>\d{3})(?:>(?P<hi>\d{3}))?",token)
+                if re.fullmatch(r"\d{6}",token):prefix=None;break
+                if not match:continue
+                if match["prefix"]:prefix=match["prefix"]
+                lo=int(match["lo"]);hi=int(match["hi"] or match["lo"])
+                if prefix=="MNZ" and lo<=hi:codes.update(f"MNZ{i:03}" for i in range(lo,hi+1))
         if ".DAY ONE" in seg:
             part=seg[seg.index(".DAY ONE"):].split(".SPOTTER INFORMATION")[0].split(".EMERGENCY MANAGEMENT")[0].strip()
-            if part:segments.append(part)
+            if part:
+                segments.append(part);full.append(seg.strip())
+                area=re.search(r"This hazardous weather outlook is for[^.]+\.",header,re.I)
+                if area:areas.append(" ".join(area.group().split()))
     if not segments:raise ValueError("No verified Minnesota forecast zone section")
     ident=doc.get("id")
     if not ident:raise ValueError("Missing product ID")
-    return {"id":"hwo:"+ident,"source":"NWS_HWO","kind":"outlook","category":"天气","title":"危险天气展望（预报，非警报）","original":"Hazardous Weather Outlook · "+office,"area":"NWS "+office+" 预报辖区中的明州天气区（部分与邻州共用）","sent":doc["issuanceTime"],"expires":None,"ugcs":sorted(codes),"same":[],"url":"https://api.weather.gov/products/"+ident,"description":"\n\n".join(segments),"body_en":segments,"weather_state":"outlook","detail_status":"ok"}
+    return {"id":"hwo:"+ident,"source":"NWS_HWO","kind":"outlook","category":"天气","title":"危险天气展望（预报，非警报）","original":"Hazardous Weather Outlook · "+office,"area":"NWS "+office+" 预报辖区中的明州天气区（部分与邻州共用）","sent":doc["issuanceTime"],"expires":None,"ugcs":sorted(codes),"same":[],"url":"https://api.weather.gov/products/"+ident,"description":"\n\n".join(segments),"body_en":segments,"hwo_area_text":" ".join(areas),"hwo_full_en":full,"weather_state":"outlook","detail_status":"ok"}
 def history_key(row):
     # CAP updates with same VTEC event identifier and identical UGC only. Partial changes remain separate.
     vtec=[]
@@ -198,6 +212,8 @@ def dedup_weather(rows):
         if k not in picked or parse_dt(r.get("sent"))>parse_dt(picked[k].get("sent")):picked[k]=r
     return list(picked.values())
 def enrich_weather(row,enricher,log):
+    if row.get("kind")=="outlook":
+        enrich_hwo(row,loadjson(GEO,{}));decorate(row);return
     try:enricher.apply(row,row["original"],row.get("body_en") or ([row["description"]] if row.get("description") else []),row.get("instruction"))
     except Exception as e:
         row["translation_status"]="failed";diag(log,"weather_translation",row["url"],"failure",e)
@@ -256,6 +272,9 @@ def collect():
         outlooks=latest
         source_status("NWS_HWO","https://www.weather.gov/",outlooks,"ok" if all(x!="failed" for x in office_states.values()) else "partial")
         sources["NWS_HWO"]["offices"]=office_states
+    # Upgrade retained outlooks too, without refetch or invalidating the article cache.
+    for r in outlooks:
+        enrich_hwo(r,geo);decorate(r,geo)
     # Refresh list, then process bounded queued detail work independently of list refresh.
     if force or prev.get("schema")!=4 or (clock-parse_dt(sources.get("MDH",{}).get("last_success"))).total_seconds()>12*3600:
         try:
@@ -282,8 +301,21 @@ def collect():
     mdh=[r for r in history.values() if r.get("kind")=="news"]
     sources.setdefault("MDH",{"url":MDH,"status":"failed","last_success":None,"count":0})
     sources["MDH"].update(detail_ok=sum(bool(r.get("body_en")) for r in mdh if r["relevance"]=="keep"),translated=sum(r.get("translation_status")=="machine" for r in mdh if r["relevance"]=="keep"),filtered=sum(r["relevance"]!="keep" for r in mdh),queued=len(queue))
+    # AirNow is a separate public data channel, not the restricted MPCA news site.
+    aq=prev.get("air_quality",{})
+    # One national public data file per scheduled hour; preserve last successful data.
+    if force or (clock-parse_dt(sources.get("AIRNOW",{}).get("last_attempt"))).total_seconds()>=50*60:
+        try:
+            aq=air_quality.fetch()
+            source_status("AIRNOW",air_quality.MPCA_URL,aq["areas"])
+            sources["AIRNOW"]["valid_rows"]=aq["valid_rows"]
+            sources["AIRNOW"]["rejected_rows"]=aq["rejected_rows"]
+            diag(log,"airnow_public_file",air_quality.URL,"success")
+        except Exception as e:
+            source_status("AIRNOW",air_quality.MPCA_URL,aq.get("areas",[]),"failed")
+            diag(log,"airnow_public_file",air_quality.URL,"failure",e)
     sources["MPCA"]={"status":"manual","last_success":None,"count":0,"url":MPCA}
     public=[r for r in mdh if r["relevance"]=="keep"]+dedup_weather([r for r in history.values() if r.get("kind")=="weather" and r.get("weather_state")=="active"])+historic+outlooks
-    result={"schema":4,"updated":now(),"sources":sources,"items":public}
+    result={"schema":4,"version":"5.0","updated":now(),"sources":sources,"items":public,"air_quality":aq}
     enricher.save();savejson(STATE,history);savejson(QUEUE,queue);savejson(LOG,log[-500:]);savejson(FILE,result)
 if __name__=="__main__":collect()
