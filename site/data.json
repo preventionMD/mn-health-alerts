@@ -1,11 +1,12 @@
 {
  "schema": 4,
- "updated": "2026-12-31T07:33:49.799577+00:00",
+ "version": "5.0",
+ "updated": "2026-12-31T07:59:32.202726+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T07:31:57.009708+00:00",
-   "last_attempt": "2026-12-31T07:31:57.009717+00:00",
+   "last_success": "2026-12-31T07:59:29.868403+00:00",
+   "last_attempt": "2026-12-31T07:59:29.868405+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
@@ -44,6 +45,15 @@
     "ABR": "ok"
    },
    "url": "https://www.weather.gov/"
+  },
+  "AIRNOW": {
+   "status": "ok",
+   "last_success": "2026-12-31T07:59:32.202591+00:00",
+   "last_attempt": "2026-12-31T07:59:32.202596+00:00",
+   "count": 17,
+   "url": "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions",
+   "valid_rows": 128,
+   "rejected_rows": 0
   }
  },
  "items": [
@@ -3144,7 +3154,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "011b7a76fc617827a8c95549c054c3ef47e2c6f2354e10b0aab2dcc496238ee9",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ef9ef5b642d972aea935b74fcf70ba29c50780e.001.1",
@@ -3225,7 +3239,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "099b4ec4b137b9ff2c4ede42d9a46995e19d1c241ab9eaf13ed4ff2006a83109",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ef9ef5b642d972aea935b74fcf70ba29c50780e.002.1",
@@ -3302,7 +3320,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "e8f35a3712a2274cfb5695f33f8dc4ee8c55aa641d13ce93afb65d2d9e69c2c1",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3036246ea3956658cd3d0a91fc4534c391d2d662.001.1",
@@ -3356,7 +3378,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "c3334eda5d31094c60395db3e73afceb5e5e480da5852e9bef4c23ab84ad075c",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0395da336126aa3fcc22f91fa3ea7266d098a6a7.002.1",
@@ -3415,7 +3441,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "3c27fe43e456745aa34c677e453ed8cc42cdd3b827e5f301138af4117c8202c0",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0395da336126aa3fcc22f91fa3ea7266d098a6a7.001.1",
@@ -3487,7 +3517,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "86f54bd39ed14b0cc955ab6ca6737c15984683072573388009792ae149220594",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaf8161ca80bb51fac7ae597f5f264e212e41460.002.1",
@@ -3598,7 +3632,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "011b7a76fc617827a8c95549c054c3ef47e2c6f2354e10b0aab2dcc496238ee9",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaf8161ca80bb51fac7ae597f5f264e212e41460.001.1",
@@ -3642,7 +3680,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "01fac894c6ab6212173a33ab426babc8d2f68a43e3d977f5c881cfa8c810e8f0",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d911d15a2a8cf63cefce9ec73f13f12ddf88232f.001.1",
@@ -7616,25 +7658,7 @@
    "weather_state": "outlook",
    "detail_status": "ok",
    "body_title_en": "Hazardous Weather Outlook · ARX",
-   "content_hash": "dc908ba7e078d1411b217f83f465949db186ffc941d9dbb49903414fc1d73238",
-   "title_zh": "危险天气展望-ARX",
-   "body_zh": [
-    "第一天... 今天下午和今晚... 目前没有危险天气..."
-   ],
-   "summary": [
-    {
-     "en": ".DAY ONE...This Afternoon and Tonight No hazardous weather is expected at this time. .DAYS TWO THROUGH SEVEN...Thursday through Tuesday No hazardous weather is expected at this time.",
-     "zh": "第一天... 今天下午和今晚... 目前没有危险天气..."
-    }
-   ],
-   "evidence": {
-    "area": [],
-    "population": [],
-    "action": [],
-    "uncertainty": []
-   },
-   "translation_status": "machine",
-   "model": "argos-en-zh-1.9-ct2-v3.0",
+   "translation_status": "weather_reviewed",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -7650,7 +7674,52 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "hwo_safe_version": "hwo-safe-1",
+   "human_url": "https://forecast.weather.gov/product.php?site=ARX&issuedby=ARX&product=HWO&format=CI&version=1&glossary=1",
+   "hwo_area_text": "",
+   "hwo_area_zh": "",
+   "hwo_zones": [
+    "Wabasha",
+    "Dodge",
+    "Olmsted",
+    "Winona",
+    "Mower",
+    "Fillmore",
+    "Houston"
+   ],
+   "hwo_lines": [
+    {
+     "en": ".DAY ONE...This Afternoon and Tonight",
+     "zh": "第一天（This Afternoon and 今晚）",
+     "heading": true
+    },
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Thursday through Tuesday",
+     "zh": "第2至7天（周四 至 周二）",
+     "heading": true
+    },
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_summary": [
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    },
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_untranslated": 0,
+   "hwo_uncertainty": []
   },
   {
    "id": "hwo:00ba5e91-ef97-4c57-88c7-9049737bedc7",
@@ -7715,34 +7784,7 @@
    "weather_state": "outlook",
    "detail_status": "ok",
    "body_title_en": "Hazardous Weather Outlook · MPX",
-   "content_hash": "369b8b084964051268332bf36ec4e8be4f2c982785d79c1fe38cb3653b72f937",
-   "title_zh": "危险天气展望-MPX",
-   "body_zh": [
-    "第一天... 今天晚上。 今晚又有可能出现浓雾和冻雾 目前预计不会有危险天气。"
-   ],
-   "summary": [
-    {
-     "en": ".DAY ONE...Tonight.",
-     "zh": "第一天... 今天晚上。"
-    },
-    {
-     "en": "Areas of dense fog and freezing fog are possible again tonight. .DAYS TWO THROUGH SEVEN...Thursday through Tuesday.",
-     "zh": "今晚又有可能出现浓雾和冻雾"
-    }
-   ],
-   "evidence": {
-    "area": [],
-    "population": [],
-    "action": [],
-    "uncertainty": [
-     {
-      "en": "Areas of dense fog and freezing fog are possible again tonight. .DAYS TWO THROUGH SEVEN...Thursday through Tuesday.",
-      "zh": "今晚又有可能出现浓雾和冻雾"
-     }
-    ]
-   },
-   "translation_status": "machine",
-   "model": "argos-en-zh-1.9-ct2-v3.0",
+   "translation_status": "weather_partial",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -7793,7 +7835,88 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "hwo_safe_version": "hwo-safe-1",
+   "human_url": "https://forecast.weather.gov/product.php?site=MPX&issuedby=MPX&product=HWO&format=CI&version=1&glossary=1",
+   "hwo_area_text": "",
+   "hwo_area_zh": "",
+   "hwo_zones": [
+    "Douglas",
+    "Todd",
+    "Morrison",
+    "Mille Lacs",
+    "Kanabec",
+    "Stevens",
+    "Pope",
+    "Stearns",
+    "Benton",
+    "Sherburne",
+    "Isanti",
+    "Chisago",
+    "Lac Qui Parle",
+    "Swift",
+    "Chippewa",
+    "Kandiyohi",
+    "Meeker",
+    "Wright",
+    "Hennepin",
+    "Anoka",
+    "Ramsey",
+    "Washington",
+    "Yellow Medicine",
+    "Renville",
+    "McLeod",
+    "Sibley",
+    "Carver",
+    "Scott",
+    "Dakota",
+    "Redwood",
+    "Brown",
+    "Nicollet",
+    "Le Sueur",
+    "Rice",
+    "Goodhue",
+    "Watonwan",
+    "Blue Earth",
+    "Waseca",
+    "Steele",
+    "Martin",
+    "Faribault",
+    "Freeborn"
+   ],
+   "hwo_lines": [
+    {
+     "en": ".DAY ONE...Tonight.",
+     "zh": "第一天（今晚.）",
+     "heading": true
+    },
+    {
+     "en": "Areas of dense fog and freezing fog are possible again tonight.",
+     "zh": null
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Thursday through Tuesday.",
+     "zh": "第2至7天（周四 至 周二.）",
+     "heading": true
+    },
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_summary": [
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_untranslated": 1,
+   "hwo_uncertainty": [
+    {
+     "en": "Areas of dense fog and freezing fog are possible again tonight.",
+     "zh": null
+    }
+   ]
   },
   {
    "id": "hwo:5b3c9965-73a1-4883-a72a-fd29b220f0c4",
@@ -7831,8 +7954,7 @@
    "weather_state": "outlook",
    "detail_status": "ok",
    "body_title_en": "Hazardous Weather Outlook · DLH",
-   "content_hash": "ee9f527f1fc3130b2fbd1e3d2a33cb1db0a7c32fcf6902b56752bddb36556f60",
-   "translation_status": "failed",
+   "translation_status": "weather_partial",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -7851,7 +7973,68 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "hwo_safe_version": "hwo-safe-1",
+   "human_url": "https://forecast.weather.gov/product.php?site=DLH&issuedby=DLH&product=HWO&format=CI&version=1&glossary=1",
+   "hwo_area_text": "",
+   "hwo_area_zh": "",
+   "hwo_zones": [
+    "Koochiching",
+    "North St. Louis",
+    "Northern Cook/Northern Lake",
+    "North Itasca",
+    "Central St. Louis",
+    "Southern Lake/North Shore",
+    "Southern Cook/North Shore",
+    "North Cass",
+    "South Itasca",
+    "South Cass",
+    "Crow Wing",
+    "Northern Aitkin",
+    "South Aitkin",
+    "Carlton/South St. Louis",
+    "Pine"
+   ],
+   "hwo_lines": [
+    {
+     "en": ".DAY ONE...Tonight",
+     "zh": "第一天（今晚）",
+     "heading": true
+    },
+    {
+     "en": "Areas of freezing fog may lead to light ice accumulations on untreated surfaces.",
+     "zh": null
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Thursday through Tuesday",
+     "zh": "第2至7天（周四 至 周二）",
+     "heading": true
+    },
+    {
+     "en": "There is the potential for a wintry system impacting the Upper Midwest on Sunday into early next week.",
+     "zh": null
+    },
+    {
+     "en": "This system could bring a messy variety of precipitation types to the Northland including accumulating snow, wintry mix, and rain.",
+     "zh": null
+    }
+   ],
+   "hwo_summary": [],
+   "hwo_untranslated": 3,
+   "hwo_uncertainty": [
+    {
+     "en": "Areas of freezing fog may lead to light ice accumulations on untreated surfaces.",
+     "zh": null
+    },
+    {
+     "en": "There is the potential for a wintry system impacting the Upper Midwest on Sunday into early next week.",
+     "zh": null
+    },
+    {
+     "en": "This system could bring a messy variety of precipitation types to the Northland including accumulating snow, wintry mix, and rain.",
+     "zh": null
+    }
+   ]
   },
   {
    "id": "hwo:3633a069-f8f3-4e8a-8c13-80a18b6b14e3",
@@ -7898,34 +8081,7 @@
    "weather_state": "outlook",
    "detail_status": "ok",
    "body_title_en": "Hazardous Weather Outlook · FGF",
-   "content_hash": "b6f00616785a86e2146926db92f40c5608bddea994db2627e83dbcbb1c706106",
-   "title_zh": "危险天气展望-FGF",
-   "body_zh": [
-    "第一天,今晚的雾区是今晚。 可能时常出现浓雾和冻雾, 影响粘度和浮游的可能性。 . DAYS Two TREVEN. 冬季发生轻微影响的可能性为20%,因为混合了温和。"
-   ],
-   "summary": [
-    {
-     "en": ".DAY ONE...Tonight Areas of fog are expected tonight.",
-     "zh": "第一天,今晚的雾区是今晚。"
-    },
-    {
-     "en": "There is a chance for dense fog and freezing fog at times, with impacts to visibilities and the potential for slick travel. .DAYS TWO THROUGH SEVEN...Thursday through Tuesday A more active pattern brings increased rain chances early next week across the Central and Northern Plains.",
-     "zh": "可能时常出现浓雾和冻雾, 影响粘度和浮游的可能性。 . DAYS Two TREVEN."
-    }
-   ],
-   "evidence": {
-    "area": [],
-    "population": [],
-    "action": [],
-    "uncertainty": [
-     {
-      "en": "There is a chance for dense fog and freezing fog at times, with impacts to visibilities and the potential for slick travel. .DAYS TWO THROUGH SEVEN...Thursday through Tuesday A more active pattern brings increased rain chances early next week across the Central and Northern Plains.",
-      "zh": "可能时常出现浓雾和冻雾, 影响粘度和浮游的可能性。 . DAYS Two TREVEN."
-     }
-    ]
-   },
-   "translation_status": "machine",
-   "model": "argos-en-zh-1.9-ct2-v3.0",
+   "translation_status": "weather_reviewed",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -7953,7 +8109,94 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "hwo_safe_version": "hwo-safe-1",
+   "human_url": "https://forecast.weather.gov/product.php?site=FGF&issuedby=FGF&product=HWO&format=CI&version=1&glossary=1",
+   "hwo_area_text": "",
+   "hwo_area_zh": "",
+   "hwo_zones": [
+    "West Polk",
+    "Norman",
+    "Clay",
+    "Kittson",
+    "Roseau",
+    "Lake Of The Woods",
+    "West Marshall",
+    "East Marshall",
+    "North Beltrami",
+    "Pennington",
+    "Red Lake",
+    "East Polk",
+    "North Clearwater",
+    "South Beltrami",
+    "Mahnomen",
+    "South Clearwater",
+    "Hubbard",
+    "West Becker",
+    "East Becker",
+    "Wilkin",
+    "West Otter Tail",
+    "East Otter Tail",
+    "Wadena",
+    "Grant"
+   ],
+   "hwo_lines": [
+    {
+     "en": ".DAY ONE...Tonight",
+     "zh": "第一天（今晚）",
+     "heading": true
+    },
+    {
+     "en": "Areas of fog are expected tonight.",
+     "zh": "预计今晚部分地区将出现雾。"
+    },
+    {
+     "en": "There is a chance for dense fog and freezing fog at times, with impacts to visibilities and the potential for slick travel.",
+     "zh": "可能间歇出现浓雾和冻雾，影响能见度，并可能造成道路湿滑。"
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Thursday through Tuesday",
+     "zh": "第2至7天（周四 至 周二）",
+     "heading": true
+    },
+    {
+     "en": "A more active pattern brings increased rain chances early next week across the Central and Northern Plains.",
+     "zh": "下周初天气形势将更加活跃，美国中部和北部大平原降雨概率增加。"
+    },
+    {
+     "en": "There is a 20 percent chance for minor winter impacts due to a wintry mix.",
+     "zh": "出现冬季混合降水并造成轻微影响的概率为20%。"
+    }
+   ],
+   "hwo_summary": [
+    {
+     "en": "Areas of fog are expected tonight.",
+     "zh": "预计今晚部分地区将出现雾。"
+    },
+    {
+     "en": "There is a chance for dense fog and freezing fog at times, with impacts to visibilities and the potential for slick travel.",
+     "zh": "可能间歇出现浓雾和冻雾，影响能见度，并可能造成道路湿滑。"
+    },
+    {
+     "en": "A more active pattern brings increased rain chances early next week across the Central and Northern Plains.",
+     "zh": "下周初天气形势将更加活跃，美国中部和北部大平原降雨概率增加。"
+    },
+    {
+     "en": "There is a 20 percent chance for minor winter impacts due to a wintry mix.",
+     "zh": "出现冬季混合降水并造成轻微影响的概率为20%。"
+    }
+   ],
+   "hwo_untranslated": 0,
+   "hwo_uncertainty": [
+    {
+     "en": "There is a chance for dense fog and freezing fog at times, with impacts to visibilities and the potential for slick travel.",
+     "zh": "可能间歇出现浓雾和冻雾，影响能见度，并可能造成道路湿滑。"
+    },
+    {
+     "en": "There is a 20 percent chance for minor winter impacts due to a wintry mix.",
+     "zh": "出现冬季混合降水并造成轻微影响的概率为20%。"
+    }
+   ]
   },
   {
    "id": "hwo:87a54399-a211-4c7d-bd2c-49cebb60fb9a",
@@ -7978,39 +8221,7 @@
    "weather_state": "outlook",
    "detail_status": "ok",
    "body_title_en": "Hazardous Weather Outlook · ABR",
-   "content_hash": "1b38716fed4a0ca14ac14b824bd37b50f36bafda1050b77fb0e8048deef73cd3",
-   "title_zh": "危险天气展望 · ABR",
-   "body_zh": [
-    "第一天... 今天晚上。 南达科他州北部部分地区的雾 将进入明尼苏达州中部的西部 今晚到星期四早上 一些地区的可见度可能下降到1英里以下. 在浓雾地区,道路也会变得浮滑。 目前预计不会有危险天气。"
-   ],
-   "summary": [
-    {
-     "en": ".DAY ONE...Tonight.",
-     "zh": "第一天... 今天晚上。"
-    },
-    {
-     "en": "Fog is expected across portions of northern South Dakota into west central Minnesota tonight into Thursday morning.",
-     "zh": "南达科他州北部部分地区的雾 将进入明尼苏达州中部的西部 今晚到星期四早上"
-    }
-   ],
-   "evidence": {
-    "area": [
-     {
-      "en": "Fog is expected across portions of northern South Dakota into west central Minnesota tonight into Thursday morning.",
-      "zh": "南达科他州北部部分地区的雾 将进入明尼苏达州中部的西部 今晚到星期四早上"
-     }
-    ],
-    "population": [],
-    "action": [],
-    "uncertainty": [
-     {
-      "en": "Visibility may fall below 1 mile for some areas.",
-      "zh": "一些地区的可见度可能下降到1英里以下."
-     }
-    ]
-   },
-   "translation_status": "machine",
-   "model": "argos-en-zh-1.9-ct2-v3.0",
+   "translation_status": "weather_partial",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -8021,7 +8232,2363 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "hwo_safe_version": "hwo-safe-1",
+   "human_url": "https://forecast.weather.gov/product.php?site=ABR&issuedby=ABR&product=HWO&format=CI&version=1&glossary=1",
+   "hwo_area_text": "",
+   "hwo_area_zh": "",
+   "hwo_zones": [
+    "Traverse",
+    "Big Stone"
+   ],
+   "hwo_lines": [
+    {
+     "en": ".DAY ONE...Tonight.",
+     "zh": "第一天（今晚.）",
+     "heading": true
+    },
+    {
+     "en": "Fog is expected across portions of northern South Dakota into west central Minnesota tonight into Thursday morning.",
+     "zh": null
+    },
+    {
+     "en": "Visibility may fall below 1 mile for some areas.",
+     "zh": null
+    },
+    {
+     "en": "Roadways may become slick as well in areas of thicker fog.",
+     "zh": null
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Thursday through Tuesday.",
+     "zh": "第2至7天（周四 至 周二.）",
+     "heading": true
+    },
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_summary": [
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_untranslated": 3,
+   "hwo_uncertainty": [
+    {
+     "en": "Visibility may fall below 1 mile for some areas.",
+     "zh": null
+    },
+    {
+     "en": "Roadways may become slick as well in areas of thicker fog.",
+     "zh": null
+    }
+   ]
   }
- ]
+ ],
+ "air_quality": {
+  "retrieved_at": "2026-12-31T07:59:32.191139+00:00",
+  "areas": [
+   {
+    "name": "Central Minnesota",
+    "observations": [
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 72,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Duluth Area",
+    "observations": [
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 73,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 25,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Duluth Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "East Central Minnesota",
+    "observations": [
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 72,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "East Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Minnesota Arrowhead",
+    "observations": [
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 52,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 53,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Minnesota Arrowhead",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Mississippi River Valley",
+    "observations": [],
+    "forecasts": [
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 64,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Mississippi River Valley",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "North Central Minnesota",
+    "observations": [
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 58,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 29,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM10",
+      "aqi": 16,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "North Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Northern Twin Cities Metro",
+    "observations": [
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 72,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 16,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM10",
+      "aqi": 22,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 86,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Northwestern Minnesota",
+    "observations": [
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 59,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Northwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Red River Valley North",
+    "observations": [
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 41,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 15,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley North",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Red River Valley South",
+    "observations": [
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 41,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 15,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Red River Valley South",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Rochester Area",
+    "observations": [
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 63,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 71,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Rochester Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "South Central Minnesota",
+    "observations": [
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 66,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 60,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "South Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Southern Twin Cities Metro",
+    "observations": [
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 85,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": 11,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 86,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southern Twin Cities Metro",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Southwestern Minnesota",
+    "observations": [
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 55,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM10",
+      "aqi": 13,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 53,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Southwestern Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "St. Cloud Area",
+    "observations": [
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 76,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "St. Cloud Area",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "Twin Cities",
+    "observations": [
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 80,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM10",
+      "aqi": 27,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 86,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "Twin Cities",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   },
+   {
+    "name": "West Central Minnesota",
+    "observations": [
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "O",
+      "issue_date": "2026-12-31",
+      "valid_date": "2026-12-31",
+      "observed_at": "2026-12-31T07:00:00+00:00",
+      "local_time": "1:00",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 57,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": ""
+     }
+    ],
+    "forecasts": [
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": 68,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2026-12-31",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-01",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "PM2.5",
+      "aqi": null,
+      "category": "Moderate",
+      "category_zh": "中等",
+      "primary": true,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     },
+     {
+      "area": "West Central Minnesota",
+      "source": "Minnesota Pollution Control Agency",
+      "kind": "F",
+      "issue_date": "2026-12-30",
+      "valid_date": "2027-01-02",
+      "observed_at": null,
+      "local_time": "",
+      "timezone": "CST",
+      "pollutant": "OZONE",
+      "aqi": null,
+      "category": "Good",
+      "category_zh": "良好",
+      "primary": false,
+      "action_day": "No",
+      "discussion": "A stagnant airmass has, with the help of abundant moisture from a melting snowpack, allowed for the development and build-up of fine particle pollution. The Yellow (moderate) AQI category is likely to continue across much of Minnesota from today through Friday. Shifting and increasing winds on Friday and this weekend should limit the extent of the Yellow AQI to the southwestern quadrant of the state, and then widespread rain should further improve air quality from Sunday into early next week. Until then, mid to upper Yellow AQI is possible, especially near large urban areas during the evening and morning hours Thursday and Friday. Air quality models do not reach the alert threshold of 100 AQI (as a 24 hour average), but we will continue to monitor."
+     }
+    ]
+   }
+  ],
+  "valid_rows": 128,
+  "rejected_rows": 0,
+  "source_url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "public_url": "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions"
+ }
 }
