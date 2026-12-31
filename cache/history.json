@@ -1210,8 +1210,8 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2026-12-31T09:21:57.056972+00:00",
-  "detail_source": "https://www.web.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "detail_checked": "2026-12-31T12:13:35.340986+00:00",
+  "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
   "body_en": [
    "The Minnesota Department of Health, in partnership with Hennepin Healthcare, is helping Minnesotans manage their pain without opioids. NOPAIN MN is a comprehensive, searchable public resource that maps the locations of non-opioid pain management providers across the state.",
    "Minnesota is currently the only state in the country with a resource map of this kind. The online tool maps out a network of more than 17,000 providers offering treatments that do not involve opioids. The map includes a wide range of evidence-based care, including physical therapy, psychotherapy, chiropractic care, acupuncture, yoga, massage therapy and more.",
@@ -10007,6 +10007,141 @@
     "27111",
     "27159",
     "27167"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5d9f74011e542eebbd8784de5088185905ba551.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5d9f74011e542eebbd8784de5088185905ba551.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "特别天气声明",
+  "original": "Special Weather Statement",
+  "area": "Traverse; Big Stone; Corson; Campbell; McPherson; Brown; Roberts; Walworth; Edmunds; Potter; Faulk; Grant; Deuel",
+  "sent": "2026-12-31T06:02:00-06:00",
+  "expires": "2026-12-31T09:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "Areas of fog, very light freezing mist and drizzle are occurring\nthis morning within portions of north central and northeast South\nDakota, as well as west central Minnesota. This may lead to\npotentially slick travel conditions on untreated surfaces, with\nsurface temperatures below freezing. Morning commuters should be\nprepared for changing travel conditions, slow down, avoid using\ncruise control, and leave extra distance between vehicles.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5d9f74011e542eebbd8784de5088185905ba551.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ039",
+   "MNZ046",
+   "SDZ003",
+   "SDZ004",
+   "SDZ005",
+   "SDZ006",
+   "SDZ008",
+   "SDZ009",
+   "SDZ010",
+   "SDZ016",
+   "SDZ017",
+   "SDZ021",
+   "SDZ023"
+  ],
+  "same": [
+   "027155",
+   "027011",
+   "046031",
+   "046021",
+   "046089",
+   "046013",
+   "046109",
+   "046129",
+   "046045",
+   "046107",
+   "046049",
+   "046051",
+   "046039"
+  ],
+  "vtec": [],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "active",
+  "body_en": [
+   "Areas of fog, very light freezing mist and drizzle are occurring\nthis morning within portions of north central and northeast South\nDakota, as well as west central Minnesota. This may lead to\npotentially slick travel conditions on untreated surfaces, with\nsurface temperatures below freezing. Morning commuters should be\nprepared for changing travel conditions, slow down, avoid using\ncruise control, and leave extra distance between vehicles."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Special Weather Statement",
+  "content_hash": "1b7216d85da8992adec1cc983307effd4eb32cd109a67806988438fa661accb1",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27011",
+    "27155"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60efd6ca9ae64b9ca7f52290b2970b1ee1dc319b.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60efd6ca9ae64b9ca7f52290b2970b1ee1dc319b.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "特别天气声明",
+  "original": "Special Weather Statement",
+  "area": "Douglas; Todd; Stevens; Pope; Stearns; Swift; Chippewa; Kandiyohi; Meeker",
+  "sent": "2026-12-31T05:45:00-06:00",
+  "expires": "2026-12-31T09:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "Areas of light freezing mist and drizzle are occurring this\nmorning within portions of west-central Minnesota. This may lead\nto potentially slick travel conditions on untreated surfaces.\nMorning commuters should be prepared for changing travel\nconditions, slow down, not use cruise control, and leave extra\ndistance between vehicles. Fog is also occurring and commuters\nshould keep headlights on.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60efd6ca9ae64b9ca7f52290b2970b1ee1dc319b.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ041",
+   "MNZ042",
+   "MNZ047",
+   "MNZ048",
+   "MNZ049",
+   "MNZ055",
+   "MNZ056",
+   "MNZ057",
+   "MNZ058"
+  ],
+  "same": [
+   "027041",
+   "027153",
+   "027149",
+   "027121",
+   "027145",
+   "027151",
+   "027023",
+   "027067",
+   "027093"
+  ],
+  "vtec": [],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "active",
+  "body_en": [
+   "Areas of light freezing mist and drizzle are occurring this\nmorning within portions of west-central Minnesota. This may lead\nto potentially slick travel conditions on untreated surfaces.\nMorning commuters should be prepared for changing travel\nconditions, slow down, not use cruise control, and leave extra\ndistance between vehicles. Fog is also occurring and commuters\nshould keep headlights on."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Special Weather Statement",
+  "content_hash": "910cbf2c3aa9db88c0c58b729160e73506cab6ba39c7caf3f6a2f391f1bb6f53",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27023",
+    "27041",
+    "27067",
+    "27093",
+    "27121",
+    "27145",
+    "27149",
+    "27151",
+    "27153"
    ],
    "cities": [],
    "partial": true
