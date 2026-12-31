@@ -1027,5 +1027,116 @@
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:29.323096+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:29.597132+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5d9f74011e542eebbd8784de5088185905ba551.001.1",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2026-12-31T13:33:29.602605+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60efd6ca9ae64b9ca7f52290b2970b1ee1dc319b.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T13:33:29.604569+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9f4391dda27d0dc16679ef63427feebc086d05fd.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T13:33:30.080263+00:00",
+  "stage": "nws_history",
+  "url": "https://api.weather.gov/alerts?area=MN&limit=500",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:30.302185+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ARX",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:30.643261+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/3eb63818-a911-4e0c-8ee8-97b94ff30a44",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:30.877484+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/MPX",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:31.210955+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/bdf2619c-e021-4d90-b281-7a05f65d2f3e",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:31.435381+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/DLH",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:31.779426+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/7e8bbb11-1a20-421b-aea3-eb2d1445918f",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:31.948702+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FGF",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:32.313940+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/5b937f99-5803-43b2-b92a-ae7dee0d8c1b",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:32.536005+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FSD",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:32.742475+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ABR",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:33.070930+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/31e4813b-d2b4-4e16-b8a5-de62d12dcb72",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T13:33:36.017209+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
  }
 ]
