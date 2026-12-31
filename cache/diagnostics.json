@@ -934,5 +934,44 @@
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"
+ },
+ {
+  "time": "2026-12-31T11:16:46.543612+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2026-12-31T11:16:46.811647+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9f4391dda27d0dc16679ef63427feebc086d05fd.001.1",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2026-12-31T11:16:46.837796+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T11:16:46.839745+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b7720d82c2e55f37df4389c7a94a6ff095d02e.004.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2026-12-31T11:16:49.789550+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
  }
 ]
