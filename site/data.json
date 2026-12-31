@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "version": "5.0",
- "updated": "2026-12-31T21:11:59.051518+00:00",
+ "updated": "2026-12-31T22:09:23.053068+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T21:11:50.367613+00:00",
-   "last_attempt": "2026-12-31T21:11:50.367618+00:00",
+   "last_success": "2026-12-31T22:09:19.503999+00:00",
+   "last_attempt": "2026-12-31T22:09:19.504003+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
@@ -51,8 +51,8 @@
   },
   "AIRNOW": {
    "status": "ok",
-   "last_success": "2026-12-31T21:11:59.051379+00:00",
-   "last_attempt": "2026-12-31T21:11:59.051385+00:00",
+   "last_success": "2026-12-31T22:09:23.052962+00:00",
+   "last_attempt": "2026-12-31T22:09:23.052966+00:00",
    "count": 17,
    "url": "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions",
    "valid_rows": 128,
@@ -8857,7 +8857,7 @@
   }
  ],
  "air_quality": {
-  "retrieved_at": "2026-12-31T21:11:59.041681+00:00",
+  "retrieved_at": "2026-12-31T22:09:23.044143+00:00",
   "areas": [
    {
     "name": "Central Minnesota",
@@ -9964,7 +9964,7 @@
       "local_time": "15:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 14,
+      "aqi": 16,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -10107,7 +10107,7 @@
       "local_time": "15:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 14,
+      "aqi": 16,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,

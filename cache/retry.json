@@ -1,8 +1,8 @@
 {
  "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html": {
-  "attempts": 3,
+  "attempts": 4,
   "stage": "translation",
-  "next_attempt": "2026-12-31T21:20:06.471053+00:00",
+  "next_attempt": "2027-01-01T10:09:20.164566+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": 403
  },
