@@ -8,16 +8,18 @@
 @media(max-width:600px){.evidence-row{grid-template-columns:1fr;gap:3px}.summary{padding:10px}.actions{gap:8px}}
 
 .v4bar{margin:16px 0;padding:14px 18px;background:#fff;border:1px solid var(--line)}.v4bar strong{color:#17364e}.view-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.view-tabs button.active{background:var(--navy);color:white}.region-box{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.region-box input{min-width:200px;flex:1}.v4scope{font-size:14px;color:#245d7b;border-left:2px solid #8da9b8;padding-left:9px}.hist{border-left-color:#8f9da5!important}.hist .tag{background:#e8ecef;color:#465966}.source-grid-note{font-size:13px;color:#526978}.weather.current{border-left-color:#a52a28!important}.weather .tag{font-weight:650}.countline{font-size:14px;color:#526978}.section-label{font-size:19px;color:#17364e;border-bottom:1px solid #d8e0e5;padding:8px 0;margin-top:10px}.forecast{border-left:3px solid #6b91ab}
-</style></head><body><header><div class="wrap"><small class="mast">MINNESOTA HEALTH ALERTS　 /　 社区公共卫生信息</small><h1>明州健康通</h1><div>天气、公共卫生与环境风险 · 官方信息一站查询</div></div><span class="image-note">AI 情景示意图 · 非现场影像 / 州轮廓示意</span></header><main><section class="panel"><div class="top"><div><strong>信息源更新状态</strong><div id="status">正在读取数据…</div></div><button id="reload">刷新</button></div><div class="sources" id="sources"></div><div class="notice">本平台为独立信息辅助工具，不是政府官方预警服务。抓取可能延迟或失败；紧急事件请依照官方指令，危及生命请拨打911。</div><div class="links"><a href="https://www.weather.gov/" target="_blank" rel="noopener">NWS 官方网站</a><a href="https://www.health.state.mn.us/news/pressrel/index.html" target="_blank" rel="noopener">MDH 公告</a><a href="https://www.pca.state.mn.us/news-and-stories" target="_blank" rel="noopener">MPCA 公告</a><a href="https://511mn.org/" target="_blank" rel="noopener">明州道路状况</a></div></section>
-<section class="v4bar"><div id="weather-status" role="status"></div><p class="source-grid-note">实时有效警报、危险天气展望和已结束的历史预警分开显示；无有效警报不等于没有天气风险。<a href="https://www.weather.gov/" target="_blank" rel="noopener">NWS 官方网站</a></p><div class="view-tabs" id="views"><button data-view="current" class="active">当前与近期</button><button data-view="history">历史公告与天气</button><button data-view="all">全部风险信息</button></div><div class="region-box"><label for="region">地区</label><input id="region" list="regions" placeholder="城市或郡，例如 Rochester / Olmsted"><datalist id="regions"></datalist><button id="clear-region">清除地区</button></div><p id="region-status" class="source-grid-note">地区筛选包含所选郡、全州相关公告及范围待核实的公告。不会认为整个郡均处于天气警报内。</p></section><div class="top"><h2 id="heading">最新信息</h2><button id="demo">查看界面演示</button></div><div class="controls" id="tabs"><button data-cat="全部" class="active">全部</button><button data-cat="天气">天气</button><button data-cat="MDH">卫生</button><button data-cat="MPCA">环境</button><input type="search" id="search" placeholder="搜索英文县名、城市或事件"><button id="clear">清除</button></div><div id="cards"></div>
+
+[hidden]{display:none!important}.aq-area{border:1px solid var(--line);border-radius:3px;background:white;margin:7px 0}.aq-area>summary{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:10px 12px;cursor:pointer}.aq-area>summary:before{content:"＋";color:#546b77}.aq-area[open]>summary:before{content:"−"}.aq-details{padding:0 12px 12px}.aq-details p{margin:5px 0}.aq-pill{font-size:13px;padding:2px 8px;border-radius:3px;font-weight:600}.aq-0{background:#dceddf;color:#205c34}.aq-1{background:#fff0bb;color:#614900}.aq-2{background:#ffe0bd;color:#7b3d00}.aq-3{background:#fbe0df;color:#892b25}.aq-4{background:#e9dff8;color:#5a277d}.aq-5{background:#f2d5df;color:#76273f}.aq-old{background:#e9ecef;color:#4a5560}.aq-line{font-size:14px}.aq-links{display:flex;gap:9px;flex-wrap:wrap;font-size:14px;margin:10px 0}.aq-links a{color:#245d7b}.aq-panel h2{margin:0 0 8px}.aq-panel .notice{margin:10px 0}
+</style></head><body><header><div class="wrap"><small class="mast">MINNESOTA HEALTH ALERTS　 /　 社区公共卫生信息</small><h1>明州健康通</h1><div>天气、公共卫生与环境风险 · 官方信息一站查询</div></div><span class="image-note">AI 情景示意图 · 非现场影像 / 州轮廓示意</span></header><main><section class="panel"><div class="top"><div><strong>信息源更新状态</strong><div id="status">正在读取数据…</div></div><button id="reload">刷新</button></div><div class="sources" id="sources"></div><div class="notice">本平台为独立信息辅助工具，不是政府官方预警服务。抓取可能延迟或失败；紧急事件请依照官方指令，危及生命请拨打911。</div><div class="links"><a href="https://www.weather.gov/" target="_blank" rel="noopener">NWS 官方网站</a><a href="https://www.health.state.mn.us/news/pressrel/index.html" target="_blank" rel="noopener">MDH 公告</a><a href="https://www.pca.state.mn.us/news-and-stories" target="_blank" rel="noopener">MPCA 公告</a><a href="#aq-panel" onclick="document.querySelector('[data-cat=MPCA]').click();document.querySelector('[data-view=current]').click()">空气质量监测</a><a href="https://511mn.org/" target="_blank" rel="noopener">明州道路状况</a></div></section>
+<section class="v4bar"><div id="weather-status" role="status"></div><p class="source-grid-note">实时有效警报、危险天气展望和已结束的历史预警分开显示；无有效警报不等于没有天气风险。<a href="https://www.weather.gov/" target="_blank" rel="noopener">NWS 官方网站</a></p><div class="view-tabs" id="views"><button data-view="current" class="active">当前与近期</button><button data-view="history">历史公告与天气</button><button data-view="all">全部风险信息</button></div><div class="region-box"><label for="region">地区</label><input id="region" list="regions" placeholder="城市或郡，例如 Rochester / Olmsted"><datalist id="regions"></datalist><button id="clear-region">清除地区</button></div><p id="region-status" class="source-grid-note">地区筛选包含所选郡、全州相关公告及范围待核实的公告。不会认为整个郡均处于天气警报内。</p></section><div class="top"><h2 id="heading">最新信息</h2><button id="demo">查看界面演示</button></div><div class="controls" id="tabs"><button data-cat="全部" class="active">全部</button><button data-cat="天气">天气</button><button data-cat="MDH">卫生</button><button data-cat="MPCA">环境</button><input type="search" id="search" placeholder="搜索英文县名、城市或事件"><button id="clear">清除</button></div><div id="cards"></div><section id="aq-panel" class="panel aq-panel"><h2>空气质量监测与预报</h2><p id="aq-status" class="meta" role="status"></p><p id="aq-region" class="meta"></p><div class="notice">AirNow 初步数据，源机构见各区域。AQI 是空气质量指数，不是污染物浓度；不得据此推断污染源、工厂事故或合规性。预报、小时观测与正式警报分别显示。</div><div class="aq-links"><a href="https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions" target="_blank" rel="noopener">MPCA 空气质量</a><a href="https://www.airnow.gov/" target="_blank" rel="noopener">EPA AirNow</a><a href="https://www.pca.state.mn.us/news-and-stories" target="_blank" rel="noopener">MPCA 新闻公告</a><a href="https://www.pca.state.mn.us/about-mpca/emergency-response" target="_blank" rel="noopener">MPCA 环境应急</a><a href="https://www.pca.state.mn.us/air-water-land-climate/understanding-the-air-quality-index-aqi" target="_blank" rel="noopener">AQI 官方解释</a></div><div id="aq-areas"></div><p class="meta">工厂泄漏、饮水污染等 MPCA 新闻尚未自动采集；请使用上述官方入口。</p></section>
 <section class="panel footer"><strong>分享与订阅</strong><p>点选“复制中文摘要”即可粘贴到微信群或朋友圈；支持系统分享的手机可从分享菜单选择微信（是否出现取决于设备）。网页不会自动发布微信通知，也没有后台推送。</p><p>新闻公告不等同于当前有效警报。自动中文译文和原文摘录可能有误或不完整；请核对官方原文，尤其是地名、时限、否定词与行动指令。</p><button id="share">复制网站地址</button></section></main>
 <script>
-const S={sources:{},items:[],updated:null};let selected="全部",demo=false,loaded=false,view="current";let GEO={cities:{},counties:{},zones:{}};
+const S={sources:{},items:[],updated:null,air_quality:{}};let selected="全部",demo=false,loaded=false,view="current";let GEO={cities:{},counties:{},zones:{}};
 const samples=[{source:"NWS",category:"天气",title:"暴风雪警报",original:"Blizzard Warning (demonstration only)",area:"Olmsted County (示例)",kind:"weather",severity:"Severe",url:"https://www.weather.gov/",description:"此为虚构界面演示，非真实事件。",instruction:"",id:"demo-1"},{source:"MDH",category:"公共卫生",title:"公共卫生｜官方公告",original:"Example public health announcement (demonstration only)",kind:"news",url:"https://www.health.state.mn.us/news/pressrel/index.html",id:"demo-2"},{source:"MPCA",category:"环境污染",title:"环境污染｜官方公告",original:"Example environmental announcement (demonstration only)",kind:"news",url:"https://www.pca.state.mn.us/news-and-stories",id:"demo-3"}];
-const names={NWS:"NWS 当前警报",NWS_HWO:"NWS 危险天气展望",NWS_HISTORY:"NWS 历史天气",MDH:"明尼苏达州卫生部",MPCA:"明尼苏达污染控制局"};const $=id=>document.getElementById(id);
+const names={NWS:"NWS 当前警报",NWS_HWO:"NWS 危险天气展望",NWS_HISTORY:"NWS 历史天气",MDH:"明尼苏达州卫生部",AIRNOW:"AirNow 空气质量（含 MPCA 数据）",MPCA:"明尼苏达污染控制局 · 新闻公告"};const $=id=>document.getElementById(id);
 function fmt(v){if(!v)return "未提供";let d=new Date(v);return Number.isNaN(+d)?"未提供":d.toLocaleString("zh-CN",{timeZone:"America/Chicago",hour12:false})+"（明州时间）"}
 function el(tag,t,cls){let e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e}
-function stale(s,key){return !s||s.status!=="ok"||!s.last_success||Date.now()-Date.parse(s.last_success)>(key==="MDH"?14*60:key==="NWS_HISTORY"||key==="NWS_HWO"?5*60:90)*60000}
+function stale(s,key){return !s||s.status!=="ok"||!s.last_success||Date.now()-Date.parse(s.last_success)>(key==="AIRNOW"?150:key==="MDH"?14*60:key==="NWS_HISTORY"||key==="NWS_HWO"?5*60:90)*60000}
 const aliases={"罗切斯特":"rochester","罗村":"rochester","明尼阿波利斯":"minneapolis","双城":"minneapolis","圣保罗":"st. paul","德卢斯":"duluth","布卢明顿":"bloomington","曼凯托":"mankato","奥尔姆斯特德":"olmsted","亨内平县":"hennepin","明尼苏达":"minnesota","明州":"minnesota"};
 function normalizePlace(s){s=s.toLowerCase().trim();return aliases[s]||s.replace(/\s+county$/,"").replace(/\s+city$/,"").replace(/\bst\s+/,"st. ")}
 function regionFor(query){let q=normalizePlace(query);if(!q)return null;if(q==="minnesota"||q==="mn")return {label:"全州",ids:[]};let f=Object.keys(GEO.counties).find(x=>normalizePlace(GEO.counties[x])===q);if(f)return {label:GEO.counties[f],ids:[f]};let c=Object.keys(GEO.cities).find(x=>normalizePlace(x)===q);if(c)return {label:c,ids:GEO.cities[c]};return null}
@@ -28,22 +30,83 @@ function geoLabel(a,r){let g=a.geography||{};if(g.scope==="statewide")return "�
 function installGeo(){let dl=$("regions");dl.replaceChildren();for(let name of Object.values(GEO.counties).sort()){let o=el("option");o.value=name;dl.append(o)}for(let city of Object.keys(GEO.cities).sort()){let o=el("option");o.value=city;dl.append(o)}}
 
 function copy(t){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(()=>alert("已复制")).catch(()=>prompt("请复制以下文字",t));else prompt("请复制以下文字",t)}
-function render(){const root=$("cards");root.replaceChildren();$("sources").replaceChildren();$("status").textContent=!loaded?"无法读取后台数据":S.updated?"后台最近尝试："+fmt(S.updated):"尚未获得后台数据";for(let [key,name] of Object.entries(names)){let a=S.sources[key];let b=el("div",null,"source");b.append(el("b",name),el("span",a?.status==="manual"?"官方原文入口 · 暂未自动接入":stale(a,key)?(a?.status==="failed"?"抓取失败 · 请核对官方":"尚未更新／数据可能过期"):"采集正常"),el("div",a?.last_success?"最近成功："+fmt(a.last_success)+(key==="MDH"&&a.detail_ok!=null?" ｜ 风险正文 "+a.detail_ok+" · 筛除 "+(a.filtered||0)+" · 待重试 "+(a.queued||0):"") :(a?.status==="manual"?"请访问官方网站":"等待首次采集"),"meta"));$("sources").append(b)}
+function outlookLink(a){let office=(a.original||"").split(" · ").pop();return /^[A-Z]{3}$/.test(office)?"https://forecast.weather.gov/product.php?site="+office+"&issuedby="+office+"&product=HWO&format=CI&version=1&glossary=1":"https://www.weather.gov/"}
+const aqNames={"Central Minnesota":"明州中部","Duluth Area":"德卢斯地区","East Central Minnesota":"明州中东部","Minnesota Arrowhead":"明州东北箭头地区","Mississippi River Valley":"密西西比河谷","North Central Minnesota":"明州中北部","Northern Twin Cities Metro":"双城都会区北部","Northwestern Minnesota":"明州西北部","Red River Valley North":"红河谷北部","Red River Valley South":"红河谷南部","Rochester Area":"罗切斯特地区","South Central Minnesota":"明州中南部","Southern Twin Cities Metro":"双城都会区南部","Southwestern Minnesota":"明州西南部","St. Cloud Area":"圣克劳德地区","Twin Cities":"双城地区","West Central Minnesota":"明州中西部"};
+const aqCats=["Good","Moderate","Unhealthy for Sensitive Groups","Unhealthy","Very Unhealthy","Hazardous"];
+const aqPoll=p=>({"PM2.5":"PM2.5 细颗粒物","PM10":"PM10 颗粒物","OZONE":"臭氧","O3":"臭氧","CO":"一氧化碳","NO2":"二氧化氮","SO2":"二氧化硫"})[p.toUpperCase()]||p;
+function aqLink(label,url){let a=el("a",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+function aqAssociation(a,loc){
+ if(!loc?.ids?.length)return false;
+ // City-name associations only, not a geographic coverage polygon.
+ let ns=normalizePlace(a.name.replace(/ Area$/,""));
+ if(normalizePlace(loc.label)===ns)return true;
+ let city=GEO.cities[ns];
+ if(city?.some(f=>loc.ids.includes(f)))return true;
+ if(/Twin Cities/.test(a.name)&&["minneapolis","st. paul"].includes(normalizePlace(loc.label)))return true;
+ return false;
+}
+function aqStale(r){return !r.observed_at||Date.now()-Date.parse(r.observed_at)>3*3600000||Date.parse(r.observed_at)>Date.now()+15*60000}
+function aqForecastCurrent(r){let parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).filter(p=>p.type!=="literal").map(p=>[p.type,p.value]));let today=parts.year+"-"+parts.month+"-"+parts.day;return r.valid_date>=today&&r.issue_date>=new Date(Date.now()-3*86400000).toISOString().slice(0,10)}
+function renderAir(loc){
+ let panel=$("aq-panel"),root=$("aq-areas");root.replaceChildren();
+ panel.hidden=demo||view==="history"||!["全部","MPCA","空气质量"].includes(selected);
+ if(panel.hidden)return;
+ let aq=S.air_quality||{}, areas=aq.areas||[], src=S.sources.AIRNOW, old=stale(src,"AIRNOW");
+ $("aq-status").textContent=old?(areas.length?"数据可能过期｜保留上次成功记录，不能视为当前空气质量。":"暂未取得空气质量数据，请访问官方页面。"):"最近采集："+fmt(aq.retrieved_at)+" ｜ "+areas.length+" 个报告区域（初步数据）";
+ $("aq-region").textContent=loc?.ids?.length?"优先显示名称关联的区域；其他区域仍保留，报告区边界与县市不一定相同。":"覆盖公开文件中有数据的明州报告区域；不等于全州每个地点均有监测。";
+ if(!areas.length)return;
+ let rank=a=>Math.max(-1,...a.observations.filter(r=>!aqStale(r)).map(r=>aqCats.indexOf(r.category)));
+ let sorted=[...areas].sort((a,b)=>Number(aqAssociation(b,loc))-Number(aqAssociation(a,loc))||rank(b)-rank(a)||a.name.localeCompare(b.name));
+ for(let i=0;i<sorted.length;i++){
+  let a=sorted[i], assoc=aqAssociation(a,loc),d=el("details",null,"aq-area");
+  if(assoc||(!loc?.ids?.length&&i<2)||rank(a)>=2)d.open=true;
+  let h=el("summary"),title=(aqNames[a.name]||a.name)+" · "+a.name+(assoc?"（名称关联）":"");
+  h.append(el("strong",title));let fresh=a.observations.filter(r=>!aqStale(r)).sort((r,t)=>aqCats.indexOf(t.category)-aqCats.indexOf(r.category));
+  if(!old&&fresh.length)h.append(el("span","AQI "+fresh[0].aqi+" · "+fresh[0].category_zh,"aq-pill aq-"+aqCats.indexOf(fresh[0].category)));
+  else h.append(el("span",a.observations.length?"观察值可能过期":"暂无观察值","aq-pill aq-old"));
+  d.append(h);let box=el("div",null,"aq-details");box.append(el("b","小时观测（NowCast AQI）"));
+  if(!a.observations.length)box.append(el("p","暂无观测数据；不代表空气质量良好。","meta"));
+  let share=["【明州健康通 · AirNow 空气质量】",title,old?"数据可能过期，请核对官方":""];
+  for(let r of a.observations){
+   let age=aqStale(r)||old;let line=aqPoll(r.pollutant)+"：AQI "+(r.aqi??"未提供")+" · "+r.category_zh+" ｜ "+fmt(r.observed_at)+(age?"（可能过期）":"");
+   box.append(el("p",line,"aq-line"));share.push(line);
+  }
+  box.append(el("b","空气质量预报（不是警报）"));
+  let forecasts=a.forecasts.filter(aqForecastCurrent);
+  if(!forecasts.length)box.append(el("p","暂无当前预报，请核对 MPCA。","meta"));
+  let seen=new Set();
+  for(let r of forecasts){
+   let line=r.valid_date+" ｜ "+aqPoll(r.pollutant)+"："+(r.aqi===null?"未提供数值；":("AQI "+r.aqi+" · "))+r.category_zh+(r.action_day==="Yes"?" ｜ 官方文件标记 Action Day（核对当地公告）":"");
+   box.append(el("p",line+"（发布日期 "+r.issue_date+"）","aq-line"));share.push(line);
+   if(r.discussion)seen.add(r.discussion);
+  }
+  if(seen.size){let more=el("details");more.append(el("summary","官方英文预报讨论（未自动翻译）"));for(let s of seen)more.append(el("p",s,"meta"));box.append(more)}
+  let agencies=[...new Set([...a.observations,...a.forecasts].map(r=>r.source))];
+  box.append(el("p","报告机构："+agencies.join("；")+" ｜ AirNow 汇集，初步数据，可能修订。","meta"));
+  share.push("报告机构："+agencies.join("；"),"监测与预报数据不是正式警报；不用于污染源归因。","官方：https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions","平台："+location.href);
+  let actions=el("div",null,"actions"),b=el("button","复制空气质量摘要"),sb=el("button","分享至微信 / 其他应用");
+  b.onclick=()=>copy(share.filter(Boolean).join("\n"));sb.onclick=async()=>{if(navigator.share){try{await navigator.share({title,text:share.filter(Boolean).join("\n")});return}catch(e){if(e.name==="AbortError")return}}copy(share.filter(Boolean).join("\n"))};
+  actions.append(b,sb,aqLink("MPCA 官方空气质量", "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions"));box.append(actions);d.append(box);root.append(d);
+ }
+}
+
+function render(){const root=$("cards");root.replaceChildren();$("sources").replaceChildren();$("status").textContent=!loaded?"无法读取后台数据":S.updated?"后台最近尝试："+fmt(S.updated):"尚未获得后台数据";for(let [key,name] of Object.entries(names)){let a=S.sources[key];let b=el("div",null,"source");b.append(el("b",name),el("span",a?.status==="manual"?"新闻官网入口 · 人工查看":stale(a,key)?(a?.status==="failed"?"抓取失败 · 请核对官方":"尚未更新／数据可能过期"):"采集正常"),el("div",a?.last_success?"最近成功："+fmt(a.last_success)+(key==="MDH"&&a.detail_ok!=null?" ｜ 风险正文 "+a.detail_ok+" · 筛除 "+(a.filtered||0)+" · 待重试 "+(a.queued||0):"") :(a?.status==="manual"?"请访问官方网站":"等待首次采集"),"meta"));if(a?.url&&/^https:\/\//.test(a.url))b.append(aqLink(key==="MPCA"?"打开 MPCA 官网":"官方入口",key==="AIRNOW"?"https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions":a.url));$("sources").append(b)}
 let ws=S.sources.NWS,hs=S.sources.NWS_HISTORY,ho=S.sources.NWS_HWO;
 $("weather-status").textContent=!loaded?"天气数据尚未加载":stale(ws,"NWS")?"当前警报采集不可用或已过期，请直接核对 NWS":("当前 NWS 有效警报："+ws.count+" 条 · 历史接口最近返回 "+(hs?.count??"未获取")+" 条记录 · 危险天气展望 "+(ho?.count??"未获取")+" 条");
 $("heading").textContent=demo?"界面演示 · 非真实预警":view==="history"?"历史信息（非现行警报）":view==="all"?"全部风险信息":"当前与近期风险信息";$("demo").textContent=demo?"返回真实信息":"查看界面演示";$("demo").classList.toggle("demo",demo);
 let locText=$("region").value.trim(),searchText=$("search").value.trim(),loc=regionFor(locText)||(!locText?regionFor(searchText):null);
 let keyword=(!locText&&loc)?"":searchText.toLowerCase();if(locText&&!loc)keyword=(keyword+" "+locText).trim().toLowerCase();
 $("region-status").textContent=loc?"地区："+loc.label+"；包含全州相关与范围待核实信息。天气按官方县/区代码保守匹配，不能代替准确预警边界。":locText?"未找到对应的 Census 城市或郡；按文本搜索。":"输入城市／郡，自动纳入全州相关内容，另标范围待核实。";
-let list=(demo?samples:S.items).filter(a=>selected==="全部"||a.source===selected||a.category===selected).filter(a=>demo||geoMatch(a,loc)).filter(a=>[a.reviewed?.title,a.title_zh,a.title,a.original,a.area,a.category,a.body_en?.join(" "),a.body_zh?.join(" ")].join(" ").toLowerCase().includes(keyword));
+renderAir(loc);
+let list=(demo?samples:S.items).filter(a=>selected==="全部"||a.source===selected||a.category===selected||(selected==="天气"&&(a.kind==="weather"||a.kind==="outlook"))||(selected==="MPCA"&&(a.category==="空气质量"||a.category==="环境污染"||a.category==="饮水安全"||a.original==="Air Quality Alert"))).filter(a=>demo||geoMatch(a,loc)).filter(a=>[a.reviewed?.title,a.title_zh,a.title,a.original,a.area,a.category,a.body_en?.join(" "),a.body_zh?.join(" ")].join(" ").toLowerCase().includes(keyword));
 if(!demo){list=list.filter(a=>view==="all"||(view==="current"?current(a):!current(a)));list.sort((a,b)=>{let rank=x=>x.kind==="weather"&&current(x)?0:x.kind==="outlook"&&current(x)?1:x.kind==="news"?2:3;return rank(a)-rank(b)||(Date.parse(b.sent||b.published)||0)-(Date.parse(a.sent||a.published)||0)})}
 
-if(!list.length){root.append(el("div",!loaded?"数据暂不可用。请从官方链接核对；也可以查看单独的演示界面。":"没有符合当前条件的记录。此结果不代表不存在风险，请检查信息源状态。","panel empty"));return}
+if(!list.length){root.append(el("div",!loaded?"数据暂不可用。请从官方链接核对；也可以查看单独的演示界面。":"没有符合当前条件的公告。空气质量数据另见监测区；此结果不代表没有风险，请检查信息源状态。","panel empty"));return}
 for(let a of list){
  let historical=!demo&&!current(a),old=!demo&&!historical&&stale(S.sources[a.source],a.source), detailOld=a.detail_status==="failed"||a.detail_status==="cached";
  let card=el("article",null,"item "+(a.kind==="weather"?"weather":a.kind==="outlook"?"forecast":"")+(historical?" hist":a.kind==="weather"?" current":"")+(a.severity==="Extreme"||a.severity==="Severe"?" serious":""));
  let unreliable=old||detailOld;
- card.append(el("span",demo?"虚构演示":a.weather_state==="cancelled"?"历史 · 官方解除消息":historical?"历史记录 · 非现行警报":a.kind==="outlook"?"危险天气展望 · 非警报":unreliable?"上次记录 · 请核对官网":a.kind==="weather"?"NWS 有效天气警报":"近期风险公告 · 非实时警报","tag "+(demo||unreliable?"warn":"")));
+ card.append(el("span",demo?"虚构演示":a.weather_state==="cancelled"?"历史 · 官方解除消息":historical?"历史记录 · 非现行警报":a.kind==="outlook"?(unreliable?"上次危险天气展望 · 可能过期":"危险天气展望 · 非警报"):unreliable?"上次记录 · 请核对官网":a.kind==="weather"?"NWS 有效天气警报":"近期风险公告 · 非实时警报","tag "+(demo||unreliable?"warn":"")));
  let headline=a.reviewed?.title||(a.kind==="weather"||a.kind==="outlook"?a.title:a.title_zh)||a.title;
  card.append(el("p",a.category+" · "+(a.kind==="weather"?"天气预警":a.kind==="outlook"?"天气展望（非警报）":(a.event_type||"一般部门公告")+"（主题分类，非风险等级）"),"article-kind"),el("h3",headline),el("p",a.original,"original"),el("p","来源："+names[a.source]+(a.area?" ｜ 官方地区："+a.area:""),"meta"));
  if(!demo)card.append(el("p",geoLabel(a,loc),"v4scope"));
@@ -53,7 +116,23 @@ for(let a of list){
  if(a.detail_checked&&!demo)card.append(el("p","详情最近采集："+fmt(a.detail_checked),"meta"));
  if(detailOld)card.append(el("p",a.body_en?.length?"本轮更新失败，保留上次成功正文；请核对官网。":"正文未获取，已进入重试队列；请访问官方原文。","notice"));
  let machine=a.translation_status==="machine", checked=a.reviewed?.summary;
- if(!demo){
+ if(!demo&&a.kind==="outlook"){
+ let sm=el("div",null,"summary");sm.append(el("strong","天气风险要点"));
+ if(a.hwo_summary?.length)for(let x of a.hwo_summary)sm.append(el("p",x.zh));
+ else sm.append(el("p","中文天气要点暂未核对，请查看官方英文原文。"));
+ if(!a.hwo_safe_version||a.hwo_untranslated)sm.append(el("p","部分内容尚无可靠中文翻译；请核对英文，不代表无其他风险。","translation-note"));
+ sm.append(el("p","展望不等于现行警报；中文为原文核对转述。","translation-note"));card.append(sm);
+ let box=el("div",null,"evidence");box.append(el("strong","地区与风险信息"));
+ let reg=a.hwo_area_zh||a.hwo_area_text||"请核对下列明州预报区和原文。";
+ box.append(el("p","涉及范围："+reg));
+ let zones=a.hwo_zones||a.ugcs?.map(z=>GEO.zones[z]||z)||[];
+ if(zones.length)box.append(el("p","明州官方预报区："+zones.join("、"),"meta"));
+ box.append(el("p","本展望未自动确认具体受影响人群或官方行动指令；请核对官方正文。","meta"));
+ if(a.hwo_uncertainty?.length){box.append(el("strong","预报不确定性"));for(let x of a.hwo_uncertainty)box.append(el("p",x.zh||x.en))}
+ card.append(box);
+ if(a.hwo_lines?.length){let d=el("details");d.append(el("summary","展开已核对中文与待译英文"));let b=el("div",null,"body-copy");for(let x of a.hwo_lines)b.append(el("p",x.zh||("待译原文："+x.en)));d.append(b);card.append(d)}
+ let d=el("details");d.append(el("summary","展开采集时的官方英文原文"));let b=el("div",null,"body-copy");for(let x of a.hwo_full_en||a.body_en||[a.description])if(x)b.append(el("p",x));d.append(b);card.append(d);
+ }else if(!demo){
  if(machine||checked){
  let sm=el("div",null,"summary");sm.append(el("strong","事件概况"));
  if(checked){sm.append(el("p","针对本条公告的原文核对摘要","checked"),el("p",checked))}
@@ -74,10 +153,12 @@ for(let a of list){
  if(a.body_zh?.length){let d=el("details");d.append(el("summary","展开正文中文机译"));let b=el("div",null,"body-copy");for(let x of a.body_zh)b.append(el("p",x));d.append(b);card.append(d)}
  if(a.body_en?.length||a.description||a.instruction){let d=el("details");d.append(el("summary","展开官方英文正文及指令"));let b=el("div",null,"body-copy");for(let x of a.body_en?.length?a.body_en:[a.description].filter(Boolean))b.append(el("p",x));if(a.instruction)b.append(el("strong","官方原始行动指令"),el("p",a.instruction));d.append(b);card.append(d)}
  }else if(a.description){card.append(el("p",a.description,"notice"))}
- let shared=[demo?"【虚构演示，不是真实通知】":"【明州健康通 · 非官方转述】",unreliable?"数据可能过期，请核对官网":"",historical?"【历史记录，非现行警报】":a.kind==="outlook"?"【天气展望，不是警报】":"",headline,a.original,a.area?"官方地区："+a.area:"",a.sent?"发布："+fmt(a.sent):a.published?"公告日期："+a.published:"",a.expires?"截止："+fmt(a.expires):"",checked||((a.summary||[]).map(x=>x.zh).join("\n")),checked?"摘要已按本条原文核对；以官方原文为准。":machine?"自动摘录与机译，可能有误；不是官方中文通知。":"中文摘要尚不可用，请查看原文。",a.reviewed?.action?"行动信息："+a.reviewed.action:"",a.kind==="weather"&&a.instruction?"官方英文指令："+a.instruction:"",a.kind==="news"?"普通公告不等于当前有效预警。":"","官方来源："+a.url].filter(Boolean).join("\n");
- let actions=el("div",null,"actions");let l=el("a","查看官方原文");
- if(/^https:\/\//.test(a.url)){l.href=a.url;l.target="_blank";l.rel="noopener noreferrer";actions.append(l)}
- let b=el("button",machine||checked?"复制中文摘要":"复制原文信息");b.onclick=()=>copy(shared);actions.append(b);
+ let shared=[demo?"【虚构演示，不是真实通知】":"【明州健康通 · 非官方转述】",unreliable?"数据可能过期，请核对官网":"",historical?"【历史记录，非现行警报】":a.kind==="outlook"?"【天气展望，不是警报】":"",headline,a.original,a.area?"官方地区："+a.area:"",a.sent?"发布："+fmt(a.sent):a.published?"公告日期："+a.published:"",a.expires?"截止："+fmt(a.expires):"",a.kind==="outlook"?((a.hwo_summary||[]).map(x=>x.zh).join("\n")||"中文天气要点待核对，请查看英文原文。"):checked||((a.summary||[]).map(x=>x.zh).join("\n")),a.kind==="outlook"?"天气展望；可能有未翻译内容。":checked?"摘要已按本条原文核对；以官方原文为准。":machine?"自动摘录与机译，可能有误；不是官方中文通知。":"中文摘要尚不可用，请查看原文。",a.reviewed?.action?"行动信息："+a.reviewed.action:"",a.kind==="weather"&&a.instruction?"官方英文指令："+a.instruction:"",a.kind==="news"?"普通公告不等于当前有效预警。":"",a.kind==="outlook"?"最新官方网页："+outlookLink(a)+"\n原公告数据："+a.url:"官方来源："+a.url].filter(Boolean).join("\n");
+ let actions=el("div",null,"actions");let l=el("a",a.kind==="outlook"?"查看最新官方天气网页":a.url?.startsWith("https://api.weather.gov/")?"查看官方预警数据（JSON）":"查看官方原文");
+ if(/^https:\/\//.test(a.url)){l.href=a.kind==="outlook"?outlookLink(a):a.url;l.target="_blank";l.rel="noopener noreferrer";actions.append(l)}
+ if(a.kind==="outlook"&&a.url?.startsWith("https://api.weather.gov/products/")){let api=el("a","本条公告原始数据（JSON）");api.href=a.url;api.target="_blank";api.rel="noopener noreferrer";actions.append(api)}
+ if(a.kind==="weather"&&a.url?.startsWith("https://api.weather.gov/")){let human=el("a","查看 NWS 当前预警网页");human.href="https://www.weather.gov/";human.target="_blank";human.rel="noopener noreferrer";actions.prepend(human)}
+ let b=el("button",a.hwo_summary?.length||machine||checked?"复制中文摘要":"复制原文信息");b.onclick=()=>copy(shared);actions.append(b);
  let sb=el("button","分享至微信 / 其他应用");sb.onclick=async()=>{if(navigator.share){try{await navigator.share({title:headline,text:shared});return}catch(e){if(e.name==="AbortError")return}}copy(shared);};actions.append(sb);card.append(actions,el("p","如未出现微信，请复制后粘贴到微信；不会自动发出通知。","share-tip"));root.append(card)
 }}
 async function load(){try{if(!Object.keys(GEO.counties).length){let ge=await fetch("geography.json");if(ge.ok){GEO=await ge.json();installGeo()}}const r=await fetch("data.json?ts="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(r.status);Object.assign(S,await r.json());loaded=true}catch(e){loaded=false;$("status").textContent="读取失败"}render()}
