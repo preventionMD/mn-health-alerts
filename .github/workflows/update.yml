@@ -1,0 +1,68 @@
+name: 自动采集并发布
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'site/data.json'
+      - 'cache/**'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: health-alerts-pages
+  cancel-in-progress: false
+
+jobs:
+  collect-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/mn-health-model
+          key: mn-argos-en-zh-1-9-v1
+
+      - name: Install free translation dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Collect official public sources
+        env:
+          NWS_CONTACT: ${{ vars.NWS_CONTACT }}
+          MN_FORCE_DETAILS: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python3 scripts/collect.py
+
+      - name: Preserve latest snapshot
+        run: |
+          git config user.name "health-alerts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data.json cache/
+          git diff --cached --quiet || (git commit -m "Refresh public health snapshot" && git push)
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
