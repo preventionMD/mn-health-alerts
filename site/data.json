@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "version": "5.0",
- "updated": "2026-12-31T19:19:53.589850+00:00",
+ "updated": "2026-12-31T20:11:05.881342+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T19:19:44.206823+00:00",
-   "last_attempt": "2026-12-31T19:19:44.206828+00:00",
+   "last_success": "2026-12-31T20:11:01.779276+00:00",
+   "last_attempt": "2026-12-31T20:11:01.779281+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
@@ -51,8 +51,8 @@
   },
   "AIRNOW": {
    "status": "ok",
-   "last_success": "2026-12-31T19:19:53.589683+00:00",
-   "last_attempt": "2026-12-31T19:19:53.589690+00:00",
+   "last_success": "2026-12-31T20:11:05.881173+00:00",
+   "last_attempt": "2026-12-31T20:11:05.881177+00:00",
    "count": 17,
    "url": "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions",
    "valid_rows": 128,
@@ -1198,7 +1198,7 @@
     "statewide_guidance": false,
     "partial": false
    },
-   "detail_checked": "2026-12-31T07:32:35.828198+00:00",
+   "detail_checked": "2026-12-31T20:11:02.124105+00:00",
    "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
    "body_en": [
     "Plan aims to prevent, diagnose and treat viral hepatitis in Minnesota",
@@ -1299,7 +1299,7 @@
     "statewide_guidance": false,
     "partial": false
    },
-   "detail_checked": "2026-12-31T19:19:49.623113+00:00",
+   "detail_checked": "2026-12-31T20:11:02.570966+00:00",
    "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
    "body_en": [
     "Groundwater Awareness Week highlights importance of annual water well testing",
@@ -8880,7 +8880,7 @@
   }
  ],
  "air_quality": {
-  "retrieved_at": "2026-12-31T19:19:53.580090+00:00",
+  "retrieved_at": "2026-12-31T20:11:05.871853+00:00",
   "areas": [
    {
     "name": "Central Minnesota",
@@ -9541,7 +9541,7 @@
       "local_time": "13:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 30,
+      "aqi": 31,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -9970,7 +9970,7 @@
       "local_time": "13:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 59,
+      "aqi": 60,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -9987,7 +9987,7 @@
       "local_time": "13:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 13,
+      "aqi": 14,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -10113,7 +10113,7 @@
       "local_time": "13:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 59,
+      "aqi": 60,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -10130,7 +10130,7 @@
       "local_time": "13:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 13,
+      "aqi": 14,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
