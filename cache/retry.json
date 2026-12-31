@@ -7,11 +7,11 @@
   "http_status": 403
  },
  "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html": {
-  "attempts": 4,
+  "attempts": 5,
   "stage": "translation",
-  "next_attempt": "2026-12-31T16:13:35.341183+00:00",
+  "next_attempt": "2027-01-01T04:19:40.514519+00:00",
   "last_error": "HTTP Error 403: Forbidden",
-  "http_status": null
+  "http_status": 403
  },
  "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html": {
   "attempts": 2,
