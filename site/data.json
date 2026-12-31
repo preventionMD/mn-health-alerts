@@ -1,12 +1,12 @@
 {
  "schema": 4,
  "version": "5.0",
- "updated": "2026-12-31T08:02:06.877632+00:00",
+ "updated": "2026-12-31T08:12:04.190228+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2026-12-31T08:02:04.420190+00:00",
-   "last_attempt": "2026-12-31T08:02:04.420193+00:00",
+   "last_success": "2026-12-31T08:12:01.625936+00:00",
+   "last_attempt": "2026-12-31T08:12:01.625940+00:00",
    "count": 0,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
@@ -4330,7 +4330,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "f2bd0dc626af3bc833bda606a4a0dad363b5476e6fd9c1e1bf4c796ea6d7a0fe",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d30a15cad75f20a3f1aad75f47b2e9f5525f10cb.001.1",
@@ -4398,7 +4402,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "f4fd2299e445585c675f7388764c611a325d5eac22452e4d9d42917d056df0e2",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.698ebc5b910db103203f7e9ff496aa5fc2e9c73e.001.1",
@@ -4440,7 +4448,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "2e6b76fafa574a663b5c54849664fae7557d1f51826e6d86ef71db414b4e809e",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.698ebc5b910db103203f7e9ff496aa5fc2e9c73e.002.1",
@@ -4492,7 +4504,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "643e38ff8a7f2cd56fb403c6119139c7bd123e9ae6c4d54b2ef06bfebceb85a5",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04d24cec01c7a0e12fe2b2461c9a65a3910ce24e.001.1",
@@ -4537,7 +4553,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "34cb4fabaf22bb1c3604585fd6800ae7d465e6b9a396708e7678e88ef1f42eee",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c73bc10e3fe19e2ed472cd0d4ca99b248069c2c.001.1",
@@ -4578,7 +4598,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "724a9222774213b2060e04a986d36149f967885b31c7abc7af58223d454fb2ad",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c73bc10e3fe19e2ed472cd0d4ca99b248069c2c.002.1",
@@ -4674,7 +4698,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "21728a2b14bbf957f6e96e793a787604a24cc353ad3685b99b4845dfc278c78b",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22f62de69b79e5d726299d45b1924793110e28de.001.1",
@@ -4763,7 +4791,11 @@
     ],
     "cities": [],
     "partial": true
-   }
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "1683e1d5a2ff50393f639d7fe537a9e5f2e69a0e08bae6d660b5a01eae228dd3",
+   "translation_status": "failed"
   },
   {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a31159079f7423fe2466e5232a7909bc1f3bfc.002.1",
