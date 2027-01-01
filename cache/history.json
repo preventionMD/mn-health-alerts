@@ -1612,7 +1612,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T12:50:00.197638+00:00",
+  "detail_checked": "2027-01-01T18:43:20.983920+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html",
   "body_en": [
    "Plan aims to prevent, diagnose and treat viral hepatitis in Minnesota",
@@ -10173,7 +10173,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T12:50:00.500747+00:00",
+  "detail_checked": "2027-01-01T18:43:21.204391+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html",
   "body_en": [
    "Analysis of fish tissue, previously outsourced to Canada, now takes place at Minnesota’s own Public Health Lab",
@@ -10228,7 +10228,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T12:50:00.725606+00:00",
+  "detail_checked": "2027-01-01T18:43:21.513497+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html",
   "body_en": [
    "Groundwater Awareness Week highlights importance of annual water well testing",
@@ -10272,7 +10272,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T00:56:40.615480+00:00",
+  "detail_checked": "2027-01-01T18:43:21.720240+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html",
   "body_en": [
    "State's uninsured rate went from an all-time low to the highest in six years, raising concerns about future coverage losses",
@@ -10591,7 +10591,7 @@
     "sent": "2027-01-01T06:43:00-06:00"
    }
   ],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "* WHAT...Visibility 1/4 mile or less in dense fog.\n\n* WHERE...In Iowa, Floyd, Mitchell, Chickasaw, and Howard Counties.\nIn Minnesota, Fillmore and Mower Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
   ],
@@ -10682,7 +10682,7 @@
     "sent": "2027-01-01T04:56:00-06:00"
    }
   ],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Freeborn, Martin, Nicollet,\nWaseca, and Watonwan Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
   ],
@@ -10841,7 +10841,7 @@
     "sent": "2027-01-01T05:10:00-06:00"
    }
   ],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa, southwest Minnesota, and\ncentral, east central, south central, and southeast South Dakota.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
   ],
@@ -10909,7 +10909,7 @@
   "vtec": [],
   "message_type": "Alert",
   "refs": [],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "Areas of dense fog with near freezing temperatures are impacting\ntravel conditions in parts of southwest Wisconsin and northeast Iowa\nearly this morning. Rapid reductions in visibilities to less than 1\nmile are possible as slick spots can form on untreated surfaces and\noverpasses.\n\nExercise caution if traveling by using low beam headlights, slowing\ndown, and leaving extra distance between vehicles."
   ],
@@ -12043,5 +12043,1102 @@
    "cities": [],
    "partial": true
   }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Osceola; Dickinson; O'Brien; Clay; Buena Vista; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson",
+  "sent": "2027-01-01T11:57:00-06:00",
+  "expires": "2027-01-01T14:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 2 PM CST this afternoon.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ002",
+   "IAZ003",
+   "IAZ013",
+   "IAZ014",
+   "IAZ022",
+   "MNZ071",
+   "MNZ072",
+   "MNZ080",
+   "MNZ081",
+   "MNZ089",
+   "MNZ090"
+  ],
+  "same": [
+   "019143",
+   "019059",
+   "019141",
+   "019041",
+   "019021",
+   "027081",
+   "027083",
+   "027101",
+   "027033",
+   "027105",
+   "027063"
+  ],
+  "vtec": [
+   "/O.EXT.KFSD.FG.Y.0001.000000T0000Z-270101T2000Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T09:16:00-06:00"
+   }
+  ],
+  "weather_state": "active",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 2 PM CST this afternoon.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "a5266ee4f9efedbdf9072dbe6adcb022bcca71bf905b14b19b96d15938187c2b",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27033",
+    "27063",
+    "27081",
+    "27083",
+    "27101",
+    "27105"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59f4b5f68b99f328b7faccc4ee91b5a102e2fba8.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59f4b5f68b99f328b7faccc4ee91b5a102e2fba8.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Watonwan; Martin; Faribault",
+  "sent": "2027-01-01T12:06:00-06:00",
+  "expires": "2027-01-01T13:15:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59f4b5f68b99f328b7faccc4ee91b5a102e2fba8.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ082",
+   "MNZ091",
+   "MNZ092"
+  ],
+  "same": [
+   "027165",
+   "027091",
+   "027043"
+  ],
+  "vtec": [
+   "/O.EXP.KMPX.FG.Y.0001.000000T0000Z-270101T1800Z/"
+  ],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "historical",
+  "body_en": [],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27043",
+    "27091",
+    "27165"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "18acba57d32557ec257b3838600fd6feb46160be6d84f5fca723297a2c3adb48",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Lyon; Sioux; Plymouth; Cherokee; Pipestone; Rock; Beadle; Kingsbury; Brookings; Jerauld; Sanborn; Miner; Lake; Moody; Aurora; Davison; Hanson; McCook; Minnehaha; Hutchinson; Turner; Lincoln; Yankton; Clay; Union",
+  "sent": "2027-01-01T11:57:00-06:00",
+  "expires": "2027-01-01T13:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "Visibilities have improved across the area, though some spots may see\nvisibility down to 1 mile for the next hour or so. Continue to use\nextra caution on the roads if you encounter any fog.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ001",
+   "IAZ012",
+   "IAZ020",
+   "IAZ021",
+   "MNZ097",
+   "MNZ098",
+   "SDZ038",
+   "SDZ039",
+   "SDZ040",
+   "SDZ052",
+   "SDZ053",
+   "SDZ054",
+   "SDZ055",
+   "SDZ056",
+   "SDZ058",
+   "SDZ059",
+   "SDZ060",
+   "SDZ061",
+   "SDZ062",
+   "SDZ065",
+   "SDZ066",
+   "SDZ067",
+   "SDZ069",
+   "SDZ070",
+   "SDZ071"
+  ],
+  "same": [
+   "019119",
+   "019167",
+   "019149",
+   "019035",
+   "027117",
+   "027133",
+   "046005",
+   "046077",
+   "046011",
+   "046073",
+   "046111",
+   "046097",
+   "046079",
+   "046101",
+   "046003",
+   "046035",
+   "046061",
+   "046087",
+   "046099",
+   "046067",
+   "046125",
+   "046083",
+   "046135",
+   "046027",
+   "046127"
+  ],
+  "vtec": [
+   "/O.EXP.KFSD.FG.Y.0001.000000T0000Z-270101T1800Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T09:16:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T09:16:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "Visibilities have improved across the area, though some spots may see\nvisibility down to 1 mile for the next hour or so. Continue to use\nextra caution on the roads if you encounter any fog."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27117",
+    "27133"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "f6f08feb010d4b1b15f5d13eff14108de5a07fefda3408f97e25d68ad6c8789c",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6e20e5247ebe7939628a16f1f0665baf7c067cf.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6e20e5247ebe7939628a16f1f0665baf7c067cf.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Mower; Fillmore",
+  "sent": "2027-01-01T09:36:00-06:00",
+  "expires": "2027-01-01T10:45:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "The fog is gradually thinning from northeast to southwest and will\ncontinue to do so through the morning.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6e20e5247ebe7939628a16f1f0665baf7c067cf.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ094",
+   "MNZ095"
+  ],
+  "same": [
+   "027099",
+   "027045"
+  ],
+  "vtec": [
+   "/O.EXP.KARX.FG.Y.0001.000000T0000Z-270101T1600Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T02:36:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d55da91cf6b641b7135adf83b45cd4e0bb386108.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.d55da91cf6b641b7135adf83b45cd4e0bb386108.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:43:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:48:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9004ce7d8947e1d79a8270beb08a6114b98e8c5.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.e9004ce7d8947e1d79a8270beb08a6114b98e8c5.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:51:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "The fog is gradually thinning from northeast to southwest and will\ncontinue to do so through the morning."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27045",
+    "27099"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "0a30e0d65159df4e8d5fc155b965eb770f360b9a52019ff0e528c1b8037e63f2",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Brown; Nicollet; Blue Earth; Waseca; Freeborn",
+  "sent": "2027-01-01T09:29:00-06:00",
+  "expires": "2027-01-01T09:44:30-06:00",
+  "severity": "Minor",
+  "urgency": "Past",
+  "description": "The Dense Fog Advisory has been cancelled and is no longer in effect.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ074",
+   "MNZ075",
+   "MNZ083",
+   "MNZ084",
+   "MNZ093"
+  ],
+  "same": [
+   "027015",
+   "027103",
+   "027013",
+   "027161",
+   "027047"
+  ],
+  "vtec": [
+   "/O.CAN.KMPX.FG.Y.0001.000000T0000Z-270101T1600Z/"
+  ],
+  "message_type": "Cancel",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.328b80407acab86f76880a7cd57e0d6b42a9df72.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.328b80407acab86f76880a7cd57e0d6b42a9df72.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T02:34:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:38:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:38:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T04:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T04:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2207ec3054b96df39497f3a74a4c80629aceea8.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.d2207ec3054b96df39497f3a74a4c80629aceea8.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:41:00-06:00"
+   }
+  ],
+  "weather_state": "cancelled",
+  "body_en": [
+   "The Dense Fog Advisory has been cancelled and is no longer in effect."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27013",
+    "27015",
+    "27047",
+    "27103",
+    "27161"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "713970882a58caf45448257110690e9b21ab6edf6f8e7a6f1f5b1ed155f3b3bc",
+  "title_zh": "浓雾咨询",
+  "body_zh": [
+   "腾讯雾咨询被取消,不再有效."
+  ],
+  "summary": [
+   {
+    "en": "The Dense Fog Advisory has been cancelled and is no longer in effect.",
+    "zh": "腾讯雾咨询被取消,不再有效."
+   }
+  ],
+  "evidence": {
+   "area": [],
+   "population": [],
+   "action": [],
+   "uncertainty": []
+  },
+  "translation_status": "machine",
+  "model": "argos-en-zh-1.9-ct2-v3.0"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.002.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.002.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Watonwan; Martin; Faribault",
+  "sent": "2027-01-01T09:29:00-06:00",
+  "expires": "2027-01-01T12:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Faribault, Martin, and Watonwan Counties.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53c6c1f7c1b8ce53a276029cf4f615bc189d1710.002.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ082",
+   "MNZ091",
+   "MNZ092"
+  ],
+  "same": [
+   "027165",
+   "027091",
+   "027043"
+  ],
+  "vtec": [
+   "/O.EXT.KMPX.FG.Y.0001.000000T0000Z-270101T1800Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.986ba9ad659ec4cf7dc0d78b2939848f77654e79.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:38:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T04:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3e4186ebe766cdda910f7dea4e8a051b87465fe9.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T04:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2207ec3054b96df39497f3a74a4c80629aceea8.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.d2207ec3054b96df39497f3a74a4c80629aceea8.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:41:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Faribault, Martin, and Watonwan Counties.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27043",
+    "27091",
+    "27165"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Cherokee; Buena Vista; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Beadle; Kingsbury; Brookings; Jerauld; Sanborn; Miner; Lake; Moody; Aurora; Davison; Hanson; McCook; Minnehaha; Hutchinson; Turner; Lincoln",
+  "sent": "2027-01-01T09:16:00-06:00",
+  "expires": "2027-01-01T12:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa, southwest Minnesota, and\ncentral, east central, south central, and southeast South Dakota.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3454bc07a1743a1ccc96c2a93f0444ffc23899ba.002.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ001",
+   "IAZ002",
+   "IAZ003",
+   "IAZ012",
+   "IAZ013",
+   "IAZ014",
+   "IAZ021",
+   "IAZ022",
+   "MNZ071",
+   "MNZ072",
+   "MNZ080",
+   "MNZ081",
+   "MNZ089",
+   "MNZ090",
+   "MNZ097",
+   "MNZ098",
+   "SDZ038",
+   "SDZ039",
+   "SDZ040",
+   "SDZ052",
+   "SDZ053",
+   "SDZ054",
+   "SDZ055",
+   "SDZ056",
+   "SDZ058",
+   "SDZ059",
+   "SDZ060",
+   "SDZ061",
+   "SDZ062",
+   "SDZ065",
+   "SDZ066",
+   "SDZ067"
+  ],
+  "same": [
+   "019119",
+   "019143",
+   "019059",
+   "019167",
+   "019141",
+   "019041",
+   "019035",
+   "019021",
+   "027081",
+   "027083",
+   "027101",
+   "027033",
+   "027105",
+   "027063",
+   "027117",
+   "027133",
+   "046005",
+   "046077",
+   "046011",
+   "046073",
+   "046111",
+   "046097",
+   "046079",
+   "046101",
+   "046003",
+   "046035",
+   "046061",
+   "046087",
+   "046099",
+   "046067",
+   "046125",
+   "046083"
+  ],
+  "vtec": [
+   "/O.CON.KFSD.FG.Y.0001.000000T0000Z-270101T1800Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:54:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa, southwest Minnesota, and\ncentral, east central, south central, and southeast South Dakota.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27033",
+    "27063",
+    "27081",
+    "27083",
+    "27101",
+    "27105",
+    "27117",
+    "27133"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "bbdbe5040aedeba54e61d3efa6608d5a56d1ff218828ce86e46b1e68810eceda",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97cd0efc4dd5d8ab317e21b29b25a806c0fca655.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97cd0efc4dd5d8ab317e21b29b25a806c0fca655.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "特别天气声明",
+  "original": "Special Weather Statement",
+  "area": "Houston; La Crosse; Vernon; Richland",
+  "sent": "2027-01-01T06:55:00-06:00",
+  "expires": "2027-01-01T08:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "The fog is gradually thinning from northeast to southwest and will\ncontinue to do so through the morning. Be on the lookout for any\npatchy dense fog or slick spots on untreated roadways early this\nmorning.",
+  "instruction": "",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97cd0efc4dd5d8ab317e21b29b25a806c0fca655.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ096",
+   "WIZ041",
+   "WIZ053",
+   "WIZ055"
+  ],
+  "same": [
+   "027055",
+   "055063",
+   "055123",
+   "055103"
+  ],
+  "vtec": [],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "historical",
+  "body_en": [
+   "The fog is gradually thinning from northeast to southwest and will\ncontinue to do so through the morning. Be on the lookout for any\npatchy dense fog or slick spots on untreated roadways early this\nmorning."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27055"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Special Weather Statement",
+  "content_hash": "a7a319f863a435e1d7e515dc41908bfc38cec0328443da38a043dc8f3a6041fd",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Beadle; Kingsbury; Brookings; Jerauld; Sanborn; Miner; Lake; Moody; Aurora; Davison; Hanson; McCook; Minnehaha; Hutchinson; Turner; Lincoln",
+  "sent": "2027-01-01T06:54:00-06:00",
+  "expires": "2027-01-01T12:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa, southwest Minnesota, and\ncentral, east central, south central, and southeast South Dakota.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a38d5727c218e71def649b1b36240089bc63e4c.002.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ001",
+   "IAZ002",
+   "IAZ003",
+   "IAZ012",
+   "IAZ013",
+   "IAZ014",
+   "MNZ071",
+   "MNZ072",
+   "MNZ080",
+   "MNZ081",
+   "MNZ089",
+   "MNZ090",
+   "MNZ097",
+   "MNZ098",
+   "SDZ038",
+   "SDZ039",
+   "SDZ040",
+   "SDZ052",
+   "SDZ053",
+   "SDZ054",
+   "SDZ055",
+   "SDZ056",
+   "SDZ058",
+   "SDZ059",
+   "SDZ060",
+   "SDZ061",
+   "SDZ062",
+   "SDZ065",
+   "SDZ066",
+   "SDZ067"
+  ],
+  "same": [
+   "019119",
+   "019143",
+   "019059",
+   "019167",
+   "019141",
+   "019041",
+   "027081",
+   "027083",
+   "027101",
+   "027033",
+   "027105",
+   "027063",
+   "027117",
+   "027133",
+   "046005",
+   "046077",
+   "046011",
+   "046073",
+   "046111",
+   "046097",
+   "046079",
+   "046101",
+   "046003",
+   "046035",
+   "046061",
+   "046087",
+   "046099",
+   "046067",
+   "046125",
+   "046083"
+  ],
+  "vtec": [
+   "/O.CON.KFSD.FG.Y.0001.000000T0000Z-270101T1800Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8da88e655caa237502284d6a48918f58b8c43a24.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.8da88e655caa237502284d6a48918f58b8c43a24.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2026-12-31T21:44:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2026-12-31T22:58:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2026-12-31T22:58:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T01:59:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.6dfb9c37589362b2a4a59cee2539a2e477aacc98.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T03:24:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.a5777a4ce77720f74e21cafb3ad3cf3c973c85ed.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:10:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.ac957e08295346cbafce2068fc92648d3592417a.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T05:56:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa, southwest Minnesota, and\ncentral, east central, south central, and southeast South Dakota.\n\n* WHEN...Until noon CST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27033",
+    "27063",
+    "27081",
+    "27083",
+    "27101",
+    "27105",
+    "27117",
+    "27133"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "bbdbe5040aedeba54e61d3efa6608d5a56d1ff218828ce86e46b1e68810eceda",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9004ce7d8947e1d79a8270beb08a6114b98e8c5.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9004ce7d8947e1d79a8270beb08a6114b98e8c5.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Mitchell; Howard; Winneshiek; Allamakee; Floyd; Chickasaw; Fayette; Clayton; Mower; Fillmore; Crawford; Grant",
+  "sent": "2027-01-01T06:51:00-06:00",
+  "expires": "2027-01-01T10:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility 1/4 mile or less in dense fog. Slippery road\nconditions possible.\n\n* WHERE...Portions of north central and northeast Iowa, southeast\nMinnesota, and southwest Wisconsin.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nNear freezing temperatures can cause slippery road conditions.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9004ce7d8947e1d79a8270beb08a6114b98e8c5.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ008",
+   "IAZ009",
+   "IAZ010",
+   "IAZ011",
+   "IAZ018",
+   "IAZ019",
+   "IAZ029",
+   "IAZ030",
+   "MNZ094",
+   "MNZ095",
+   "WIZ054",
+   "WIZ061"
+  ],
+  "same": [
+   "019131",
+   "019089",
+   "019191",
+   "019005",
+   "019067",
+   "019037",
+   "019065",
+   "019043",
+   "027099",
+   "027045",
+   "055023",
+   "055043"
+  ],
+  "vtec": [
+   "/O.CON.KARX.FG.Y.0001.000000T0000Z-270101T1600Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T02:36:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d55da91cf6b641b7135adf83b45cd4e0bb386108.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.d55da91cf6b641b7135adf83b45cd4e0bb386108.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:43:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:48:00-06:00"
+   },
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.fb36d8819cc80906530e4356b0b2bd19ef96f090.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T06:48:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "* WHAT...Visibility 1/4 mile or less in dense fog. Slippery road\nconditions possible.\n\n* WHERE...Portions of north central and northeast Iowa, southeast\nMinnesota, and southwest Wisconsin.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nNear freezing temperatures can cause slippery road conditions."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27045",
+    "27099"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "8e412aaa3bf6feeb87d5231ed8be960d5e5b9c9644b9e15e0ca7fef4aa78fe21",
+  "translation_status": "failed"
  }
 }
