@@ -35,10 +35,10 @@
   "http_status": 403
  },
  "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html": {
-  "attempts": 3,
+  "attempts": 4,
   "stage": "translation",
-  "next_attempt": "2026-12-31T23:11:55.458708+00:00",
+  "next_attempt": "2027-01-01T12:56:40.821890+00:00",
   "last_error": "HTTP Error 403: Forbidden",
-  "http_status": null
+  "http_status": 403
  }
 }
