@@ -1678,5 +1678,140 @@
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:28.786412+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:29.072029+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef040c647cd0ac2317e381824a147939e3f1beb6.001.1",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2027-01-01T07:06:29.078902+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-01T07:06:29.080515+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b188af7302081d688c3d8e9d73d43d6aee432b3b.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-01T07:06:29.375364+00:00",
+  "stage": "nws_history",
+  "url": "https://api.weather.gov/alerts?area=MN&limit=500",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:29.574244+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ARX",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:29.901727+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/3eb63818-a911-4e0c-8ee8-97b94ff30a44",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:30.107139+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/MPX",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:30.433141+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/2c30c436-b095-4faf-862d-a581c38d080e",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:30.596501+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/DLH",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:30.918678+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/c57d4416-8e80-489a-866a-710fa2c70fe2",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:31.113582+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FGF",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:31.461225+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/c51fa1c8-3108-4ef2-9111-06e58d29a56c",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:31.640504+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FSD",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:31.871064+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ABR",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:32.175190+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/041f9c1c-ae71-4daa-b623-f54f486b9043",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:32.413373+00:00",
+  "stage": "mdh_detail",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-01T07:06:32.413752+00:00",
+  "stage": "mdh_translation",
+  "url": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-01T07:06:32.549076+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8da88e655caa237502284d6a48918f58b8c43a24.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-01T07:06:35.975619+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
  }
 ]
