@@ -928,7 +928,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T12:50:00.923991+00:00",
+  "detail_checked": "2027-01-02T00:52:46.662431+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html",
   "body_en": [
    "Minnesota Governor Tim Walz proclaimed August as Breastfeeding Awareness Month in Minnesota",
@@ -1210,7 +1210,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T07:06:32.413434+00:00",
+  "detail_checked": "2027-01-02T00:52:46.892327+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html",
   "body_en": [
    "The Minnesota Department of Health, in partnership with Hennepin Healthcare, is helping Minnesotans manage their pain without opioids. NOPAIN MN is a comprehensive, searchable public resource that maps the locations of non-opioid pain management providers across the state.",
@@ -10173,7 +10173,7 @@
    "statewide_guidance": false,
    "partial": false
   },
-  "detail_checked": "2027-01-01T18:43:21.204391+00:00",
+  "detail_checked": "2027-01-02T00:52:46.365016+00:00",
   "detail_source": "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html",
   "body_en": [
    "Analysis of fish tissue, previously outsourced to Canada, now takes place at Minnesota’s own Public Health Lab",
@@ -11707,7 +11707,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "732503ef1ed0caec7c6eeb03823dd8d15c3b9a54df88978c0b2e6c2f21833d80",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eaa180c20b8d923e4c49706574c2c82dd2f0b600.001.1",
@@ -11771,7 +11775,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "94a46f1a9df38c089e51cc603b3462551fd2b3d2d13513505e5ddd40084d17f7",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.328b80407acab86f76880a7cd57e0d6b42a9df72.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.328b80407acab86f76880a7cd57e0d6b42a9df72.001.1",
@@ -11845,7 +11853,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "161b989c5d59f8d3a13dddf6d3efff50f958cf8ec24789f4a370229043cce7dc",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.001.1",
@@ -11892,7 +11904,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "a132a7a1ba1472f2cba56aedc08e34cd497413050fab675eac35e6e51685b0cf",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9091fd6248fac4ed943694d6c679211895c89015.002.1",
@@ -11984,7 +12000,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "776f33acfdbd948c92c4c38cc277668e90beca282e8572de790dcaff8b650e74",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fbaa8c1e6dd104ffb5be046a7c111ba7af3751a.001.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fbaa8c1e6dd104ffb5be046a7c111ba7af3751a.001.1",
@@ -12042,7 +12062,11 @@
    ],
    "cities": [],
    "partial": true
-  }
+  },
+  "detail_status": "ok",
+  "body_title_en": "Special Weather Statement",
+  "content_hash": "3db64d2e7d52d297616eed78fb088f82bdde4993befe8d76498ca7c684baf93a",
+  "translation_status": "failed"
  },
  "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1": {
   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1",
@@ -12151,7 +12175,7 @@
     "sent": "2027-01-01T09:16:00-06:00"
    }
   ],
-  "weather_state": "active",
+  "weather_state": "historical",
   "body_en": [
    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 2 PM CST this afternoon.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
   ],
@@ -13139,6 +13163,411 @@
   "detail_status": "ok",
   "body_title_en": "Dense Fog Advisory",
   "content_hash": "8e412aaa3bf6feeb87d5231ed8be960d5e5b9c9644b9e15e0ca7fef4aa78fe21",
+  "translation_status": "failed"
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Lac Qui Parle; Yellow Medicine; Redwood; Brown; Watonwan; Blue Earth; Martin; Faribault",
+  "sent": "2027-01-01T17:19:00-06:00",
+  "expires": "2027-01-02T10:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ054",
+   "MNZ064",
+   "MNZ073",
+   "MNZ074",
+   "MNZ082",
+   "MNZ083",
+   "MNZ091",
+   "MNZ092"
+  ],
+  "same": [
+   "027073",
+   "027173",
+   "027127",
+   "027015",
+   "027165",
+   "027013",
+   "027091",
+   "027043"
+  ],
+  "vtec": [
+   "/O.NEW.KMPX.FG.Y.0002.270101T2319Z-270102T1600Z/"
+  ],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "active",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "705336429e6c61b7275017a839416a386bfbbc13a666cc73ed8e53c293536dfe",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27013",
+    "27015",
+    "27043",
+    "27073",
+    "27091",
+    "27127",
+    "27165",
+    "27173"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Lyon; Sioux; Plymouth; Cherokee; Woodbury; Ida; Pipestone; Rock",
+  "sent": "2027-01-01T17:14:00-06:00",
+  "expires": "2027-01-02T04:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa and southwest\nMinnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ001",
+   "IAZ012",
+   "IAZ020",
+   "IAZ021",
+   "IAZ031",
+   "IAZ032",
+   "MNZ097",
+   "MNZ098"
+  ],
+  "same": [
+   "019119",
+   "019167",
+   "019149",
+   "019035",
+   "019193",
+   "019093",
+   "027117",
+   "027133"
+  ],
+  "vtec": [
+   "/O.EXA.KFSD.FG.Y.0001.000000T0000Z-270102T1600Z/"
+  ],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "active",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa and southwest\nMinnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "9332d015d98a794fb390cdd0cee40734ed67f2f3bac171980878387b8864e6ee",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27117",
+    "27133"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Osceola; Dickinson; O'Brien; Clay; Buena Vista; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson",
+  "sent": "2027-01-01T17:14:00-06:00",
+  "expires": "2027-01-02T04:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ002",
+   "IAZ003",
+   "IAZ013",
+   "IAZ014",
+   "IAZ022",
+   "MNZ071",
+   "MNZ072",
+   "MNZ080",
+   "MNZ081",
+   "MNZ089",
+   "MNZ090"
+  ],
+  "same": [
+   "019143",
+   "019059",
+   "019141",
+   "019041",
+   "019021",
+   "027081",
+   "027083",
+   "027101",
+   "027033",
+   "027105",
+   "027063"
+  ],
+  "vtec": [
+   "/O.CON.KFSD.FG.Y.0001.000000T0000Z-270102T1600Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T13:56:00-06:00"
+   }
+  ],
+  "weather_state": "active",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "c3f75ebcf57e59921decd30879e4f83826e81758da65f88510399157b7b3b5f0",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27033",
+    "27063",
+    "27081",
+    "27083",
+    "27101",
+    "27105"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "冬季天气提示",
+  "original": "Winter Weather Advisory",
+  "area": "West Polk; Norman; Clay; Kittson; Roseau; Lake Of The Woods; West Marshall; East Marshall; North Beltrami; Pennington; Red Lake; East Polk; North Clearwater; South Beltrami; Mahnomen; South Clearwater; Hubbard; West Becker; East Becker; Wilkin; West Otter Tail; East Otter Tail; Wadena; Cavalier; Pembina; Ramsey; Eastern Walsh County; Nelson; Grand Forks; Griggs; Steele; Traill; Barnes; Cass; Richland; Western Walsh County",
+  "sent": "2027-01-01T17:09:00-06:00",
+  "expires": "2027-01-02T01:15:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of central, north central, northwest, and west\ncentral Minnesota and northeast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Very slippery sidewalks, roads and bridges are possible.\nThe hazardous conditions will impact the Friday evening commute.",
+  "instruction": "Slow down and use caution while traveling. Prepare for possible power\noutages. The latest road conditions for the state you are calling\nfrom can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "MNZ001",
+   "MNZ002",
+   "MNZ003",
+   "MNZ004",
+   "MNZ005",
+   "MNZ006",
+   "MNZ007",
+   "MNZ008",
+   "MNZ009",
+   "MNZ013",
+   "MNZ014",
+   "MNZ015",
+   "MNZ016",
+   "MNZ017",
+   "MNZ022",
+   "MNZ023",
+   "MNZ024",
+   "MNZ027",
+   "MNZ028",
+   "MNZ029",
+   "MNZ030",
+   "MNZ031",
+   "MNZ032",
+   "NDZ007",
+   "NDZ008",
+   "NDZ015",
+   "NDZ016",
+   "NDZ026",
+   "NDZ027",
+   "NDZ028",
+   "NDZ029",
+   "NDZ030",
+   "NDZ038",
+   "NDZ039",
+   "NDZ053",
+   "NDZ054"
+  ],
+  "same": [
+   "027119",
+   "027107",
+   "027027",
+   "027069",
+   "027135",
+   "027077",
+   "027089",
+   "027007",
+   "027113",
+   "027125",
+   "027029",
+   "027087",
+   "027057",
+   "027005",
+   "027167",
+   "027111",
+   "027159",
+   "038019",
+   "038067",
+   "038071",
+   "038099",
+   "038063",
+   "038035",
+   "038039",
+   "038091",
+   "038097",
+   "038003",
+   "038017",
+   "038077"
+  ],
+  "vtec": [
+   "/O.NEW.KFGF.WW.Y.0002.270101T2309Z-270102T1200Z/"
+  ],
+  "message_type": "Alert",
+  "refs": [],
+  "weather_state": "active",
+  "body_en": [
+   "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of central, north central, northwest, and west\ncentral Minnesota and northeast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Very slippery sidewalks, roads and bridges are possible.\nThe hazardous conditions will impact the Friday evening commute."
+  ],
+  "detail_status": "ok",
+  "body_title_en": "Winter Weather Advisory",
+  "content_hash": "04423031c66f7e9e5f750d3ba26be2bc289a9ab341cadab5b479f1a18301a62a",
+  "translation_status": "failed",
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27005",
+    "27007",
+    "27027",
+    "27029",
+    "27057",
+    "27069",
+    "27075",
+    "27077",
+    "27087",
+    "27089",
+    "27107",
+    "27111",
+    "27113",
+    "27119",
+    "27125",
+    "27135",
+    "27159",
+    "27167"
+   ],
+   "cities": [],
+   "partial": true
+  }
+ },
+ "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1": {
+  "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+  "source": "NWS",
+  "category": "天气",
+  "title": "浓雾提示",
+  "original": "Dense Fog Advisory",
+  "area": "Osceola; Dickinson; O'Brien; Clay; Buena Vista; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson",
+  "sent": "2027-01-01T13:56:00-06:00",
+  "expires": "2027-01-02T00:00:00-06:00",
+  "severity": "Moderate",
+  "urgency": "Expected",
+  "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Though some visibility improvements are\npossible through sunset, dense fog is expected to spread back into\nthe area overnight. Temperatures below freezing could lead to slick\nspots on elevated and untreated surfaces.",
+  "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+  "kind": "weather",
+  "ugcs": [
+   "IAZ002",
+   "IAZ003",
+   "IAZ013",
+   "IAZ014",
+   "IAZ022",
+   "MNZ071",
+   "MNZ072",
+   "MNZ080",
+   "MNZ081",
+   "MNZ089",
+   "MNZ090"
+  ],
+  "same": [
+   "019143",
+   "019059",
+   "019141",
+   "019041",
+   "019021",
+   "027081",
+   "027083",
+   "027101",
+   "027033",
+   "027105",
+   "027063"
+  ],
+  "vtec": [
+   "/O.EXT.KFSD.FG.Y.0001.000000T0000Z-270102T1600Z/"
+  ],
+  "message_type": "Update",
+  "refs": [
+   {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1",
+    "identifier": "urn:oid:2.49.0.1.840.0.99a2a941d3ee13890813bb38c42a53d17b2dadc5.002.1",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "sent": "2027-01-01T11:57:00-06:00"
+   }
+  ],
+  "weather_state": "historical",
+  "body_en": [
+   "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest Iowa and southwest Minnesota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Though some visibility improvements are\npossible through sunset, dense fog is expected to spread back into\nthe area overnight. Temperatures below freezing could lead to slick\nspots on elevated and untreated surfaces."
+  ],
+  "relevance": "keep",
+  "relevance_reason": "官方天气预警或风险展望",
+  "geography": {
+   "scope": "county",
+   "counties": [
+    "27033",
+    "27063",
+    "27081",
+    "27083",
+    "27101",
+    "27105"
+   ],
+   "cities": [],
+   "partial": true
+  },
+  "detail_status": "ok",
+  "body_title_en": "Dense Fog Advisory",
+  "content_hash": "58141f06b161bf5cd33e2a29991921922270d18102d568d9414b800d989a3879",
   "translation_status": "failed"
  }
 }

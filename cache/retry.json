@@ -1,15 +1,15 @@
 {
  "https://www.health.state.mn.us/news/pressrel/2026/breastfeeding082026.html": {
-  "attempts": 5,
+  "attempts": 6,
   "stage": "translation",
-  "next_attempt": "2027-01-01T20:50:00.924626+00:00",
+  "next_attempt": "2027-01-02T12:52:46.662990+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/opioids060126.html": {
-  "attempts": 6,
+  "attempts": 7,
   "stage": "translation",
-  "next_attempt": "2027-01-01T19:06:32.413739+00:00",
+  "next_attempt": "2027-01-02T12:52:46.892803+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
@@ -21,9 +21,9 @@
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html": {
-  "attempts": 3,
+  "attempts": 4,
   "stage": "translation",
-  "next_attempt": "2027-01-01T20:43:21.205253+00:00",
+  "next_attempt": "2027-01-02T04:52:46.365694+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
