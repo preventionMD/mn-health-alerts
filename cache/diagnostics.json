@@ -1,248 +1,5 @@
 [
  {
-  "time": "2026-12-31T08:12:02.006458+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7de92117de39fbae3156d539aef27cdb153c1012.001.1",
-  "result": "failure",
-  "error_type": "HTTPError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": 403
- },
- {
-  "time": "2026-12-31T08:12:02.007426+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d30a15cad75f20a3f1aad75f47b2e9f5525f10cb.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.009082+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.698ebc5b910db103203f7e9ff496aa5fc2e9c73e.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.009995+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.698ebc5b910db103203f7e9ff496aa5fc2e9c73e.002.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.010821+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04d24cec01c7a0e12fe2b2461c9a65a3910ce24e.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.011579+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c73bc10e3fe19e2ed472cd0d4ca99b248069c2c.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.012082+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c73bc10e3fe19e2ed472cd0d4ca99b248069c2c.002.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:12:02.014452+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22f62de69b79e5d726299d45b1924793110e28de.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:45.913033+00:00",
-  "stage": "nws_active",
-  "url": "https://api.weather.gov/alerts/active?area=MN",
-  "result": "success"
- },
- {
-  "time": "2026-12-31T08:19:46.354433+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a31159079f7423fe2466e5232a7909bc1f3bfc.002.1",
-  "result": "failure",
-  "error_type": "HTTPError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": 403
- },
- {
-  "time": "2026-12-31T08:19:46.356091+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a31159079f7423fe2466e5232a7909bc1f3bfc.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.357157+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a31159079f7423fe2466e5232a7909bc1f3bfc.003.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.357841+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f5fc146536f3702a6fe8679f268a4b80b41073c.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.358682+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f5fc146536f3702a6fe8679f268a4b80b41073c.002.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.359743+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.002.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.360354+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.003.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:19:46.361021+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.004.2",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:28.984436+00:00",
-  "stage": "nws_active",
-  "url": "https://api.weather.gov/alerts/active?area=MN",
-  "result": "success"
- },
- {
-  "time": "2026-12-31T08:23:29.266477+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.003.2",
-  "result": "failure",
-  "error_type": "HTTPError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": 403
- },
- {
-  "time": "2026-12-31T08:23:29.267641+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.005.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.268940+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.002.2",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.269900+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.004.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.270554+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad99c6c08b50c5e8fafeb238a6c701ab036a1b7f.006.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.271548+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.974ead035233b2bff4803ac457750c36e708c7d1.001.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.273703+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.001.2",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:23:29.274610+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.007.1",
-  "result": "failure",
-  "error_type": "RuntimeError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": null
- },
- {
-  "time": "2026-12-31T08:27:40.355898+00:00",
-  "stage": "nws_active",
-  "url": "https://api.weather.gov/alerts/active?area=MN",
-  "result": "success"
- },
- {
-  "time": "2026-12-31T08:27:40.628389+00:00",
-  "stage": "weather_translation",
-  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.005.1",
-  "result": "failure",
-  "error_type": "HTTPError",
-  "error": "HTTP Error 403: Forbidden",
-  "http_status": 403
- },
- {
   "time": "2026-12-31T08:27:40.630201+00:00",
   "stage": "weather_translation",
   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e859b3e8ebe7910b60e25d9c989fc2363627709a.006.1",
@@ -2356,6 +2113,162 @@
  },
  {
   "time": "2027-01-02T06:50:18.872758+00:00",
+  "stage": "airnow_public_file",
+  "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:09.475098+00:00",
+  "stage": "nws_active",
+  "url": "https://api.weather.gov/alerts/active?area=MN",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:09.769720+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78421c7350b56e85ddce52ce8f9faa45ab8f1795.001.1",
+  "result": "failure",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": 403
+ },
+ {
+  "time": "2027-01-02T12:42:09.776849+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db5f61bcf330b6e447f39d0e164758cb229da9ef.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:09.777738+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.453149e113e7f67d368e080645c801272820454d.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:09.778816+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:09.780632+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:09.782606+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.706538c878259fac412ddf7a234c996f21be7328.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:10.816894+00:00",
+  "stage": "nws_history",
+  "url": "https://api.weather.gov/alerts?area=MN&limit=500",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:11.069656+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ARX",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:11.543135+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/fd6edb01-6136-403f-81e8-58638997e7b5",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:11.718438+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/MPX",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:12.048617+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/ee1d3ff4-a2f5-47e9-bcfd-8571f1995995",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:12.293026+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/DLH",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:12.637903+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/068cc87f-5a65-4512-8116-6c89c93335b7",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:12.780752+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FGF",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:13.265445+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/19abe873-87c3-4848-bd5c-425beb988d81",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:13.465221+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/FSD",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:13.655873+00:00",
+  "stage": "hwo_index",
+  "url": "https://api.weather.gov/products/types/HWO/locations/ABR",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:13.946027+00:00",
+  "stage": "hwo_body",
+  "url": "https://api.weather.gov/products/7844eb02-1933-49cb-89d9-6e7b4ddd221b",
+  "result": "success"
+ },
+ {
+  "time": "2027-01-02T12:42:13.964026+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.21d6530c5d620d4eceec466eeba44b67861ef77c.001.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:13.964903+00:00",
+  "stage": "weather_translation",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.002.1",
+  "result": "failure",
+  "error_type": "RuntimeError",
+  "error": "HTTP Error 403: Forbidden",
+  "http_status": null
+ },
+ {
+  "time": "2027-01-02T12:42:17.554709+00:00",
   "stage": "airnow_public_file",
   "url": "https://files.airnowtech.org/airnow/today/reportingarea.dat",
   "result": "success"

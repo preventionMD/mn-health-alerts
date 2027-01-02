@@ -1,13 +1,13 @@
 {
  "schema": 4,
  "version": "5.0",
- "updated": "2027-01-02T06:50:18.872912+00:00",
+ "updated": "2027-01-02T12:42:17.554851+00:00",
  "sources": {
   "NWS": {
    "status": "ok",
-   "last_success": "2027-01-02T06:50:11.129896+00:00",
-   "last_attempt": "2027-01-02T06:50:11.129900+00:00",
-   "count": 4,
+   "last_success": "2027-01-02T12:42:09.475158+00:00",
+   "last_attempt": "2027-01-02T12:42:09.475162+00:00",
+   "count": 6,
    "url": "https://api.weather.gov/alerts/active?area=MN"
   },
   "MDH": {
@@ -29,15 +29,15 @@
   },
   "NWS_HISTORY": {
    "status": "ok",
-   "last_success": "2027-01-02T06:50:12.398804+00:00",
-   "last_attempt": "2027-01-02T06:50:12.398806+00:00",
-   "count": 93,
+   "last_success": "2027-01-02T12:42:10.816947+00:00",
+   "last_attempt": "2027-01-02T12:42:10.816951+00:00",
+   "count": 101,
    "url": "https://api.weather.gov/alerts?area=MN&limit=500"
   },
   "NWS_HWO": {
    "status": "ok",
-   "last_success": "2027-01-02T06:50:15.048440+00:00",
-   "last_attempt": "2027-01-02T06:50:15.048446+00:00",
+   "last_success": "2027-01-02T12:42:13.947645+00:00",
+   "last_attempt": "2027-01-02T12:42:13.947651+00:00",
    "count": 5,
    "url": "https://www.weather.gov/",
    "offices": {
@@ -51,8 +51,8 @@
   },
   "AIRNOW": {
    "status": "ok",
-   "last_success": "2027-01-02T06:50:18.872750+00:00",
-   "last_attempt": "2027-01-02T06:50:18.872753+00:00",
+   "last_success": "2027-01-02T12:42:17.554699+00:00",
+   "last_attempt": "2027-01-02T12:42:17.554704+00:00",
    "count": 17,
    "url": "https://www.pca.state.mn.us/air-water-land-climate/current-air-quality-conditions",
    "valid_rows": 162,
@@ -1322,85 +1322,19 @@
    "translation_status": "failed"
   },
   {
-   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
-   "source": "NWS",
-   "category": "天气",
-   "title": "浓雾提示",
-   "original": "Dense Fog Advisory",
-   "area": "Lac Qui Parle; Yellow Medicine; Redwood; Brown; Watonwan; Blue Earth; Martin; Faribault",
-   "sent": "2027-01-01T17:19:00-06:00",
-   "expires": "2027-01-02T10:00:00-06:00",
-   "severity": "Moderate",
-   "urgency": "Expected",
-   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
-   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
-   "kind": "weather",
-   "ugcs": [
-    "MNZ054",
-    "MNZ064",
-    "MNZ073",
-    "MNZ074",
-    "MNZ082",
-    "MNZ083",
-    "MNZ091",
-    "MNZ092"
-   ],
-   "same": [
-    "027073",
-    "027173",
-    "027127",
-    "027015",
-    "027165",
-    "027013",
-    "027091",
-    "027043"
-   ],
-   "vtec": [
-    "/O.NEW.KMPX.FG.Y.0002.270101T2319Z-270102T1600Z/"
-   ],
-   "message_type": "Alert",
-   "refs": [],
-   "weather_state": "active",
-   "body_en": [
-    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
-   ],
-   "detail_status": "ok",
-   "body_title_en": "Dense Fog Advisory",
-   "content_hash": "705336429e6c61b7275017a839416a386bfbbc13a666cc73ed8e53c293536dfe",
-   "translation_status": "failed",
-   "relevance": "keep",
-   "relevance_reason": "官方天气预警或风险展望",
-   "geography": {
-    "scope": "county",
-    "counties": [
-     "27013",
-     "27015",
-     "27043",
-     "27073",
-     "27091",
-     "27127",
-     "27165",
-     "27173"
-    ],
-    "cities": [],
-    "partial": true
-   }
-  },
-  {
-   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78421c7350b56e85ddce52ce8f9faa45ab8f1795.001.1",
    "source": "NWS",
    "category": "天气",
    "title": "冬季天气提示",
    "original": "Winter Weather Advisory",
    "area": "West Polk; Norman; Clay; Kittson; West Marshall; Wilkin; West Otter Tail; Cavalier; Pembina; Ramsey; Eastern Walsh County; Nelson; Grand Forks; Griggs; Steele; Traill; Barnes; Cass; Richland; Western Walsh County",
-   "sent": "2027-01-01T22:23:00-06:00",
-   "expires": "2027-01-02T06:00:00-06:00",
+   "sent": "2027-01-02T05:33:00-06:00",
+   "expires": "2027-01-02T09:00:00-06:00",
    "severity": "Moderate",
    "urgency": "Expected",
-   "description": "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous.",
-   "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
+   "description": "* WHAT...Freezing drizzle and freezing fog will continue to bring a\nlight glaze this morning.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 9 AM CST this morning.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous.",
+   "instruction": "Be prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78421c7350b56e85ddce52ce8f9faa45ab8f1795.001.1",
    "kind": "weather",
    "ugcs": [
     "MNZ001",
@@ -1446,24 +1380,24 @@
     "038077"
    ],
    "vtec": [
-    "/O.CON.KFGF.WW.Y.0002.000000T0000Z-270102T1200Z/"
+    "/O.EXT.KFGF.WW.Y.0002.000000T0000Z-270102T1500Z/"
    ],
    "message_type": "Update",
    "refs": [
     {
-     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
-     "identifier": "urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
      "sender": "w-nws.webmaster@noaa.gov",
-     "sent": "2027-01-01T17:09:00-06:00"
+     "sent": "2027-01-01T22:23:00-06:00"
     }
    ],
    "weather_state": "active",
    "body_en": [
-    "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous."
+    "* WHAT...Freezing drizzle and freezing fog will continue to bring a\nlight glaze this morning.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 9 AM CST this morning.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous."
    ],
    "detail_status": "ok",
    "body_title_en": "Winter Weather Advisory",
-   "content_hash": "6c4d31ac89cfd20fea7bac5d31cf36ac4997d29194c4d880e7925fdc2835c1f2",
+   "content_hash": "3bd225035fa85cffe13a38bb1ac1e873e2287ea631aee2db7f2f68d7664ae9b2",
    "translation_status": "failed",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
@@ -1483,19 +1417,72 @@
    }
   },
   {
-   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db5f61bcf330b6e447f39d0e164758cb229da9ef.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "特别天气声明",
+   "original": "Special Weather Statement",
+   "area": "Grant; Towner; Benson; Eddy; Ransom; Sargent",
+   "sent": "2027-01-02T03:09:00-06:00",
+   "expires": "2027-01-02T09:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "Patches of fog occasionally reducing visibility to below one mile\nhave developed across eastern North Dakota and west central\nMinnesota this morning. In addition, temperatures below freezing\ncould bring slick spots. Travelers should be prepared for rapidly\ndeteriorating visibility, and to use extra caution at\nintersections, railroad crossings, and school bus stops. Fog and\nmist should improve by mid morning.",
+   "instruction": "",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.db5f61bcf330b6e447f39d0e164758cb229da9ef.001.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ040",
+    "NDZ006",
+    "NDZ014",
+    "NDZ024",
+    "NDZ049",
+    "NDZ052"
+   ],
+   "same": [
+    "027051",
+    "038095",
+    "038005",
+    "038027",
+    "038073",
+    "038081"
+   ],
+   "vtec": [],
+   "message_type": "Alert",
+   "refs": [],
+   "weather_state": "active",
+   "body_en": [
+    "Patches of fog occasionally reducing visibility to below one mile\nhave developed across eastern North Dakota and west central\nMinnesota this morning. In addition, temperatures below freezing\ncould bring slick spots. Travelers should be prepared for rapidly\ndeteriorating visibility, and to use extra caution at\nintersections, railroad crossings, and school bus stops. Fog and\nmist should improve by mid morning."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Special Weather Statement",
+   "content_hash": "0ecacca8da898310a3bbce2baa4c01532682362a7fc4a37520881c9f8cfb454c",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27051"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.453149e113e7f67d368e080645c801272820454d.002.1",
    "source": "NWS",
    "category": "天气",
    "title": "浓雾提示",
    "original": "Dense Fog Advisory",
-   "area": "Traverse; Big Stone; Corson; Campbell; McPherson; Brown; Walworth; Edmunds; Dewey; Potter; Faulk; Spink; Sully; Hughes; Hyde; Hand; Buffalo",
-   "sent": "2027-01-01T21:43:00-06:00",
-   "expires": "2027-01-02T07:45:00-06:00",
+   "area": "Traverse; Big Stone; Corson; Campbell; McPherson; Brown; Marshall; Roberts; Walworth; Edmunds; Day; Dewey; Potter; Faulk; Spink; Clark; Codington; Grant; Hamlin; Deuel; Sully; Hughes; Hyde; Hand; Buffalo",
+   "sent": "2027-01-02T02:35:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
    "severity": "Moderate",
    "urgency": "Expected",
-   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways.",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways.",
    "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.453149e113e7f67d368e080645c801272820454d.002.1",
    "kind": "weather",
    "ugcs": [
     "MNZ039",
@@ -1504,12 +1491,20 @@
     "SDZ004",
     "SDZ005",
     "SDZ006",
+    "SDZ007",
+    "SDZ008",
     "SDZ009",
     "SDZ010",
+    "SDZ011",
     "SDZ015",
     "SDZ016",
     "SDZ017",
     "SDZ018",
+    "SDZ019",
+    "SDZ020",
+    "SDZ021",
+    "SDZ022",
+    "SDZ023",
     "SDZ034",
     "SDZ035",
     "SDZ036",
@@ -1523,12 +1518,20 @@
     "046021",
     "046089",
     "046013",
+    "046091",
+    "046109",
     "046129",
     "046045",
+    "046037",
     "046041",
     "046107",
     "046049",
     "046115",
+    "046025",
+    "046029",
+    "046051",
+    "046057",
+    "046039",
     "046119",
     "046065",
     "046069",
@@ -1536,17 +1539,48 @@
     "046017"
    ],
    "vtec": [
-    "/O.EXA.KABR.FG.Y.0001.000000T0000Z-270102T1600Z/"
+    "/O.CON.KABR.FG.Y.0001.000000T0000Z-270102T1600Z/"
    ],
-   "message_type": "Alert",
-   "refs": [],
+   "message_type": "Update",
+   "refs": [
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c26ee44f716e251492db21caa010f64c6f60d13.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.1c26ee44f716e251492db21caa010f64c6f60d13.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T14:36:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b0222ba1df348dd54921239c3ebf8470bf3eda.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.89b0222ba1df348dd54921239c3ebf8470bf3eda.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T18:56:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b0222ba1df348dd54921239c3ebf8470bf3eda.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.89b0222ba1df348dd54921239c3ebf8470bf3eda.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T18:56:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:43:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:43:00-06:00"
+    }
+   ],
    "weather_state": "active",
    "body_en": [
-    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways."
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways."
    ],
    "detail_status": "ok",
    "body_title_en": "Dense Fog Advisory",
-   "content_hash": "2e3d4bb93b6cc4c6da3b5dfffb469832d1ac0022173f88e21f51666ceb2aee38",
+   "content_hash": "f07a4aaa5bb29d2cb53b1002e9f206a02a1ebe455a42ffe335df3559c5ba6f61",
    "translation_status": "failed",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
@@ -1561,19 +1595,161 @@
    }
   },
   {
-   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.002.1",
    "source": "NWS",
    "category": "天气",
    "title": "浓雾提示",
    "original": "Dense Fog Advisory",
-   "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Plymouth; Cherokee; Buena Vista; Woodbury; Ida; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Dixon; Dakota; Kingsbury; Brookings; Miner; Lake; Moody; McCook; Minnehaha; Turner; Lincoln; Clay; Union",
-   "sent": "2027-01-01T21:41:00-06:00",
-   "expires": "2027-01-02T08:00:00-06:00",
+   "area": "Lac Qui Parle; Yellow Medicine; Redwood; Brown; Watonwan; Blue Earth; Martin; Faribault",
+   "sent": "2027-01-02T01:40:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
    "severity": "Moderate",
    "urgency": "Expected",
-   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and east central and southeast South\nDakota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
    "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.002.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ054",
+    "MNZ064",
+    "MNZ073",
+    "MNZ074",
+    "MNZ082",
+    "MNZ083",
+    "MNZ091",
+    "MNZ092"
+   ],
+   "same": [
+    "027073",
+    "027173",
+    "027127",
+    "027015",
+    "027165",
+    "027013",
+    "027091",
+    "027043"
+   ],
+   "vtec": [
+    "/O.CON.KMPX.FG.Y.0002.000000T0000Z-270102T1600Z/"
+   ],
+   "message_type": "Update",
+   "refs": [
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:19:00-06:00"
+    }
+   ],
+   "weather_state": "active",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "09f06e7c579c1f0286584633cfff28c7d734b0c758bc7f29e9be23ded1cd9305",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27013",
+     "27015",
+     "27043",
+     "27073",
+     "27091",
+     "27127",
+     "27165",
+     "27173"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Douglas; Stevens; Pope; Swift; Chippewa; Kandiyohi; Renville; Sibley; Nicollet",
+   "sent": "2027-01-02T01:40:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Kandiyohi, Renville, Sibley, Nicollet, Chippewa, Douglas,\nPope, Stevens, and Swift Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.550f6874c195ae56652566bd20320893b2feb8f2.001.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ041",
+    "MNZ047",
+    "MNZ048",
+    "MNZ055",
+    "MNZ056",
+    "MNZ057",
+    "MNZ065",
+    "MNZ067",
+    "MNZ075"
+   ],
+   "same": [
+    "027041",
+    "027149",
+    "027121",
+    "027151",
+    "027023",
+    "027067",
+    "027129",
+    "027143",
+    "027103"
+   ],
+   "vtec": [
+    "/O.EXA.KMPX.FG.Y.0002.000000T0000Z-270102T1600Z/"
+   ],
+   "message_type": "Alert",
+   "refs": [],
+   "weather_state": "active",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Kandiyohi, Renville, Sibley, Nicollet, Chippewa, Douglas,\nPope, Stevens, and Swift Counties.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "71ed6d1b3ec75744336a4b6625373571cfe74ffb0e7103c89d75a29d0ed82e41",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27023",
+     "27041",
+     "27067",
+     "27103",
+     "27121",
+     "27129",
+     "27143",
+     "27149",
+     "27151"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.706538c878259fac412ddf7a234c996f21be7328.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Plymouth; Cherokee; Buena Vista; Woodbury; Ida; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Dixon; Dakota; Beadle; Kingsbury; Brookings; Gregory; Jerauld; Sanborn; Miner; Lake; Moody; Brule; Aurora; Davison; Hanson; McCook; Minnehaha; Charles Mix; Douglas; Hutchinson; Turner; Lincoln; Bon Homme; Yankton; Clay; Union",
+   "sent": "2027-01-02T00:51:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and central, east central, south\ncentral, and southeast South Dakota.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.706538c878259fac412ddf7a234c996f21be7328.001.1",
    "kind": "weather",
    "ugcs": [
     "IAZ001",
@@ -1597,15 +1773,28 @@
     "MNZ098",
     "NEZ013",
     "NEZ014",
+    "SDZ038",
     "SDZ039",
     "SDZ040",
+    "SDZ050",
+    "SDZ052",
+    "SDZ053",
     "SDZ054",
     "SDZ055",
     "SDZ056",
+    "SDZ057",
+    "SDZ058",
+    "SDZ059",
+    "SDZ060",
     "SDZ061",
     "SDZ062",
+    "SDZ063",
+    "SDZ064",
+    "SDZ065",
     "SDZ066",
     "SDZ067",
+    "SDZ068",
+    "SDZ069",
     "SDZ070",
     "SDZ071"
    ],
@@ -1631,15 +1820,28 @@
     "027133",
     "031051",
     "031043",
+    "046005",
     "046077",
     "046011",
+    "046053",
+    "046073",
+    "046111",
     "046097",
     "046079",
     "046101",
+    "046015",
+    "046003",
+    "046035",
+    "046061",
     "046087",
     "046099",
+    "046023",
+    "046043",
+    "046067",
     "046125",
     "046083",
+    "046009",
+    "046135",
     "046027",
     "046127"
    ],
@@ -1648,12 +1850,6 @@
    ],
    "message_type": "Update",
    "refs": [
-    {
-     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
-     "identifier": "urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
-     "sender": "w-nws.webmaster@noaa.gov",
-     "sent": "2027-01-01T13:56:00-06:00"
-    },
     {
      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
      "identifier": "urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
@@ -1677,15 +1873,39 @@
      "identifier": "urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.002.1",
      "sender": "w-nws.webmaster@noaa.gov",
      "sent": "2027-01-01T19:00:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:41:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:41:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-02T00:50:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-02T00:50:00-06:00"
     }
    ],
    "weather_state": "active",
    "body_en": [
-    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and east central and southeast South\nDakota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and central, east central, south\ncentral, and southeast South Dakota.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
    ],
    "detail_status": "ok",
    "body_title_en": "Dense Fog Advisory",
-   "content_hash": "6b919be5762507ebc358cda2047b4d0f87bea3f08be9246d5917a4ebc8339ae6",
+   "content_hash": "62ed615a77b26004f96716e2b545dd4bfbd9cca1ce03fdc586e096c672c73004",
    "translation_status": "failed",
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
@@ -11282,6 +11502,72 @@
    "translation_status": "failed"
   },
   {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Lac Qui Parle; Yellow Medicine; Redwood; Brown; Watonwan; Blue Earth; Martin; Faribault",
+   "sent": "2027-01-01T17:19:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca27d4fbadb6e071c2c16931740c929df2fc59ac.001.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ054",
+    "MNZ064",
+    "MNZ073",
+    "MNZ074",
+    "MNZ082",
+    "MNZ083",
+    "MNZ091",
+    "MNZ092"
+   ],
+   "same": [
+    "027073",
+    "027173",
+    "027127",
+    "027015",
+    "027165",
+    "027013",
+    "027091",
+    "027043"
+   ],
+   "vtec": [
+    "/O.NEW.KMPX.FG.Y.0002.270101T2319Z-270102T1600Z/"
+   ],
+   "message_type": "Alert",
+   "refs": [],
+   "weather_state": "historical",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Blue Earth, Brown, Faribault, Martin, Watonwan, Redwood,\nLac Qui Parle, and Yellow Medicine Counties.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "705336429e6c61b7275017a839416a386bfbbc13a666cc73ed8e53c293536dfe",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27013",
+     "27015",
+     "27043",
+     "27073",
+     "27091",
+     "27127",
+     "27165",
+     "27173"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
    "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
    "source": "NWS",
    "category": "天气",
@@ -11461,6 +11747,324 @@
      "27135",
      "27159",
      "27167"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "冬季天气提示",
+   "original": "Winter Weather Advisory",
+   "area": "West Polk; Norman; Clay; Kittson; West Marshall; Wilkin; West Otter Tail; Cavalier; Pembina; Ramsey; Eastern Walsh County; Nelson; Grand Forks; Griggs; Steele; Traill; Barnes; Cass; Richland; Western Walsh County",
+   "sent": "2027-01-01T22:23:00-06:00",
+   "expires": "2027-01-02T06:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous.",
+   "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b515b1b5852c3d0fbe3e2c2c71fe10a4e535a5a0.002.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ001",
+    "MNZ002",
+    "MNZ003",
+    "MNZ004",
+    "MNZ007",
+    "MNZ029",
+    "MNZ030",
+    "NDZ007",
+    "NDZ008",
+    "NDZ015",
+    "NDZ016",
+    "NDZ026",
+    "NDZ027",
+    "NDZ028",
+    "NDZ029",
+    "NDZ030",
+    "NDZ038",
+    "NDZ039",
+    "NDZ053",
+    "NDZ054"
+   ],
+   "same": [
+    "027119",
+    "027107",
+    "027027",
+    "027069",
+    "027089",
+    "027167",
+    "027111",
+    "038019",
+    "038067",
+    "038071",
+    "038099",
+    "038063",
+    "038035",
+    "038039",
+    "038091",
+    "038097",
+    "038003",
+    "038017",
+    "038077"
+   ],
+   "vtec": [
+    "/O.CON.KFGF.WW.Y.0002.000000T0000Z-270102T1200Z/"
+   ],
+   "message_type": "Update",
+   "refs": [
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.f0095c5ebb885c8d77e8ae04375135a04d3afc7e.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:09:00-06:00"
+    }
+   ],
+   "weather_state": "historical",
+   "body_en": [
+    "* WHAT...Freezing rain and freezing drizzle. Additional ice\naccumulations around a light glaze.\n\n* WHERE...Portions of northwest and west central Minnesota and\nnortheast and southeast North Dakota.\n\n* WHEN...Until 6 AM CST Saturday.\n\n* IMPACTS...Roads, and especially bridges and overpasses, will likely\nbecome slick and hazardous."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Winter Weather Advisory",
+   "content_hash": "6c4d31ac89cfd20fea7bac5d31cf36ac4997d29194c4d880e7925fdc2835c1f2",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27027",
+     "27069",
+     "27089",
+     "27107",
+     "27111",
+     "27119",
+     "27167"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Traverse; Big Stone; Corson; Campbell; McPherson; Brown; Walworth; Edmunds; Dewey; Potter; Faulk; Spink; Sully; Hughes; Hyde; Hand; Buffalo",
+   "sent": "2027-01-01T21:43:00-06:00",
+   "expires": "2027-01-02T07:45:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5466b89f345a5cadc8332825211f23e89c90737.001.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ039",
+    "MNZ046",
+    "SDZ003",
+    "SDZ004",
+    "SDZ005",
+    "SDZ006",
+    "SDZ009",
+    "SDZ010",
+    "SDZ015",
+    "SDZ016",
+    "SDZ017",
+    "SDZ018",
+    "SDZ034",
+    "SDZ035",
+    "SDZ036",
+    "SDZ037",
+    "SDZ051"
+   ],
+   "same": [
+    "027155",
+    "027011",
+    "046031",
+    "046021",
+    "046089",
+    "046013",
+    "046129",
+    "046045",
+    "046041",
+    "046107",
+    "046049",
+    "046115",
+    "046119",
+    "046065",
+    "046069",
+    "046059",
+    "046017"
+   ],
+   "vtec": [
+    "/O.EXA.KABR.FG.Y.0001.000000T0000Z-270102T1600Z/"
+   ],
+   "message_type": "Alert",
+   "refs": [],
+   "weather_state": "historical",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of west central Minnesota and central, north\ncentral, and northeast South Dakota.\n\n* WHEN...Until 10 AM CST /9 AM MST/ Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Where temperatures are below freezing,\nfreezing fog may also create slippery conditions on area roadways."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "2e3d4bb93b6cc4c6da3b5dfffb469832d1ac0022173f88e21f51666ceb2aee38",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27011",
+     "27155"
+    ],
+    "cities": [],
+    "partial": true
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Plymouth; Cherokee; Buena Vista; Woodbury; Ida; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Dixon; Dakota; Kingsbury; Brookings; Miner; Lake; Moody; McCook; Minnehaha; Turner; Lincoln; Clay; Union",
+   "sent": "2027-01-01T21:41:00-06:00",
+   "expires": "2027-01-02T08:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and east central and southeast South\nDakota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+   "kind": "weather",
+   "ugcs": [
+    "IAZ001",
+    "IAZ002",
+    "IAZ003",
+    "IAZ012",
+    "IAZ013",
+    "IAZ014",
+    "IAZ020",
+    "IAZ021",
+    "IAZ022",
+    "IAZ031",
+    "IAZ032",
+    "MNZ071",
+    "MNZ072",
+    "MNZ080",
+    "MNZ081",
+    "MNZ089",
+    "MNZ090",
+    "MNZ097",
+    "MNZ098",
+    "NEZ013",
+    "NEZ014",
+    "SDZ039",
+    "SDZ040",
+    "SDZ054",
+    "SDZ055",
+    "SDZ056",
+    "SDZ061",
+    "SDZ062",
+    "SDZ066",
+    "SDZ067",
+    "SDZ070",
+    "SDZ071"
+   ],
+   "same": [
+    "019119",
+    "019143",
+    "019059",
+    "019167",
+    "019141",
+    "019041",
+    "019149",
+    "019035",
+    "019021",
+    "019193",
+    "019093",
+    "027081",
+    "027083",
+    "027101",
+    "027033",
+    "027105",
+    "027063",
+    "027117",
+    "027133",
+    "031051",
+    "031043",
+    "046077",
+    "046011",
+    "046097",
+    "046079",
+    "046101",
+    "046087",
+    "046099",
+    "046125",
+    "046083",
+    "046027",
+    "046127"
+   ],
+   "vtec": [
+    "/O.CON.KFSD.FG.Y.0001.000000T0000Z-270102T1600Z/"
+   ],
+   "message_type": "Update",
+   "refs": [
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.fbf65a28f1fcdf14a9c58960eaaf8c8f334a76d4.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T13:56:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:14:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:14:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T19:00:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T19:00:00-06:00"
+    }
+   ],
+   "weather_state": "historical",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and east central and southeast South\nDakota.\n\n* WHEN...Until 10 AM CST Saturday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\n\n* ADDITIONAL DETAILS...Temperatures below freezing could lead to\nslick spots on elevated and untreated surfaces."
+   ],
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "6b919be5762507ebc358cda2047b4d0f87bea3f08be9246d5917a4ebc8339ae6",
+   "translation_status": "failed",
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27033",
+     "27063",
+     "27081",
+     "27083",
+     "27101",
+     "27105",
+     "27117",
+     "27133"
     ],
     "cities": [],
     "partial": true
@@ -11666,14 +12270,243 @@
    "translation_status": "failed"
   },
   {
-   "id": "hwo:023481e9-88f3-471a-960d-358a81e23a04",
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.21d6530c5d620d4eceec466eeba44b67861ef77c.001.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "特别天气声明",
+   "original": "Special Weather Statement",
+   "area": "Lincoln; Pipestone; Kingsbury; Brookings; Lake; Moody",
+   "sent": "2027-01-02T03:35:00-06:00",
+   "expires": "2027-01-02T06:30:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "Air temperatures remain at or just below freezing as of 3 AM CST.\nDepartment of Transportation road sensors indicate road surface\ntemperatures also just below freezing.\n\nAs a result, dense fog and patchy freezing drizzle have allowed\nslick spots to develop on untreated roads early this morning.\n\nPlease use caution while driving and be prepared for scattered\nslick spots. Roads that look wet may actually be icy.",
+   "instruction": "",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.21d6530c5d620d4eceec466eeba44b67861ef77c.001.1",
+   "kind": "weather",
+   "ugcs": [
+    "MNZ071",
+    "MNZ097",
+    "SDZ039",
+    "SDZ040",
+    "SDZ055",
+    "SDZ056"
+   ],
+   "same": [
+    "027081",
+    "027117",
+    "046077",
+    "046011",
+    "046079",
+    "046101"
+   ],
+   "vtec": [],
+   "message_type": "Alert",
+   "refs": [],
+   "weather_state": "historical",
+   "body_en": [
+    "Air temperatures remain at or just below freezing as of 3 AM CST.\nDepartment of Transportation road sensors indicate road surface\ntemperatures also just below freezing.\n\nAs a result, dense fog and patchy freezing drizzle have allowed\nslick spots to develop on untreated roads early this morning.\n\nPlease use caution while driving and be prepared for scattered\nslick spots. Roads that look wet may actually be icy."
+   ],
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27081",
+     "27117"
+    ],
+    "cities": [],
+    "partial": true
+   },
+   "detail_status": "ok",
+   "body_title_en": "Special Weather Statement",
+   "content_hash": "dc51774065debc8993d2b9e6745420a56fb51c0c77bdb0a98f0c6019e0672020",
+   "translation_status": "failed"
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.002.1",
+   "source": "NWS",
+   "category": "天气",
+   "title": "浓雾提示",
+   "original": "Dense Fog Advisory",
+   "area": "Lyon; Osceola; Dickinson; Sioux; O'Brien; Clay; Plymouth; Cherokee; Buena Vista; Woodbury; Ida; Lincoln; Lyon; Murray; Cottonwood; Nobles; Jackson; Pipestone; Rock; Dixon; Dakota; Beadle; Kingsbury; Brookings; Jerauld; Sanborn; Miner; Lake; Moody; Brule; Aurora; Davison; Hanson; McCook; Minnehaha; Charles Mix; Douglas; Hutchinson; Turner; Lincoln; Bon Homme; Yankton; Clay; Union",
+   "sent": "2027-01-02T00:50:00-06:00",
+   "expires": "2027-01-02T10:00:00-06:00",
+   "severity": "Moderate",
+   "urgency": "Expected",
+   "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and central, east central, south\ncentral, and southeast South Dakota.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+   "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dcd837175e1e9b342d563047b82091d47b66761.002.1",
+   "kind": "weather",
+   "ugcs": [
+    "IAZ001",
+    "IAZ002",
+    "IAZ003",
+    "IAZ012",
+    "IAZ013",
+    "IAZ014",
+    "IAZ020",
+    "IAZ021",
+    "IAZ022",
+    "IAZ031",
+    "IAZ032",
+    "MNZ071",
+    "MNZ072",
+    "MNZ080",
+    "MNZ081",
+    "MNZ089",
+    "MNZ090",
+    "MNZ097",
+    "MNZ098",
+    "NEZ013",
+    "NEZ014",
+    "SDZ038",
+    "SDZ039",
+    "SDZ040",
+    "SDZ052",
+    "SDZ053",
+    "SDZ054",
+    "SDZ055",
+    "SDZ056",
+    "SDZ057",
+    "SDZ058",
+    "SDZ059",
+    "SDZ060",
+    "SDZ061",
+    "SDZ062",
+    "SDZ063",
+    "SDZ064",
+    "SDZ065",
+    "SDZ066",
+    "SDZ067",
+    "SDZ068",
+    "SDZ069",
+    "SDZ070",
+    "SDZ071"
+   ],
+   "same": [
+    "019119",
+    "019143",
+    "019059",
+    "019167",
+    "019141",
+    "019041",
+    "019149",
+    "019035",
+    "019021",
+    "019193",
+    "019093",
+    "027081",
+    "027083",
+    "027101",
+    "027033",
+    "027105",
+    "027063",
+    "027117",
+    "027133",
+    "031051",
+    "031043",
+    "046005",
+    "046077",
+    "046011",
+    "046073",
+    "046111",
+    "046097",
+    "046079",
+    "046101",
+    "046015",
+    "046003",
+    "046035",
+    "046061",
+    "046087",
+    "046099",
+    "046023",
+    "046043",
+    "046067",
+    "046125",
+    "046083",
+    "046009",
+    "046135",
+    "046027",
+    "046127"
+   ],
+   "vtec": [
+    "/O.CON.KFSD.FG.Y.0001.000000T0000Z-270102T1600Z/"
+   ],
+   "message_type": "Update",
+   "refs": [
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:14:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.9e6ff09aa7e7ead6b75cef1ae53f23512ab70d36.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T17:14:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T19:00:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.684c4a89bcd0ffca26660fd5fe6e78d7ab967921.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T19:00:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.001.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.001.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:41:00-06:00"
+    },
+    {
+     "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+     "identifier": "urn:oid:2.49.0.1.840.0.836a5645f3c62e18a31611d8071fb81596deca5a.002.1",
+     "sender": "w-nws.webmaster@noaa.gov",
+     "sent": "2027-01-01T21:41:00-06:00"
+    }
+   ],
+   "weather_state": "historical",
+   "body_en": [
+    "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Portions of northwest and west central Iowa, southwest\nMinnesota, northeast Nebraska, and central, east central, south\ncentral, and southeast South Dakota.\n\n* WHEN...Until 10 AM CST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous."
+   ],
+   "relevance": "keep",
+   "relevance_reason": "官方天气预警或风险展望",
+   "geography": {
+    "scope": "county",
+    "counties": [
+     "27033",
+     "27063",
+     "27081",
+     "27083",
+     "27101",
+     "27105",
+     "27117",
+     "27133"
+    ],
+    "cities": [],
+    "partial": true
+   },
+   "detail_status": "ok",
+   "body_title_en": "Dense Fog Advisory",
+   "content_hash": "27a8cd886de7f8f10791c49b34ba0d738ea8fe91d9756e9747aeabae52aba1f9",
+   "translation_status": "failed"
+  },
+  {
+   "id": "hwo:fd6edb01-6136-403f-81e8-58638997e7b5",
    "source": "NWS_HWO",
    "kind": "outlook",
    "category": "天气",
    "title": "危险天气展望（预报，非警报）",
    "original": "Hazardous Weather Outlook · ARX",
    "area": "NWS ARX 预报辖区中的明州天气区（部分与邻州共用）",
-   "sent": "2027-01-01T17:51:00+00:00",
+   "sent": "2027-01-02T10:07:00+00:00",
    "expires": null,
    "ugcs": [
     "MNZ079",
@@ -11685,14 +12518,14 @@
     "MNZ096"
    ],
    "same": [],
-   "url": "https://api.weather.gov/products/023481e9-88f3-471a-960d-358a81e23a04",
-   "description": ".DAY ONE...This Afternoon and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nNo hazardous weather is expected at this time.",
+   "url": "https://api.weather.gov/products/fd6edb01-6136-403f-81e8-58638997e7b5",
+   "description": ".DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nThe probability for widespread hazardous weather is low.",
    "body_en": [
-    ".DAY ONE...This Afternoon and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nNo hazardous weather is expected at this time."
+    ".DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nThe probability for widespread hazardous weather is low."
    ],
    "hwo_area_text": "This Hazardous Weather Outlook is for portions of southeast Minnesota.",
    "hwo_full_en": [
-    "000\nFLUS43 KARX 011751\nHWOARX\n\nHazardous Weather Outlook\nNational Weather Service La Crosse WI\n1151 AM CST Fri Jan 1 2027\n\nIAZ008>011-018-019-029-030-MNZ079-086>088-094>096-WIZ017-029-\n032>034-041>044-053>055-061-022200-\nMitchell-Howard-Winneshiek-Allamakee-Floyd-Chickasaw-Fayette-\nClayton-Wabasha-Dodge-Olmsted-Winona-Mower-Fillmore-Houston-\nTaylor-Clark-Buffalo-Trempealeau-Jackson-La Crosse-Monroe-Juneau-\nAdams-Vernon-Crawford-Richland-Grant-\n1151 AM CST Fri Jan 1 2027\n\nThis Hazardous Weather Outlook is for portions of southeast\nMinnesota...northeast Iowa and southwest into central Wisconsin.\n\n.DAY ONE...This Afternoon and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nNo action needed.\n\n.EMERGENCY MANAGEMENT COORDINATION...\n\nNo webinar is scheduled."
+    "000\nFLUS43 KARX 021007\nHWOARX\n\nHazardous Weather Outlook\nNational Weather Service La Crosse WI\n407 AM CST Sat Jan 2 2027\n\nIAZ008>011-018-019-029-030-MNZ079-086>088-094>096-WIZ017-029-\n032>034-041>044-053>055-061-031100-\nMitchell-Howard-Winneshiek-Allamakee-Floyd-Chickasaw-Fayette-\nClayton-Wabasha-Dodge-Olmsted-Winona-Mower-Fillmore-Houston-\nTaylor-Clark-Buffalo-Trempealeau-Jackson-La Crosse-Monroe-Juneau-\nAdams-Vernon-Crawford-Richland-Grant-\n407 AM CST Sat Jan 2 2027\n\nThis Hazardous Weather Outlook is for portions of southeast\nMinnesota...northeast Iowa and southwest into central Wisconsin.\n\n.DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nThe probability for widespread hazardous weather is low.\n\n.SPOTTER INFORMATION STATEMENT...\n\nNo action needed.\n\n.EMERGENCY MANAGEMENT COORDINATION...\n\nNo webinar is scheduled."
    ],
    "weather_state": "outlook",
    "detail_status": "ok",
@@ -11710,8 +12543,8 @@
    ],
    "hwo_lines": [
     {
-     "en": ".DAY ONE...This Afternoon and Tonight",
-     "zh": "第一天（This Afternoon and 今晚）",
+     "en": ".DAY ONE...Today and Tonight",
+     "zh": "第一天（今天 and 今晚）",
      "heading": true
     },
     {
@@ -11719,24 +12552,23 @@
      "zh": null
     },
     {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday",
-     "zh": "第2至7天（周六 至 周四）",
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday",
+     "zh": "第2至7天（周日 至 周五）",
      "heading": true
     },
     {
-     "en": "No hazardous weather is expected at this time.",
-     "zh": "预计目前不会出现危险天气。"
+     "en": "The probability for widespread hazardous weather is low.",
+     "zh": null
     }
    ],
-   "hwo_summary": [
-    {
-     "en": "No hazardous weather is expected at this time.",
-     "zh": "预计目前不会出现危险天气。"
-    }
-   ],
-   "hwo_untranslated": 1,
+   "hwo_summary": [],
+   "hwo_untranslated": 2,
    "translation_status": "weather_partial",
    "hwo_uncertainty": [
+    {
+     "en": "The probability for widespread hazardous weather is low.",
+     "zh": null
+    },
     {
      "en": "The probability for widespread hazardous weather is low.",
      "zh": null
@@ -11760,14 +12592,14 @@
    }
   },
   {
-   "id": "hwo:7fe702f8-cb3f-4c73-8ce9-723de7eaed3c",
+   "id": "hwo:ee1d3ff4-a2f5-47e9-bcfd-8571f1995995",
    "source": "NWS_HWO",
    "kind": "outlook",
    "category": "天气",
    "title": "危险天气展望（预报，非警报）",
    "original": "Hazardous Weather Outlook · MPX",
    "area": "NWS MPX 预报辖区中的明州天气区（部分与邻州共用）",
-   "sent": "2027-01-01T21:15:00+00:00",
+   "sent": "2027-01-02T09:55:00+00:00",
    "expires": null,
    "ugcs": [
     "MNZ041",
@@ -11814,14 +12646,14 @@
     "MNZ093"
    ],
    "same": [],
-   "url": "https://api.weather.gov/products/7fe702f8-cb3f-4c73-8ce9-723de7eaed3c",
-   "description": ".DAY ONE...Tonight.\n\nAreas of dense fog will persist today through tonight in and\naround southwest Minnesota.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nNo hazardous weather is expected at this time.",
+   "url": "https://api.weather.gov/products/ee1d3ff4-a2f5-47e9-bcfd-8571f1995995",
+   "description": ".DAY ONE...Today and Tonight.\n\nAreas of dense fog will persist through mid-morning across\nportions of west and southwest Minnesota. Temperatures below\nfreezing could make for a few slippery stretches especially on\nelevated or untreated surfaces. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time.",
    "body_en": [
-    ".DAY ONE...Tonight.\n\nAreas of dense fog will persist today through tonight in and\naround southwest Minnesota.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nNo hazardous weather is expected at this time."
+    ".DAY ONE...Today and Tonight.\n\nAreas of dense fog will persist through mid-morning across\nportions of west and southwest Minnesota. Temperatures below\nfreezing could make for a few slippery stretches especially on\nelevated or untreated surfaces. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time."
    ],
    "hwo_area_text": "This Hazardous Weather Outlook is for portions of central and southern Minnesota, and west central Wisconsin.",
    "hwo_full_en": [
-    "000\nFLUS43 KMPX 012115\nHWOMPX\n\nHazardous Weather Outlook\nNational Weather Service Twin Cities/Chanhassen MN\n315 PM CST Fri Jan 1 2027\n\nMNZ041>045-047>070-073>078-082>085-091>093-WIZ014>016-023>028-\n022115-\nDouglas-Todd-Morrison-Mille Lacs-Kanabec-Stevens-Pope-Stearns-\nBenton-Sherburne-Isanti-Chisago-Lac Qui Parle-Swift-Chippewa-\nKandiyohi-Meeker-Wright-Hennepin-Anoka-Ramsey-Washington-\nYellow Medicine-Renville-McLeod-Sibley-Carver-Scott-Dakota-\nRedwood-Brown-Nicollet-Le Sueur-Rice-Goodhue-Watonwan-Blue Earth-\nWaseca-Steele-Martin-Faribault-Freeborn-Polk-Barron-Rusk-\nSt. Croix-Pierce-Dunn-Pepin-Eau Claire-\n315 PM CST Fri Jan 1 2027\n\nThis Hazardous Weather Outlook is for portions of central and\nsouthern Minnesota, and west central Wisconsin.\n\n.DAY ONE...Tonight.\n\nAreas of dense fog will persist today through tonight in and\naround southwest Minnesota.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSKYWARN spotter activation will not be needed."
+    "000\nFLUS43 KMPX 020955\nHWOMPX\n\nHazardous Weather Outlook\nNational Weather Service Twin Cities/Chanhassen MN\n355 AM CST Sat Jan 2 2027\n\nMNZ041>045-047>070-073>078-082>085-091>093-WIZ014>016-023>028-\n031000-\nDouglas-Todd-Morrison-Mille Lacs-Kanabec-Stevens-Pope-Stearns-\nBenton-Sherburne-Isanti-Chisago-Lac Qui Parle-Swift-Chippewa-\nKandiyohi-Meeker-Wright-Hennepin-Anoka-Ramsey-Washington-\nYellow Medicine-Renville-McLeod-Sibley-Carver-Scott-Dakota-\nRedwood-Brown-Nicollet-Le Sueur-Rice-Goodhue-Watonwan-Blue Earth-\nWaseca-Steele-Martin-Faribault-Freeborn-Polk-Barron-Rusk-\nSt. Croix-Pierce-Dunn-Pepin-Eau Claire-\n355 AM CST Sat Jan 2 2027\n\nThis Hazardous Weather Outlook is for portions of central and\nsouthern Minnesota, and west central Wisconsin.\n\n.DAY ONE...Today and Tonight.\n\nAreas of dense fog will persist through mid-morning across\nportions of west and southwest Minnesota. Temperatures below\nfreezing could make for a few slippery stretches especially on\nelevated or untreated surfaces. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSKYWARN spotter activation will not be needed."
    ],
    "weather_state": "outlook",
    "detail_status": "ok",
@@ -11874,17 +12706,21 @@
    ],
    "hwo_lines": [
     {
-     "en": ".DAY ONE...Tonight.",
-     "zh": "第一天（今晚.）",
+     "en": ".DAY ONE...Today and Tonight.",
+     "zh": "第一天（今天 and 今晚.）",
      "heading": true
     },
     {
-     "en": "Areas of dense fog will persist today through tonight in and around southwest Minnesota.",
+     "en": "Areas of dense fog will persist through mid-morning across portions of west and southwest Minnesota.",
      "zh": null
     },
     {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday.",
-     "zh": "第2至7天（周六 至 周四.）",
+     "en": "Temperatures below freezing could make for a few slippery stretches especially on elevated or untreated surfaces.",
+     "zh": null
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday.",
+     "zh": "第2至7天（周日 至 周五.）",
      "heading": true
     },
     {
@@ -11898,9 +12734,14 @@
      "zh": "预计目前不会出现危险天气。"
     }
    ],
-   "hwo_untranslated": 1,
+   "hwo_untranslated": 2,
    "translation_status": "weather_partial",
-   "hwo_uncertainty": [],
+   "hwo_uncertainty": [
+    {
+     "en": "Temperatures below freezing could make for a few slippery stretches especially on elevated or untreated surfaces.",
+     "zh": null
+    }
+   ],
    "relevance": "keep",
    "relevance_reason": "官方天气预警或风险展望",
    "geography": {
@@ -11954,14 +12795,14 @@
    }
   },
   {
-   "id": "hwo:a6ddf376-2f9c-4c03-a496-754832ad468d",
+   "id": "hwo:068cc87f-5a65-4512-8116-6c89c93335b7",
    "source": "NWS_HWO",
    "kind": "outlook",
    "category": "天气",
    "title": "危险天气展望（预报，非警报）",
    "original": "Hazardous Weather Outlook · DLH",
    "area": "NWS DLH 预报辖区中的明州天气区（部分与邻州共用）",
-   "sent": "2027-01-01T18:55:00+00:00",
+   "sent": "2027-01-02T09:57:00+00:00",
    "expires": null,
    "ugcs": [
     "MNZ010",
@@ -11981,14 +12822,14 @@
     "MNZ038"
    ],
    "same": [],
-   "url": "https://api.weather.gov/products/a6ddf376-2f9c-4c03-a496-754832ad468d",
-   "description": ".DAY ONE...This afternoon and Tonight\n\nAreas of freezing fog and freezing drizzle tonight over portions \nof northeast Minnesota may lead to light ice accumulations and \nslippery spots on untreated surfaces.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nFreezing fog and freezing drizzle may persist Saturday over \nportions of northeast Minnesota.\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning.",
+   "url": "https://api.weather.gov/products/068cc87f-5a65-4512-8116-6c89c93335b7",
+   "description": ".DAY ONE...Today and Tonight\n\nAreas of freezing fog and freezing drizzle possible this morning\nfrom the Brainerd Lakes up to the International Border. This could lead\nto light ice accumulations and slippery spots on untreated \nsurfaces.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning.",
    "body_en": [
-    ".DAY ONE...This afternoon and Tonight\n\nAreas of freezing fog and freezing drizzle tonight over portions \nof northeast Minnesota may lead to light ice accumulations and \nslippery spots on untreated surfaces.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nFreezing fog and freezing drizzle may persist Saturday over \nportions of northeast Minnesota.\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning."
+    ".DAY ONE...Today and Tonight\n\nAreas of freezing fog and freezing drizzle possible this morning\nfrom the Brainerd Lakes up to the International Border. This could lead\nto light ice accumulations and slippery spots on untreated \nsurfaces.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning."
    ],
    "hwo_area_text": "This Hazardous Weather Outlook is for portions of northeast Minnesota and northwest Wisconsin.",
    "hwo_full_en": [
-    "000\nFLUS43 KDLH 011855\nHWODLH\n\nHazardous Weather Outlook\nNational Weather Service Duluth MN\n1255 PM CST Fri Jan 1 2027\n\nMNZ010>012-018>021-025-026-033>038-WIZ001>004-006>009-021900-\nKoochiching-North St. Louis-Northern Cook/Northern Lake-\nNorth Itasca-Central St. Louis-Southern Lake/North Shore-\nSouthern Cook/North Shore-North Cass-South Itasca-South Cass-\nCrow Wing-Northern Aitkin-South Aitkin-Carlton/South St. Louis-\nPine-Douglas-Bayfield-Ashland-Iron-Burnett-Washburn-Sawyer-Price-\n1255 PM CST Fri Jan 1 2027\n\nThis Hazardous Weather Outlook is for portions of northeast\nMinnesota and northwest Wisconsin.\n\n.DAY ONE...This afternoon and Tonight\n\nAreas of freezing fog and freezing drizzle tonight over portions \nof northeast Minnesota may lead to light ice accumulations and \nslippery spots on untreated surfaces.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nFreezing fog and freezing drizzle may persist Saturday over \nportions of northeast Minnesota.\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSnow spotters are requested to report precipitation type, and \nmeasurements of snow or ice accumulations to the National Weather \nService. Spotters and the public can also report precipitation \ntype with the free M-PING smartphone app."
+    "000\nFLUS43 KDLH 020957\nHWODLH\n\nHazardous Weather Outlook\nNational Weather Service Duluth MN\n357 AM CST Sat Jan 2 2027\n\nMNZ010>012-018>021-025-026-033>038-WIZ001>004-006>009-031000-\nKoochiching-North St. Louis-Northern Cook/Northern Lake-\nNorth Itasca-Central St. Louis-Southern Lake/North Shore-\nSouthern Cook/North Shore-North Cass-South Itasca-South Cass-\nCrow Wing-Northern Aitkin-South Aitkin-Carlton/South St. Louis-\nPine-Douglas-Bayfield-Ashland-Iron-Burnett-Washburn-Sawyer-Price-\n357 AM CST Sat Jan 2 2027\n\nThis Hazardous Weather Outlook is for portions of northeast\nMinnesota and northwest Wisconsin.\n\n.DAY ONE...Today and Tonight\n\nAreas of freezing fog and freezing drizzle possible this morning\nfrom the Brainerd Lakes up to the International Border. This could lead\nto light ice accumulations and slippery spots on untreated \nsurfaces.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nA slow-moving low pressure system will bring rain and possibly a \nwintry mix of snow and freezing drizzle to the Northland Sunday \nthrough Tuesday morning.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSkywarn spotter activation will not be needed today or tonight."
    ],
    "weather_state": "outlook",
    "detail_status": "ok",
@@ -12014,22 +12855,22 @@
    ],
    "hwo_lines": [
     {
-     "en": ".DAY ONE...This afternoon and Tonight",
-     "zh": "第一天（This afternoon and 今晚）",
+     "en": ".DAY ONE...Today and Tonight",
+     "zh": "第一天（今天 and 今晚）",
      "heading": true
     },
     {
-     "en": "Areas of freezing fog and freezing drizzle tonight over portions of northeast Minnesota may lead to light ice accumulations and slippery spots on untreated surfaces.",
+     "en": "Areas of freezing fog and freezing drizzle possible this morning from the Brainerd Lakes up to the International Border.",
      "zh": null
     },
     {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday",
-     "zh": "第2至7天（周六 至 周四）",
+     "en": "This could lead to light ice accumulations and slippery spots on untreated surfaces.",
+     "zh": null
+    },
+    {
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday",
+     "zh": "第2至7天（周日 至 周五）",
      "heading": true
-    },
-    {
-     "en": "Freezing fog and freezing drizzle may persist Saturday over portions of northeast Minnesota.",
-     "zh": null
     },
     {
      "en": "A slow-moving low pressure system will bring rain and possibly a wintry mix of snow and freezing drizzle to the Northland Sunday through Tuesday morning.",
@@ -12041,11 +12882,11 @@
    "translation_status": "weather_partial",
    "hwo_uncertainty": [
     {
-     "en": "Areas of freezing fog and freezing drizzle tonight over portions of northeast Minnesota may lead to light ice accumulations and slippery spots on untreated surfaces.",
+     "en": "Areas of freezing fog and freezing drizzle possible this morning from the Brainerd Lakes up to the International Border.",
      "zh": null
     },
     {
-     "en": "Freezing fog and freezing drizzle may persist Saturday over portions of northeast Minnesota.",
+     "en": "This could lead to light ice accumulations and slippery spots on untreated surfaces.",
      "zh": null
     }
    ],
@@ -12070,14 +12911,14 @@
    }
   },
   {
-   "id": "hwo:bdef7538-0289-4be1-923f-f1d2996a2fa3",
+   "id": "hwo:19abe873-87c3-4848-bd5c-425beb988d81",
    "source": "NWS_HWO",
    "kind": "outlook",
    "category": "天气",
    "title": "危险天气展望（预报，非警报）",
    "original": "Hazardous Weather Outlook · FGF",
    "area": "NWS FGF 预报辖区中的明州天气区（部分与邻州共用）",
-   "sent": "2027-01-01T23:35:00+00:00",
+   "sent": "2027-01-02T10:10:00+00:00",
    "expires": null,
    "ugcs": [
     "MNZ001",
@@ -12106,16 +12947,16 @@
     "MNZ040"
    ],
    "same": [],
-   "url": "https://api.weather.gov/products/bdef7538-0289-4be1-923f-f1d2996a2fa3",
-   "description": ".DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are possible\nthis evening into tonight. There is a 20 percent chance of minor \nwinter impacts due to a light glaze of ice. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday \n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts.\n\n.DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are expected \nthis evening into tonight. A light glaze of ice accumulation may \nmake surfaces slick. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts.",
+   "url": "https://api.weather.gov/products/19abe873-87c3-4848-bd5c-425beb988d81",
+   "description": ".DAY ONE...Today and Tonight\n\nFreezing drizzle will continue across portions of the Red River \nValley and Devils Lake Basin this morning. Other portions of\neastern North Dakota and west central Minnesota could see patchy\nfog with visibility down below a mile at times. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts.\n\n.DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts.",
    "body_en": [
-    ".DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are possible\nthis evening into tonight. There is a 20 percent chance of minor \nwinter impacts due to a light glaze of ice. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday \n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts.",
-    ".DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are expected \nthis evening into tonight. A light glaze of ice accumulation may \nmake surfaces slick. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts."
+    ".DAY ONE...Today and Tonight\n\nFreezing drizzle will continue across portions of the Red River \nValley and Devils Lake Basin this morning. Other portions of\neastern North Dakota and west central Minnesota could see patchy\nfog with visibility down below a mile at times. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts.",
+    ".DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts."
    ],
-   "hwo_area_text": "This hazardous weather outlook is for portions of eastern North Dakota and west central Minnesota. This hazardous weather outlook is for portions of eastern North Dakota, west central and northwest Minnesota.",
+   "hwo_area_text": "This hazardous weather outlook is for portions of eastern North Dakota, west central and northwest Minnesota. This hazardous weather outlook is for portions of west central and northwest Minnesota.",
    "hwo_full_en": [
-    "000\nFLUS43 KFGF 012335\nHWOFGF\n\nHazardous Weather Outlook\nNational Weather Service Grand Forks ND\n535 PM CST Fri Jan 1 2027\n\nMNZ040-NDZ006-014-024-049-052-022345-\nGrant-Towner-Benson-Eddy-Ransom-Sargent-\n535 PM CST Fri Jan 1 2027\n\nThis hazardous weather outlook is for portions of eastern North\nDakota and west central Minnesota.\n\n.DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are possible\nthis evening into tonight. There is a 20 percent chance of minor \nwinter impacts due to a light glaze of ice. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday \n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts. \n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not anticipated today.",
-    "MNZ001>009-013>017-022>024-027>032-NDZ007-008-015-016-026>030-038-\n039-053-054-022345-\nWest Polk-Norman-Clay-Kittson-Roseau-Lake Of The Woods-\nWest Marshall-East Marshall-North Beltrami-Pennington-Red Lake-\nEast Polk-North Clearwater-South Beltrami-Mahnomen-\nSouth Clearwater-Hubbard-West Becker-East Becker-Wilkin-\nWest Otter Tail-East Otter Tail-Wadena-Cavalier-Pembina-Ramsey-\nEastern Walsh-Nelson-Grand Forks-Griggs-Steele-Traill-Barnes-Cass-\nRichland-Western Walsh-\n535 PM CST Fri Jan 1 2027\n\nThis hazardous weather outlook is for portions of eastern North\nDakota, west central and northwest Minnesota.\n\n.DAY ONE...Tonight\n\nFreezing drizzle, light freezing rain and wintry mix are expected \nthis evening into tonight. A light glaze of ice accumulation may \nmake surfaces slick. \n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday\n\nRain and wintry mix move across the Northern Plains and Upper\nMidwest on Sunday and Monday. There is less than a 20 percent\nchance for winter impacts. \n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not anticipated today."
+    "000\nFLUS43 KFGF 021010\nHWOFGF\n\nHazardous Weather Outlook\nNational Weather Service Grand Forks ND\n410 AM CST Sat Jan 2 2027\n\nMNZ001>004-007-029-030-040-NDZ006>008-014>016-024-026>030-038-039-\n049-052>054-031015-\nWest Polk-Norman-Clay-Kittson-West Marshall-Wilkin-\nWest Otter Tail-Grant-Towner-Cavalier-Pembina-Benson-Ramsey-\nEastern Walsh-Eddy-Nelson-Grand Forks-Griggs-Steele-Traill-Barnes-\nCass-Ransom-Sargent-Richland-Western Walsh-\n410 AM CST Sat Jan 2 2027\n\nThis hazardous weather outlook is for portions of eastern North\nDakota, west central and northwest Minnesota.\n\n.DAY ONE...Today and Tonight\n\nFreezing drizzle will continue across portions of the Red River \nValley and Devils Lake Basin this morning. Other portions of\neastern North Dakota and west central Minnesota could see patchy\nfog with visibility down below a mile at times. \n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts. \n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not anticipated today.",
+    "MNZ005-006-008-009-013>017-022>024-027-028-031-032-031015-\nRoseau-Lake Of The Woods-East Marshall-North Beltrami-Pennington-\nRed Lake-East Polk-North Clearwater-South Beltrami-Mahnomen-\nSouth Clearwater-Hubbard-West Becker-East Becker-East Otter Tail-\nWadena-\n410 AM CST Sat Jan 2 2027\n\nThis hazardous weather outlook is for portions of west central\nand northwest Minnesota.\n\n.DAY ONE...Today and Tonight\n\nThe probability for widespread hazardous weather is low.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday\n\nRain and wintry mix move across the Northern Plains and Upper \nMidwest on Sunday and Monday. There is less than a 20 percent \nchance for winter impacts. \n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not anticipated today."
    ],
    "weather_state": "outlook",
    "detail_status": "ok",
@@ -12150,21 +12991,21 @@
    ],
    "hwo_lines": [
     {
-     "en": ".DAY ONE...Tonight",
-     "zh": "第一天（今晚）",
+     "en": ".DAY ONE...Today and Tonight",
+     "zh": "第一天（今天 and 今晚）",
      "heading": true
     },
     {
-     "en": "Freezing drizzle, light freezing rain and wintry mix are possible this evening into tonight.",
+     "en": "Freezing drizzle will continue across portions of the Red River Valley and Devils Lake Basin this morning.",
      "zh": null
     },
     {
-     "en": "There is a 20 percent chance of minor winter impacts due to a light glaze of ice.",
+     "en": "Other portions of eastern North Dakota and west central Minnesota could see patchy fog with visibility down below a mile at times.",
      "zh": null
     },
     {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday",
-     "zh": "第2至7天（周六 至 周四）",
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday",
+     "zh": "第2至7天（周日 至 周五）",
      "heading": true
     },
     {
@@ -12176,21 +13017,17 @@
      "zh": null
     },
     {
-     "en": ".DAY ONE...Tonight",
-     "zh": "第一天（今晚）",
+     "en": ".DAY ONE...Today and Tonight",
+     "zh": "第一天（今天 and 今晚）",
      "heading": true
     },
     {
-     "en": "Freezing drizzle, light freezing rain and wintry mix are expected this evening into tonight.",
+     "en": "The probability for widespread hazardous weather is low.",
      "zh": null
     },
     {
-     "en": "A light glaze of ice accumulation may make surfaces slick.",
-     "zh": null
-    },
-    {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday",
-     "zh": "第2至7天（周六 至 周四）",
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday",
+     "zh": "第2至7天（周日 至 周五）",
      "heading": true
     },
     {
@@ -12203,15 +13040,11 @@
     }
    ],
    "hwo_summary": [],
-   "hwo_untranslated": 8,
+   "hwo_untranslated": 7,
    "translation_status": "weather_partial",
    "hwo_uncertainty": [
     {
-     "en": "Freezing drizzle, light freezing rain and wintry mix are possible this evening into tonight.",
-     "zh": null
-    },
-    {
-     "en": "There is a 20 percent chance of minor winter impacts due to a light glaze of ice.",
+     "en": "Other portions of eastern North Dakota and west central Minnesota could see patchy fog with visibility down below a mile at times.",
      "zh": null
     },
     {
@@ -12219,7 +13052,7 @@
      "zh": null
     },
     {
-     "en": "A light glaze of ice accumulation may make surfaces slick.",
+     "en": "The probability for widespread hazardous weather is low.",
      "zh": null
     },
     {
@@ -12257,28 +13090,28 @@
    }
   },
   {
-   "id": "hwo:3787435e-249d-48e3-8ced-8bfc111a6247",
+   "id": "hwo:7844eb02-1933-49cb-89d9-6e7b4ddd221b",
    "source": "NWS_HWO",
    "kind": "outlook",
    "category": "天气",
    "title": "危险天气展望（预报，非警报）",
    "original": "Hazardous Weather Outlook · ABR",
    "area": "NWS ABR 预报辖区中的明州天气区（部分与邻州共用）",
-   "sent": "2027-01-01T18:32:00+00:00",
+   "sent": "2027-01-02T10:39:00+00:00",
    "expires": null,
    "ugcs": [
     "MNZ039",
     "MNZ046"
    ],
    "same": [],
-   "url": "https://api.weather.gov/products/3787435e-249d-48e3-8ced-8bfc111a6247",
-   "description": ".DAY ONE...This afternoon and tonight.\n\nFog will remain possible through tonight, with localized area of\ndense fog possible. If dense fog develops, with visibility dropping \nto a quarter to half mile, light icing will be possible in freezing \nfog. Any freezing fog that develops will result in light accumulations\non windshields, sidewalks, and roadways.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nFoggy conditions will slowly improve after daybreak Saturday \nmorning, and return Saturday night. Locally dense fog is possible.",
+   "url": "https://api.weather.gov/products/7844eb02-1933-49cb-89d9-6e7b4ddd221b",
+   "description": ".DAY ONE...Today and tonight.\n\nFoggy conditions will continue through the morning hours with\nvisibility as low as a quarter mile. Where temperatures are cold\nenough, freezing fog is possible and may create slick conditions on\narea roadways and sidewalks.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time.",
    "body_en": [
-    ".DAY ONE...This afternoon and tonight.\n\nFog will remain possible through tonight, with localized area of\ndense fog possible. If dense fog develops, with visibility dropping \nto a quarter to half mile, light icing will be possible in freezing \nfog. Any freezing fog that develops will result in light accumulations\non windshields, sidewalks, and roadways.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nFoggy conditions will slowly improve after daybreak Saturday \nmorning, and return Saturday night. Locally dense fog is possible."
+    ".DAY ONE...Today and tonight.\n\nFoggy conditions will continue through the morning hours with\nvisibility as low as a quarter mile. Where temperatures are cold\nenough, freezing fog is possible and may create slick conditions on\narea roadways and sidewalks.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time."
    ],
-   "hwo_area_text": "This Hazardous Weather Outlook is for west central Minnesota, central South Dakota, north central South Dakota and northeast South Dakota.",
+   "hwo_area_text": "This Hazardous Weather Outlook is for west central Minnesota and northeast South Dakota.",
    "hwo_full_en": [
-    "000\nFLUS43 KABR 011832\nHWOABR\n\nHazardous Weather Outlook\nNational Weather Service Aberdeen SD\n1232 PM CST Fri Jan 1 2027\n\nMNZ039-046-SDZ003>007-009-010-015>020-022-033>037-045-048-051-021845-\nTraverse-Big Stone-Corson-Campbell-McPherson-Brown-Marshall-Walworth-\nEdmunds-Dewey-Potter-Faulk-Spink-Clark-Codington-Hamlin-Stanley-\nSully-Hughes-Hyde-Hand-Jones-Lyman-Buffalo-\n1232 PM CST Fri Jan 1 2027 /1132 AM MST Fri Jan 1 2027/\n\nThis Hazardous Weather Outlook is for west central Minnesota, \ncentral South Dakota, north central South Dakota and northeast \nSouth Dakota.\n\n.DAY ONE...This afternoon and tonight.\n\nFog will remain possible through tonight, with localized area of\ndense fog possible. If dense fog develops, with visibility dropping \nto a quarter to half mile, light icing will be possible in freezing \nfog. Any freezing fog that develops will result in light accumulations\non windshields, sidewalks, and roadways.\n\n.DAYS TWO THROUGH SEVEN...Saturday through Thursday.\n\nFoggy conditions will slowly improve after daybreak Saturday \nmorning, and return Saturday night. Locally dense fog is possible.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time."
+    "MNZ039-046-SDZ006>008-011-018>023-031045-\nTraverse-Big Stone-Brown-Marshall-Roberts-Day-Spink-Clark-Codington-\nGrant-Hamlin-Deuel-\n439 AM CST Sat Jan 2 2027\n\nThis Hazardous Weather Outlook is for west central Minnesota and \nnortheast South Dakota.\n\n.DAY ONE...Today and tonight.\n\nFoggy conditions will continue through the morning hours with\nvisibility as low as a quarter mile. Where temperatures are cold\nenough, freezing fog is possible and may create slick conditions on\narea roadways and sidewalks.\n\n.DAYS TWO THROUGH SEVEN...Sunday through Friday.\n\nNo hazardous weather is expected at this time.\n\n.SPOTTER INFORMATION STATEMENT...\n\nSpotter activation is not expected at this time."
    ],
    "weather_state": "outlook",
    "detail_status": "ok",
@@ -12291,50 +13124,39 @@
    ],
    "hwo_lines": [
     {
-     "en": ".DAY ONE...This afternoon and tonight.",
-     "zh": "第一天（This afternoon and 今晚.）",
+     "en": ".DAY ONE...Today and tonight.",
+     "zh": "第一天（今天 and 今晚.）",
      "heading": true
     },
     {
-     "en": "Fog will remain possible through tonight, with localized area of dense fog possible.",
+     "en": "Foggy conditions will continue through the morning hours with visibility as low as a quarter mile.",
      "zh": null
     },
     {
-     "en": "If dense fog develops, with visibility dropping to a quarter to half mile, light icing will be possible in freezing fog.",
+     "en": "Where temperatures are cold enough, freezing fog is possible and may create slick conditions on area roadways and sidewalks.",
      "zh": null
     },
     {
-     "en": "Any freezing fog that develops will result in light accumulations on windshields, sidewalks, and roadways.",
-     "zh": null
-    },
-    {
-     "en": ".DAYS TWO THROUGH SEVEN...Saturday through Thursday.",
-     "zh": "第2至7天（周六 至 周四.）",
+     "en": ".DAYS TWO THROUGH SEVEN...Sunday through Friday.",
+     "zh": "第2至7天（周日 至 周五.）",
      "heading": true
     },
     {
-     "en": "Foggy conditions will slowly improve after daybreak Saturday morning, and return Saturday night.",
-     "zh": null
-    },
-    {
-     "en": "Locally dense fog is possible.",
-     "zh": null
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
     }
    ],
-   "hwo_summary": [],
-   "hwo_untranslated": 5,
+   "hwo_summary": [
+    {
+     "en": "No hazardous weather is expected at this time.",
+     "zh": "预计目前不会出现危险天气。"
+    }
+   ],
+   "hwo_untranslated": 2,
    "translation_status": "weather_partial",
    "hwo_uncertainty": [
     {
-     "en": "Fog will remain possible through tonight, with localized area of dense fog possible.",
-     "zh": null
-    },
-    {
-     "en": "If dense fog develops, with visibility dropping to a quarter to half mile, light icing will be possible in freezing fog.",
-     "zh": null
-    },
-    {
-     "en": "Locally dense fog is possible.",
+     "en": "Where temperatures are cold enough, freezing fog is possible and may create slick conditions on area roadways and sidewalks.",
      "zh": null
     }
    ],
@@ -12352,7 +13174,7 @@
   }
  ],
  "air_quality": {
-  "retrieved_at": "2027-01-02T06:50:18.865122+00:00",
+  "retrieved_at": "2027-01-02T12:42:17.538264+00:00",
   "areas": [
    {
     "name": "Central Minnesota",
@@ -12363,11 +13185,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 28,
+      "aqi": 42,
       "category": "Good",
       "category_zh": "良好",
       "primary": true,
@@ -12523,11 +13345,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
-      "pollutant": "OZONE",
-      "aqi": 29,
+      "pollutant": "PM2.5",
+      "aqi": 24,
       "category": "Good",
       "category_zh": "良好",
       "primary": true,
@@ -12540,11 +13362,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
-      "pollutant": "PM2.5",
-      "aqi": 12,
+      "pollutant": "OZONE",
+      "aqi": 23,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -12700,11 +13522,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 20,
+      "aqi": 17,
       "category": "Good",
       "category_zh": "良好",
       "primary": true,
@@ -12860,11 +13682,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 8,
+      "aqi": 11,
       "category": "Good",
       "category_zh": "良好",
       "primary": true,
@@ -13162,8 +13984,8 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "OZONE",
       "aqi": 30,
@@ -13179,11 +14001,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM10",
-      "aqi": 1,
+      "aqi": 3,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -13196,11 +14018,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 7,
+      "aqi": 13,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -13356,11 +14178,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 61,
+      "aqi": 65,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -13373,11 +14195,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 25,
+      "aqi": 23,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -13390,11 +14212,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM10",
-      "aqi": 13,
+      "aqi": 12,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -13550,11 +14372,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 24,
+      "aqi": 26,
       "category": "Good",
       "category_zh": "良好",
       "primary": true,
@@ -13710,11 +14532,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 62,
+      "aqi": 60,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -13727,11 +14549,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 17,
+      "aqi": 13,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -13887,11 +14709,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 62,
+      "aqi": 60,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -13904,11 +14726,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 17,
+      "aqi": 13,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -14064,11 +14886,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 61,
+      "aqi": 54,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -14224,11 +15046,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 74,
+      "aqi": 69,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -14384,11 +15206,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 69,
+      "aqi": 66,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -14401,11 +15223,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "OZONE",
-      "aqi": 24,
+      "aqi": 21,
       "category": "Good",
       "category_zh": "良好",
       "primary": false,
@@ -14561,8 +15383,8 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
       "aqi": 64,
@@ -14578,8 +15400,8 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM10",
       "aqi": 19,
@@ -14738,11 +15560,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 58,
+      "aqi": 62,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -14898,11 +15720,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 60,
+      "aqi": 59,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
@@ -14915,8 +15737,8 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM10",
       "aqi": 17,
@@ -15075,11 +15897,11 @@
       "kind": "O",
       "issue_date": "2027-01-02",
       "valid_date": "2027-01-02",
-      "observed_at": "2027-01-02T06:00:00+00:00",
-      "local_time": "0:00",
+      "observed_at": "2027-01-02T12:00:00+00:00",
+      "local_time": "6:00",
       "timezone": "CST",
       "pollutant": "PM2.5",
-      "aqi": 58,
+      "aqi": 65,
       "category": "Moderate",
       "category_zh": "中等",
       "primary": true,
