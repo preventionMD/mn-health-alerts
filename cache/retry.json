@@ -14,30 +14,30 @@
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/hepatitis040926.html": {
-  "attempts": 5,
+  "attempts": 6,
   "stage": "translation",
-  "next_attempt": "2027-01-02T02:43:20.984323+00:00",
+  "next_attempt": "2027-01-02T18:50:15.335129+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/fish032426.html": {
-  "attempts": 4,
+  "attempts": 5,
   "stage": "translation",
-  "next_attempt": "2027-01-02T04:52:46.365694+00:00",
+  "next_attempt": "2027-01-02T14:50:15.485349+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/groundwater031226.html": {
-  "attempts": 5,
+  "attempts": 6,
   "stage": "translation",
-  "next_attempt": "2027-01-02T02:43:21.514125+00:00",
+  "next_attempt": "2027-01-02T18:50:15.760792+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  },
  "https://www.health.state.mn.us/news/pressrel/2026/uninsured031026.html": {
-  "attempts": 5,
+  "attempts": 6,
   "stage": "translation",
-  "next_attempt": "2027-01-02T02:43:21.720983+00:00",
+  "next_attempt": "2027-01-02T18:50:16.004990+00:00",
   "last_error": "HTTP Error 403: Forbidden",
   "http_status": null
  }
